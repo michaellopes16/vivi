@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const source=fs.readFileSync('App.js','utf8');
+const start=source.indexOf('export function settle');const end=source.indexOf('function Fox',start);
+const ctx={};vm.createContext(ctx);vm.runInContext(source.slice(start,end).replace('export ',''),ctx);
+let base={date:'2026-10-28',freezes:1,history:{'2026-10-27':'done'},tasks:[{count:1}]};
+let rolled=ctx.settle(base,'2026-10-30');
+assert.equal(rolled.history['2026-10-28'],'frozen');assert.equal(rolled.history['2026-10-29'],'missed');assert.equal(rolled.freezes,0);assert.equal(rolled.tasks[0].count,0);assert.equal(ctx.streak(rolled.history),0);
+assert.equal(ctx.streak({'2026-10-27':'done','2026-10-28':'frozen','2026-10-29':'done'}),2);
+assert.equal(ctx.settle({...base,history:{'2026-10-28':'done'}},'2026-10-29').freezes,1);
+const d={};vm.createContext(d);vm.runInContext(fs.readFileSync('domain.js','utf8').replaceAll('export ',''),d);
+assert.equal(d.weeklyXP({'2026-10-25':'done','2026-10-26':'done','2026-10-27':'frozen'},[{count:1,goal:1}],new Date('2026-10-30T12:00:00')),120);
+assert.equal(d.challengeProgress({'2026-10-27':'done','2026-10-29':'done'},{started:'2026-10-28'}),1);
+console.log('7 verificações passaram: virada do dia, gelos, reset, ofensiva, XP semanal e desafio.');
