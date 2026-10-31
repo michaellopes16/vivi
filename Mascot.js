@@ -1,13 +1,17 @@
 import React,{useEffect,useRef,useState} from 'react';
-import {Animated,Easing,AccessibilityInfo,View,Text} from 'react-native';
+import {Animated,Easing,AccessibilityInfo,View,Text,Image,AppState} from 'react-native';
 import {SvgXml} from 'react-native-svg';
-import {foxSvg,blockedFlameSvg} from './mascot-art';
+import {faceSvg,blockedFlameSvg} from './mascot-art';
+import {spriteAnimations} from './sprite-config';
 export function useReducedMotion(){const [reduced,setReduced]=useState(false);useEffect(()=>{AccessibilityInfo.isReduceMotionEnabled().then(setReduced);const sub=AccessibilityInfo.addEventListener('reduceMotionChanged',setReduced);return()=>sub.remove()},[]);return reduced;}
 export default function Fox({size=120,mood='happy',animate=true}){
- const progress=useRef(new Animated.Value(0)).current,reduced=useReducedMotion();
- useEffect(()=>{progress.setValue(0);if(reduced||!animate)return;const animation=Animated.loop(Animated.sequence([Animated.timing(progress,{toValue:1,duration:mood==='celebrate'?430:mood==='angry'?180:950,easing:Easing.inOut(Easing.sin),useNativeDriver:true}),Animated.timing(progress,{toValue:0,duration:mood==='celebrate'?430:mood==='angry'?180:950,easing:Easing.inOut(Easing.sin),useNativeDriver:true})]));animation.start();return()=>animation.stop()},[mood,reduced,animate]);
- const jump=mood==='celebrate'?22:mood==='happy'?5:mood==='worried'?2:0;
- return <Animated.View accessibilityLabel={`Vivi ${ {happy:'animada',celebrate:'comemorando',worried:'preocupada',angry:'brava'}[mood]||'animada'}`} style={{width:size,height:size,transform:[{translateY:progress.interpolate({inputRange:[0,1],outputRange:[0,-jump]})},{rotate:progress.interpolate({inputRange:[0,.5,1],outputRange:mood==='angry'?['-4deg','4deg','-4deg']:mood==='celebrate'?['-8deg','0deg','8deg']:['-2deg','0deg','2deg']})},{scale:progress.interpolate({inputRange:[0,1],outputRange:[1,mood==='celebrate'?1.06:1.015]})}]}}><SvgXml xml={foxSvg(mood)} width={size} height={size}/></Animated.View>
+ const [frame,setFrame]=useState(0),[active,setActive]=useState(AppState.currentState!=='background'),reduced=useReducedMotion();
+ const animation=spriteAnimations[mood]||spriteAnimations.happy;
+ useEffect(()=>{const sub=AppState.addEventListener('change',s=>setActive(s==='active'));return()=>sub.remove()},[]);
+ useEffect(()=>{setFrame(0);if(reduced||!animate||!active)return;let step=0;const t=setInterval(()=>{step=(step+1)%animation.frames.length;setFrame(step)},1000/animation.fps);return()=>clearInterval(t)},[mood,reduced,animate,active]);
+ const column=reduced||!animate?animation.still:animation.frames[frame%animation.frames.length];
+ return <View accessibilityLabel={`Vivi ${{happy:'acenando',celebrate:'comemorando com saltos',worried:'preocupada',angry:'determinada'}[mood]||'acenando'}`} testID={`vivi-sprite-${mood}`} style={{width:size,height:size,overflow:'hidden'}}><Image source={require('./assets/vivi-actions-sheet.png')} accessible={false} resizeMode='stretch' style={{position:'absolute',width:size*8,height:size*4,maxWidth:undefined,left:-column*size,top:-animation.row*size}}/></View>
 }
+export function BrandLogo({size=34,light=false}){return <View accessibilityLabel='Viva — rosto da Vivi' style={{flexDirection:'row',gap:9,alignItems:'center'}}><SvgXml xml={faceSvg()} width={size} height={size}/><Text style={{fontSize:size*.9,fontWeight:'900',letterSpacing:-1.5,color:light?'#FFF6E6':'#293D36'}}>viva</Text></View>}
 export function BlockIcon({size=25}){return <View accessibilityLabel='Fogo congelado — bloqueio de ofensiva'><SvgXml xml={blockedFlameSvg} width={size} height={size}/></View>}
 export function Confetti(){const p=useRef(new Animated.Value(0)).current,reduced=useReducedMotion();useEffect(()=>{if(reduced)return;const a=Animated.loop(Animated.timing(p,{toValue:1,duration:2400,easing:Easing.linear,useNativeDriver:true}));a.start();return()=>a.stop()},[reduced]);return <View pointerEvents='none' style={{position:'absolute',inset:0,overflow:'hidden'}}>{Array.from({length:24},(_,i)=><Animated.View key={i} style={{position:'absolute',left:`${(i*41)%100}%`,top:reduced?`${(i*19)%100}%`:-40,width:i%2?7:10,height:i%2?18:8,borderRadius:3,backgroundColor:['#F16A3B','#75A78C','#ECC56F','#9DCADF'][i%4],opacity:reduced?.65:p.interpolate({inputRange:[0,.15,.85,1],outputRange:[0,1,1,0]}),transform:[{translateY:reduced?0:p.interpolate({inputRange:[0,1],outputRange:[-i*13,700-i*3]})},{rotate:reduced?'25deg':p.interpolate({inputRange:[0,1],outputRange:['0deg',`${i%2?360:-360}deg`]})}]}}/>)}</View>}

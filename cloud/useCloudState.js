@@ -1,0 +1,30 @@
+import {useState,useEffect,useRef,useCallback} from 'react';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import {doc,onSnapshot,runTransaction,serverTimestamp,getDocFromServer} from 'firebase/firestore';
+import {db} from './firebase-base';
+// Separate UID caches, owner rules and compare-and-swap revisions prevent account
+// mixing and silently overwriting edits made on another device.
+export function useCloudState({user,createInitial,normalize}){
+ const uid=user?.uid,key=uid?`viva-account-${uid}`:'viva-v1';
+ const [s,setState]=useState(null),[status,setStatus]=useState('loading'),[error,setError]=useState(''),[serial,setSerial]=useState(0),[retry,setRetry]=useState(0),[conflict,setConflict]=useState(false);
+ const current=useRef(null),revision=useRef(0),dirty=useRef(false),saving=useRef(false),edit=useRef(0),alive=useRef(true),conflicted=useRef(false);
+ const persist=useCallback(state=>AsyncStorage.setItem(key,JSON.stringify(uid?{state,revision:revision.current,pending:dirty.current}:state)).catch(()=>{}),[key,uid]);
+ const setS=useCallback(update=>{const next=typeof update==='function'?update(current.current):update;if(!next||next===current.current)return;current.current=next;dirty.current=true;edit.current++;setState(next);setStatus(uid?'pending':'device');setSerial(v=>v+1);persist(next)},[persist,uid]);
+ useEffect(()=>{alive.current=true;let stopped=false,stop=()=>{},cache=null;setError('');setStatus('loading');
+  const timeout=setTimeout(()=>{if(stopped||current.current)return;if(cache?.state){current.current=normalize(cache.state);revision.current=cache.revision||0;dirty.current=!!cache.pending;setState(current.current)}setStatus('offline');setError('Não foi possível acessar a nuvem. Confira sua conexão e tente novamente.');},12000);
+  (async()=>{try{const raw=await AsyncStorage.getItem(key);cache=raw?JSON.parse(raw):null;if(stopped)return;
+   if(!uid){const state=normalize(cache||createInitial());current.current=state;setState(state);setStatus('device');return;}
+   stop=onSnapshot(doc(db,'users',uid,'app','state'),{includeMetadataChanges:true},snap=>{if(stopped||snap.metadata.hasPendingWrites||snap.metadata.fromCache)return;try{const remote=snap.exists()?snap.data():null,rev=remote?.revision||0;
+    if(remote)remote.state=JSON.parse(remote.stateJson);if(!current.current){let state;if(cache?.pending&&cache.revision===rev){state=normalize(cache.state);dirty.current=true;}else{state=normalize(remote?.state||createInitial());dirty.current=!remote||JSON.stringify(state)!==JSON.stringify(remote.state);if(cache?.pending&&cache.revision!==rev){state=normalize(cache.state);conflicted.current=true;setConflict(true);setError('Sua rotina também mudou em outro dispositivo. Escolha qual versão manter.');}}
+     revision.current=cache?.pending&&conflicted.current?cache.revision:rev;current.current=state;setState(state);setStatus(dirty.current?'pending':'cloud');persist(state);if(dirty.current)setSerial(v=>v+1);
+    }else if(rev===revision.current&&!dirty.current&&!saving.current){setStatus('cloud');setError('');}else if(rev>revision.current&&!saving.current){if(dirty.current){conflicted.current=true;setConflict(true);setStatus('conflict');setError('Sua rotina também mudou em outro dispositivo. Escolha qual versão manter.');}else{revision.current=rev;const state=normalize(remote.state);current.current=state;setState(state);persist(state);setStatus('cloud')}}
+   }catch{setError('Não foi possível ler sua rotina. Seus dados na nuvem foram preservados.');setStatus('error')}},()=>{if(stopped)return;if(!current.current&&cache?.state){current.current=normalize(cache.state);revision.current=cache.revision||0;dirty.current=!!cache.pending;setState(current.current)}setStatus('offline');setError('Não foi possível acessar a nuvem. As mudanças ficam neste dispositivo até sincronizar.');});
+  }catch{if(!stopped){setStatus('error');setError('Não foi possível carregar a rotina. Tente novamente.')}}})();return()=>{stopped=true;alive.current=false;clearTimeout(timeout);stop()};
+ },[uid,key,retry]);
+ useEffect(()=>{if(!uid||!s||!dirty.current||conflicted.current)return;const timer=setTimeout(async()=>{if(saving.current)return;saving.current=true;setStatus('saving');const state=current.current,version=edit.current,expected=revision.current;
+  try{await runTransaction(db,async transaction=>{const ref=doc(db,'users',uid,'app','state'),snap=await transaction.get(ref),remote=snap.exists()?snap.data().revision:0;if(remote!==expected)throw Object.assign(new Error('conflict'),{code:'viva/conflict'});transaction.set(ref,{ownerUid:uid,schemaVersion:1,revision:expected+1,stateJson:JSON.stringify(state),updatedAt:serverTimestamp()})});revision.current=expected+1;if(edit.current===version)dirty.current=false;await persist(current.current);if(alive.current){setError('');setStatus(dirty.current?'pending':'cloud')}}
+  catch(e){if(!alive.current)return;if(e.code==='viva/conflict'){conflicted.current=true;setConflict(true);setStatus('conflict');setError('Sua rotina também mudou em outro dispositivo. Escolha qual versão manter.');}else{setStatus('offline');setError('Ainda não sincronizado. Suas mudanças estão salvas neste dispositivo.');}}finally{saving.current=false;if(alive.current&&dirty.current&&edit.current!==version)setSerial(v=>v+1)}
+ },650);return()=>clearTimeout(timer)},[serial,s,uid]);
+ async function resolveConflict(keepLocal){try{const snap=await getDocFromServer(doc(db,'users',uid,'app','state'));revision.current=snap.exists()?snap.data().revision:0;conflicted.current=false;setConflict(false);setError('');if(!keepLocal){dirty.current=false;const state=normalize(snap.exists()?JSON.parse(snap.data().stateJson):createInitial());current.current=state;setState(state);setStatus('cloud');persist(state);}else{dirty.current=true;edit.current++;setSerial(v=>v+1)}}catch{setError('Conecte-se à internet para resolver a sincronização.')}}
+ return {s,setS,status,error,conflict,resolveConflict,retry(){setError('');if(current.current&&dirty.current){setSerial(v=>v+1)}else setRetry(v=>v+1)}};
+}

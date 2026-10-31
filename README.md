@@ -1,43 +1,40 @@
-# Viva
+# Viva — um dia de cada vez
 
-Aplicativo de hábitos em React Native + Expo, com exportação web para Sites e Vercel. Vivi, a raposinha feita com componentes React Native, é a mascote original.
+React Native + Expo para hábitos e ofensivas. Web em Vercel e Sites; Firebase Authentication e Firestore Standard em São Paulo para contas e dados privados.
 
 ## Executar
 
-`npm ci`, depois `npm run web` ou `npm start`. Para gerar Android localmente: `npm run android` (requer Android Studio, SDK e Java). `npm run build` exporta o web em `dist`. O Android não foi compilado nem testado em dispositivo nesta entrega.
+`npm ci`, depois `npm run web`. `npm run build` exporta a web em `dist`. `npm run android` requer Android Studio, SDK e Java. O Google Sign-In nativo exige um build próprio; não funciona dentro do Expo Go.
 
-## Funcionalidades
+## Contas e nuvem
 
-- Atividades com quantidade, horário, check, remoção e compartilhamento.
-- Histórico local, ofensiva diária e virada de dia pelo fuso do dispositivo.
-- 30 cristais por dia completo e mais 100 a cada sete dias de ofensiva.
-- Bloqueio custa 100 cristais. Um bloqueio protege um dia incompleto automaticamente; sem bloqueio a ofensiva reinicia. Dias protegidos não aumentam o contador.
-- Criação e participação em desafios locais; convites por compartilhamento de texto.
-- Ranking semanal com perfis fictícios explicitamente identificados. XP do usuário baseado na semana atual.
-- Lembretes locais no Android mediante permissão. Na web requer permissão e app aberto; não há Web Push em segundo plano.
+Cadastro mínimo por e-mail/senha, login Google e recuperação de senha. Senhas e tokens Google não ficam no documento de hábitos. Cada UID tem documento privado em `users/{uid}/app/state` e cache separado. Listeners sincronizam dispositivos; revisões transacionais detectam conflitos para evitar sobrescrita silenciosa. A interface distingue salvamento na nuvem, alterações pendentes e modo local.
 
-## Limites desta primeira versão
+A introdução de objetivos aparece uma vez por conta e personaliza a rotina inicial. O modo “Conhecer o Viva neste dispositivo” continua local. A rotina anterior só é importada para uma conta se o usuário marcar essa opção na introdução.
 
-Dados são persistidos via AsyncStorage no dispositivo/navegador. Não há servidor, autenticação, sincronização entre pessoas/dispositivos, validação de resultados nem ranking competitivo real. Os perfis demonstrativos não são contas externas. Compartilhar abre a interface do sistema ou copia texto, sem publicar automaticamente em redes sociais. Desafios compartilhados não sincronizam os participantes. Editar horários existentes e rotinas específicas por dia da semana ainda não foi implementado.
+`firebase.public.json` contém configuração pública cliente e OAuth Web, não uma chave administrativa. Nunca adicione credenciais de serviço, tokens administrativos ou keystores ao cliente ou ao Git.
 
-Próxima etapa: backend com autenticação e grupos, convites com links, ranking semanal calculado no servidor, push web e build Android em dispositivo. A base Expo permite futura versão iOS, ainda não validada.
+## Atividades e Vivi
 
-## Versionamento e publicação
+Atividades com horários, quantidades, 16 ícones e checks. Dia completo rende 30 cristais e, a cada sete dias de ofensiva, mais 100. Um bloqueio custa 100 e protege um dia incompleto sem aumentar o contador. Sem bloqueio, a sequência reinicia. O saldo antigo foi preservado.
 
-Git gerenciado com repositório de origem do Sites. Manifesto em `.openai/hosting.json`. Configuração Vercel em `vercel.json`; a versão web é uma exportação estática.
+A Vivi usa um **sprite sheet real de 32 poses**, com movimentos nos membros, orelhas, cauda e rosto. O player troca quadros em vez de transformar um único desenho. Veja [SPRITES.md](SPRITES.md). Comemoração central e confetes aparecem ao concluir o dia. O cartão para compartilhar é PNG 1080 × 1350 com contador real. As animações respeitam redução de movimento.
 
-O audit do npm identifica avisos na árvore de ferramentas Expo/Metro. A tentativa de correção compatível não eliminou os alertas; mudanças de SDK precisam de nova validação Android.
+Na web, favicon e imagens de notificação acompanham o humor. No Android, o launcher continua com ícone fixo; alertas usam expressões e cores. Google nativo precisa dos certificados SHA-1 de assinatura cadastrados.
 
-## Vivi e compartilhamento
+## Firebase e regras
 
-A Vivi agora usa o mesmo desenho vetorial em todas as telas e artes. Os estados são animada (balanço suave), comemoração (pulos, braços levantados e confetes), preocupada (depois das 21h com ofensiva ativa e atividades pendentes), e brava com o relógio (depois das 23h). As animações respeitam a preferência de reduzir movimento do sistema.
+Projeto `viva-rotina-31out26`, banco Standard `(default)`, região `southamerica-east1`, free tier confirmado. E-mail/senha e Google ativados. Ao adicionar um domínio, atualize a lista real de domínios autorizados do Firebase Auth; a CLI usada não aplicou essa lista a partir de `firebase.json`. Use o alias estável Vercel, não o endereço aleatório de cada deploy, para Google Sign-In.
 
-Concluir o dia abre a comemoração uma vez, sem repeti-la ao recarregar. Toque na Vivi após concluir para rever. O cartão compartilhável é PNG 1080 × 1350, com contador e data reais. Na web, prepare a imagem e toque novamente para compartilhar; sem Web Share de arquivos, use o download. No Android, usa captura de view e a folha de compartilhamento do sistema, ainda sem teste em aparelho.
+Passaram 24 verificações reais com contas fictícias descartáveis: cadastro, leitura/gravação, bloqueio de acesso anônimo, isolamento entre contas e rejeição de proprietários, revisões, campos, tipos, tamanhos e timestamps inválidos. Isso não é uma auditoria completa.
 
-A criação de atividades inclui 16 ícones. Toque no ícone de uma atividade existente para alterá-lo.
+I've set up prototype Security Rules to keep the data in Firestore safe. They are designed to be secure for private, UID-scoped app data with bounded payloads, immutable ownership, server timestamps, and revision checks. However, you should review and verify them before broadly sharing your app. If you'd like, I can help you harden these rules.
 
-O bloqueio de ofensiva mantém o saldo antigo de gelos, sem perda de dados. O novo símbolo é uma chama azul dentro de um cristal congelado.
+Os hábitos ficam em JSON privado limitado a 262144 caracteres. As regras protegem a propriedade e a estrutura do documento; não verificam se a pessoa realmente realizou as atividades. Rankings e participantes continuam demonstrativos.
 
-Na web, o favicon e as imagens de notificações acompanham o humor. No Android, o ícone instalado é a Vivi animada estática; a troca automática do launcher e do pequeno ícone de notificação ainda não está implementada. Os alertas locais usam expressões no título e cores por humor, com cancelamento após completar o dia. Não há execução de animação dentro das notificações.
+## Validar e publicar
 
-Validação: `node checks.cjs` e `node mascot-checks.cjs`. Opcionalmente passe um PNG gerado como argumento ao segundo comando para verificar suas dimensões. Os assets de ícone podem ser regenerados com `node scripts/generate-mascot-assets.cjs`.
+`node checks.cjs`, `node mascot-checks.cjs` e `npm run build`.
+
+Siga [README-GOOGLE-PLAY.md](README-GOOGLE-PLAY.md) para gerar APK/AAB, configurar assinatura/SHA-1 e preparar a ficha da loja. A publicação web não comprova geração de AAB nem testes em aparelho. iOS ainda não foi validado.
+

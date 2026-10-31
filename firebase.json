@@ -1,0 +1,24 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "database": "(default)",
+    "location": "southamerica-east1"
+  },
+  "auth": {
+    "authorizedDomains": [
+      "localhost",
+      "viva-rouge-delta.vercel.app",
+      "viva-rotina-quest.reedyox.chatgpt.site",
+      "viva-rotina-31out26.firebaseapp.com",
+      "viva-rotina-31out26.web.app"
+    ],
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Viva Rotina",
+        "supportEmail": "michaellb17@gmail.com"
+      }
+    }
+  }
+}

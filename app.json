@@ -12,11 +12,11 @@
       "bundler": "metro",
       "output": "single",
       "name": "Viva — sua rotina ganha vida",
-      "favicon": "./assets/vivi-happy.png"
+      "favicon": "./assets/vivi-face-icon.png"
     },
     "plugins": [
       "expo-notifications"
     ],
-    "icon": "./assets/vivi-happy.png"
+    "icon": "./assets/vivi-face-icon.png"
   }
 }

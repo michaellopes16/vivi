@@ -1,0 +1,134 @@
+# Publicar o Viva na Google Play
+
+Guia preparado em 31/10/2026. A publicação web na Vercel não gera o aplicativo Android: para a loja, gere um **Android App Bundle assinado (`.aab`)**. O perfil `preview` gera um `.apk` apenas para instalar e testar. Este guia não afirma que um AAB já foi compilado ou aprovado pela Google Play.
+
+## 1. Arquivos do projeto
+
+| Arquivo | Finalidade |
+| --- | --- |
+| `app.json` e `app.config.js` | Nome, pacote Android, ícone e plugins nativos |
+| `eas.json` | Perfis APK de teste e AAB de produção |
+| `firebase.public.json` | Configuração pública do app Firebase; não é uma chave administrativa |
+| `firebase.json`, `firestore.rules`, `firestore.indexes.json` | Provedores de acesso e banco privado por UID |
+| `google-services.json` | Configuração Android baixada do Firebase; arquivo ignorado pelo Git |
+| `assets/vivi-face-icon.png` | Ícone fonte de 1024 × 1024 |
+| `assets/play/icon-512.png` | Ícone da ficha da loja, 512 × 512 |
+| `assets/play/feature-1024x500.png` | Arte de destaque, 1024 × 500 |
+| `assets/vivi-actions-sheet.png` e `sprite-config.js` | Sprite sheet de 32 poses e sequências de animação |
+
+Os assets de marca podem ser gerados novamente com `node scripts/generate-brand-assets.cjs`. O sprite sheet original foi gerado com o ImageGen a partir da Vivi, com quatro linhas de oito poses e fundo transparente. Não substitua o sprite sheet por um ícone estático.
+
+## 2. Preparar as contas e o ambiente
+
+Você precisa de uma conta Expo e uma conta de desenvolvedor Google Play Console habilitada. A conta Google Play e eventuais condições/custos da loja são separados do plano gratuito Firebase.
+
+Na pasta do aplicativo:
+
+```powershell
+npm ci
+npx expo-doctor
+npx eas-cli@latest login
+npx eas-cli@latest init
+```
+
+O `eas init` associa o projeto à sua conta Expo e preenche o `extra.eas.projectId`. Revise o proprietário e mantenha esse identificador para as próximas versões. Não invente um projectId.
+
+O pacote atual é `com.viva.rotina`. Verifique sua disponibilidade antes da primeira publicação. Depois que o app estiver na loja, mantenha o mesmo pacote para publicar atualizações.
+
+O SDK Expo 54 usa Android API 36. Em 31/10/2026, a regra de envio de apps novos/atualizações é API 36 ou superior. Confira o nível efetivo no AAB e as exigências da loja na data do envio. Fontes: [Expo SDK 54](https://expo.dev/blog/expo-sdk-upgrade-guide), [requisitos de API da Google Play](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en).
+
+## 3. Firebase e login Google no Android
+
+O projeto Firebase do Viva é `viva-rotina-31out26`. O banco Standard `(default)` fica em `southamerica-east1` (São Paulo). Nunca configure o banco em modo de teste com leitura pública.
+
+Faça login e obtenha a configuração do aplicativo Android:
+
+```powershell
+npx -y firebase-tools@latest login
+npx -y firebase-tools@latest apps:list --project viva-rotina-31out26
+```
+
+Se ainda não houver um app Android com o pacote correto:
+
+```powershell
+npx -y firebase-tools@latest apps:create ANDROID "Viva Android" --package-name com.viva.rotina --project viva-rotina-31out26
+```
+
+Copie o **appId Android retornado** e baixe sua configuração:
+
+```powershell
+npx -y firebase-tools@latest apps:sdkconfig ANDROID 1:887075617190:android:60cb6f2c9dc15e2b3b3767 --project viva-rotina-31out26 --out google-services.json
+```
+
+`1:887075617190:android:60cb6f2c9dc15e2b3b3767` é o appId real do Android neste projeto, não o nome do pacote. `app.config.js` inclui o arquivo no build quando ele está presente. Não coloque uma chave de conta de serviço neste arquivo.
+
+### Certificados SHA-1
+
+Login Google em Android precisa do pacote e dos certificados de assinatura corretos. Consulte a assinatura do EAS:
+
+```powershell
+npx eas-cli@latest credentials --platform android
+```
+
+Cadastre o SHA-1 da assinatura de teste/upload no app Android Firebase:
+
+```powershell
+npx -y firebase-tools@latest apps:android:sha:create 1:887075617190:android:60cb6f2c9dc15e2b3b3767 SEU_SHA1 --project viva-rotina-31out26
+```
+
+Ao habilitar **Play App Signing**, cadastre também o SHA-1 do certificado de assinatura da Google Play, disponível no Play Console. Essa assinatura pode ser diferente da chave de upload. Depois baixe novamente `google-services.json` e refaça o build.
+
+O login nativo usa `@react-native-google-signin/google-signin`. O `googleWebClientId` em `firebase.public.json` ou `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` deve ser o cliente OAuth **Web** do mesmo projeto. Não use o clientId Android como webClientId. Não inclua o client secret no aplicativo. Esse módulo exige um build nativo e não funciona dentro do Expo Go.
+
+Fonte: [Google authentication no Expo](https://docs.expo.dev/guides/google-authentication/).
+
+## 4. Gerar APK para testar em aparelho
+
+```powershell
+npx eas-cli@latest build --platform android --profile preview
+```
+
+Permita que o EAS gerencie a keystore se você ainda não tiver uma chave. Guarde cópia segura da chave e das informações de recuperação; não as adicione ao Git. Baixe o APK pelo link retornado pelo EAS e instale no aparelho.
+
+Teste cadastro, login/sair/trocar usuário, Google, recuperação de senha, objetivos aparecendo uma vez por conta, sincronização entre dois aparelhos, uso offline e retorno da conexão, notificações e animações com a opção de reduzir movimento do Android.
+
+## 5. Gerar o AAB da loja
+
+```powershell
+npx eas-cli@latest build --platform android --profile production
+```
+
+Baixe o `.aab` no link do build. O perfil de produção usa `app-bundle` e incrementa o versionCode remotamente. Não tente enviar um APK de preview como o bundle de publicação. Confira a versão e o pacote antes de cada envio.
+
+Fontes: [build Android de produção](https://docs.expo.dev/tutorial/eas/android-production-build/), [EAS Submit Android](https://docs.expo.dev/submit/android/).
+
+## 6. Preparar a ficha da Google Play
+
+No Play Console, crie o app e configure:
+
+- Nome “Viva”, idioma, categoria e endereço de suporte do responsável.
+- Ícone 512 × 512, arte 1024 × 500 e capturas **reais do Android**. Os arquivos de marca estão em `assets/play/`; as capturas precisam ser obtidas no aparelho ou emulador testado.
+- Política de privacidade pública e formulário Segurança dos dados coerentes com Firebase Auth, e-mail/Google e histórico de hábitos.
+- Classificação indicativa, público-alvo, declaração de anúncios e instruções de acesso para revisão quando solicitadas.
+- Caminho de exclusão de conta dentro do app e um endereço web para solicitar exclusão. A existência de login implica essa exigência da loja; não declare uma funcionalidade que ainda não tiver sido validada.
+- Descrição fiel: hábitos, ofensivas, bloqueios, cristais e sincronização. Os rankings e participantes demonstrativos não devem ser anunciados como competição real entre usuários.
+
+Fontes: [exclusão de conta](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en-EN), [Segurança dos dados](https://support.google.com/googleplay/android-developer/answer/10787469).
+
+## 7. Enviar primeiro para testes
+
+O primeiro AAB normalmente deve ser enviado manualmente pelo Play Console, na faixa de teste interno. Depois você pode configurar uma conta de serviço com as permissões necessárias para o EAS Submit. Armazene a chave dessa conta fora do repositório e configure-a no EAS; ela não faz parte do app cliente.
+
+```powershell
+npx eas-cli@latest submit --platform android --profile production --latest
+```
+
+O perfil fornecido usa teste **interno** e release **rascunho**, para revisão antes de liberar. Não muda automaticamente para produção. Fonte: [primeiro envio manual](https://docs.expo.dev/submit/android-manual/).
+
+Contas pessoais Google Play criadas após 13/11/2023 precisam, conforme a regra consultada em 31/10/2026, de teste fechado com pelo menos 12 testadores inscritos continuamente por 14 dias antes de solicitar acesso à produção. Consulte as condições aplicáveis à sua conta: [requisitos de testes](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en).
+
+## 8. Estado desta entrega
+
+O código, os perfis de build e este procedimento estão preparados. A geração de um AAB, a validação em aparelho, o cadastro dos certificados finais de assinatura e a aprovação da loja são etapas próprias; não são comprovadas pela publicação web. Não habilite cobrança/Blaze apenas para usar Auth e o banco deste projeto: acompanhe os limites gratuitos e avalie qualquer mudança de plano antes de aceitá-la.
+
+O arquivo `.easignore` inclui o `google-services.json` no upload nativo, embora o Git o ignore. Ele é configuração pública cliente; mantenha chaves administrativas e arquivos de assinatura fora desse upload. Os provedores e domínios web já foram configurados; a assinatura Android final ainda precisa ser cadastrada e testada.

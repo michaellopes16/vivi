@@ -1,0 +1,18 @@
+.git/
+node_modules/
+dist/
+.expo/
+.firebase/
+.vercel/
+.sites-runtime/
+.secrets/
+.env*
+firebase-debug*
+firestore-debug*
+ui-debug*
+*.keystore
+*.jks
+service-account*.json
+credentials.json
+*.tar.gz
+# Public google-services.json is intentionally included in EAS uploads.
