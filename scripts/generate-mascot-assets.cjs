@@ -1,0 +1,3 @@
+const fs=require('fs'),path=require('path'),vm=require('vm');
+const {Resvg}=require('@resvg/resvg-js');
+async function main(){const context={};vm.createContext(context);vm.runInContext(fs.readFileSync('mascot-art.js','utf8').replaceAll('export ',''),context);fs.mkdirSync('assets',{recursive:true});for(const mood of ['happy','celebrate','worried','angry']){const svg=vm.runInContext(`iconSvg('${mood}')`,context);fs.writeFileSync(`assets/vivi-${mood}.svg`,svg);fs.writeFileSync(`assets/vivi-${mood}.png`,new Resvg(svg,{fitTo:{mode:'width',value:1024}}).render().asPng());}console.log('Ícones da Vivi gerados.');}main().catch(e=>{console.error(e.message);process.exitCode=1});

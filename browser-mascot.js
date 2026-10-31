@@ -1,0 +1,4 @@
+import {iconSvg} from './mascot-art';
+const images={};
+export function setBrowserMood(mood){if(typeof document==='undefined')return;let icon=document.querySelector('link[rel="icon"]');if(!icon){icon=document.createElement('link');icon.rel='icon';document.head.appendChild(icon);}icon.type='image/svg+xml';icon.href=`data:image/svg+xml,${encodeURIComponent(iconSvg(mood))}`;}
+export function notificationArt(mood){if(images[mood])return images[mood];images[mood]=new Promise(resolve=>{const image=new Image();image.onload=()=>{const canvas=document.createElement('canvas');canvas.width=192;canvas.height=192;const ctx=canvas.getContext('2d');ctx.drawImage(image,0,0);resolve(canvas.toDataURL('image/png'));};image.onerror=()=>resolve(undefined);image.src=`data:image/svg+xml,${encodeURIComponent(iconSvg(mood))}`;});return images[mood];}

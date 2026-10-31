@@ -1,0 +1,1 @@
+export function moodFor({complete=false,pending=0,streak=0,hour=0}){if(complete)return 'celebrate';if(!pending||!streak)return 'happy';if(hour>=23)return 'angry';if(hour>=21)return 'worried';return 'happy';}

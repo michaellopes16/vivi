@@ -1,1 +1,22 @@
-{"expo":{"name":"Viva","slug":"viva-rotina","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","android":{"package":"com.viva.rotina"},"web":{"bundler":"metro","output":"single","name":"Viva — sua rotina ganha vida"},"plugins":["expo-notifications"]}}
+{
+  "expo": {
+    "name": "Viva",
+    "slug": "viva-rotina",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.viva.rotina"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Viva — sua rotina ganha vida",
+      "favicon": "./assets/vivi-happy.png"
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "icon": "./assets/vivi-happy.png"
+  }
+}

@@ -1,0 +1,4 @@
+import React from 'react';
+import {View,Text,Pressable} from 'react-native';
+export const activityIcons=[['💧','Água'],['🏋️','Academia'],['👟','Cardio'],['🥑','Alimentação'],['🌙','Sono'],['📚','Leitura'],['🧘','Meditação'],['💊','Cuidados'],['🧹','Casa'],['💻','Trabalho'],['🎨','Criatividade'],['🐾','Pets'],['🚲','Bicicleta'],['🌱','Natureza'],['📝','Estudo'],['✨','Pessoal']];
+export default function IconChoices({value,onChange}){return <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>{activityIcons.map(([icon,label])=><Pressable key={icon} accessibilityRole='button' accessibilityLabel={`Ícone ${label}`} accessibilityState={{selected:value===icon}} onPress={()=>onChange(icon)} style={{width:49,height:49,borderRadius:13,backgroundColor:value===icon?'#FCE3D1':'#F6F6F0',borderWidth:2,borderColor:value===icon?'#F16A3B':'transparent',alignItems:'center',justifyContent:'center'}}><Text style={{fontSize:24}}>{icon}</Text></Pressable>)}</View>}

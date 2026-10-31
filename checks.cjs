@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const source=fs.readFileSync('App.js','utf8');
-const start=source.indexOf('export function settle');const end=source.indexOf('function Fox',start);
+const start=source.indexOf('export function settle');const end=source.indexOf('const demos',start);
 const ctx={};vm.createContext(ctx);vm.runInContext(source.slice(start,end).replace('export ',''),ctx);
 let base={date:'2026-10-28',freezes:1,history:{'2026-10-27':'done'},tasks:[{count:1}]};
 let rolled=ctx.settle(base,'2026-10-30');
