@@ -215,7 +215,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -240,9 +240,11 @@
         "withCoat": "assets/fox/A07-with-coat.png",
         "thumb": "assets/fox/A07-thumb.png"
       },
-      "outsideUnchanged": 1024887,
+      "outsideUnchanged": 1026532,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A08",
@@ -250,7 +252,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -275,9 +277,11 @@
         "withCoat": "assets/fox/A08-with-coat.png",
         "thumb": "assets/fox/A08-thumb.png"
       },
-      "outsideUnchanged": 1024782,
+      "outsideUnchanged": 1025422,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A09",
@@ -285,7 +289,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -310,9 +314,11 @@
         "withCoat": "assets/fox/A09-with-coat.png",
         "thumb": "assets/fox/A09-thumb.png"
       },
-      "outsideUnchanged": 1022349,
+      "outsideUnchanged": 1023556,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A10",
@@ -320,7 +326,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -345,9 +351,11 @@
         "withCoat": "assets/fox/A10-with-coat.png",
         "thumb": "assets/fox/A10-thumb.png"
       },
-      "outsideUnchanged": 1029787,
+      "outsideUnchanged": 1028694,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A11",
@@ -355,7 +363,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -380,9 +388,11 @@
         "withCoat": "assets/fox/A11-with-coat.png",
         "thumb": "assets/fox/A11-thumb.png"
       },
-      "outsideUnchanged": 1015668,
+      "outsideUnchanged": 1018442,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A12",
@@ -390,7 +400,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -415,9 +425,11 @@
         "withCoat": "assets/fox/A12-with-coat.png",
         "thumb": "assets/fox/A12-thumb.png"
       },
-      "outsideUnchanged": 1034238,
+      "outsideUnchanged": 1037978,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "fox-A13",
@@ -425,7 +437,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -450,7 +462,9 @@
         "thumb": "assets/fox/A13-thumb.png"
       },
       "outsideUnchanged": 1041646,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "fox-A14",
@@ -458,7 +472,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -483,7 +497,9 @@
         "thumb": "assets/fox/A14-thumb.png"
       },
       "outsideUnchanged": 1041833,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "fox-A15",
@@ -491,7 +507,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -516,7 +532,9 @@
         "thumb": "assets/fox/A15-thumb.png"
       },
       "outsideUnchanged": 1040046,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "fox-A16",
@@ -524,7 +542,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -549,7 +567,9 @@
         "thumb": "assets/fox/A16-thumb.png"
       },
       "outsideUnchanged": 1042680,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "fox-A17",
@@ -557,7 +577,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -582,7 +602,9 @@
         "thumb": "assets/fox/A17-thumb.png"
       },
       "outsideUnchanged": 1043423,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "fox-A18",
@@ -590,7 +612,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
       "canvas": [
         1024,
@@ -615,7 +637,9 @@
         "thumb": "assets/fox/A18-thumb.png"
       },
       "outsideUnchanged": 1045404,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A01",
@@ -821,7 +845,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -846,9 +870,11 @@
         "withCoat": "assets/cat/A07-with-coat.png",
         "thumb": "assets/cat/A07-thumb.png"
       },
-      "outsideUnchanged": 1020943,
+      "outsideUnchanged": 1027157,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A08",
@@ -856,7 +882,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -881,9 +907,11 @@
         "withCoat": "assets/cat/A08-with-coat.png",
         "thumb": "assets/cat/A08-thumb.png"
       },
-      "outsideUnchanged": 1019997,
+      "outsideUnchanged": 1026608,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A09",
@@ -891,7 +919,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -916,9 +944,11 @@
         "withCoat": "assets/cat/A09-with-coat.png",
         "thumb": "assets/cat/A09-thumb.png"
       },
-      "outsideUnchanged": 1017274,
+      "outsideUnchanged": 1024212,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A10",
@@ -926,7 +956,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -951,9 +981,11 @@
         "withCoat": "assets/cat/A10-with-coat.png",
         "thumb": "assets/cat/A10-thumb.png"
       },
-      "outsideUnchanged": 1023600,
+      "outsideUnchanged": 1028895,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A11",
@@ -961,7 +993,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -986,9 +1018,11 @@
         "withCoat": "assets/cat/A11-with-coat.png",
         "thumb": "assets/cat/A11-thumb.png"
       },
-      "outsideUnchanged": 1011333,
+      "outsideUnchanged": 1018910,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A12",
@@ -996,7 +1030,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1021,9 +1055,11 @@
         "withCoat": "assets/cat/A12-with-coat.png",
         "thumb": "assets/cat/A12-thumb.png"
       },
-      "outsideUnchanged": 1032519,
+      "outsideUnchanged": 1036859,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "cat-A13",
@@ -1031,7 +1067,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1055,8 +1091,10 @@
         "withCoat": "assets/cat/A13-with-coat.png",
         "thumb": "assets/cat/A13-thumb.png"
       },
-      "outsideUnchanged": 1043482,
-      "borderPixels": 0
+      "outsideUnchanged": 1042967,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A14",
@@ -1064,7 +1102,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1088,8 +1126,10 @@
         "withCoat": "assets/cat/A14-with-coat.png",
         "thumb": "assets/cat/A14-thumb.png"
       },
-      "outsideUnchanged": 1043620,
-      "borderPixels": 0
+      "outsideUnchanged": 1043117,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A15",
@@ -1097,7 +1137,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1121,8 +1161,10 @@
         "withCoat": "assets/cat/A15-with-coat.png",
         "thumb": "assets/cat/A15-thumb.png"
       },
-      "outsideUnchanged": 1042315,
-      "borderPixels": 0
+      "outsideUnchanged": 1041681,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A16",
@@ -1130,7 +1172,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1154,8 +1196,10 @@
         "withCoat": "assets/cat/A16-with-coat.png",
         "thumb": "assets/cat/A16-thumb.png"
       },
-      "outsideUnchanged": 1044234,
-      "borderPixels": 0
+      "outsideUnchanged": 1043807,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A17",
@@ -1163,7 +1207,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1187,8 +1231,10 @@
         "withCoat": "assets/cat/A17-with-coat.png",
         "thumb": "assets/cat/A17-thumb.png"
       },
-      "outsideUnchanged": 1044772,
-      "borderPixels": 0
+      "outsideUnchanged": 1044382,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "cat-A18",
@@ -1196,7 +1242,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
       "canvas": [
         1024,
@@ -1220,8 +1266,10 @@
         "withCoat": "assets/cat/A18-with-coat.png",
         "thumb": "assets/cat/A18-thumb.png"
       },
-      "outsideUnchanged": 1046240,
-      "borderPixels": 0
+      "outsideUnchanged": 1046010,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "lion-A01",
@@ -1427,7 +1475,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1452,9 +1500,11 @@
         "withCoat": "assets/lion/A07-with-coat.png",
         "thumb": "assets/lion/A07-thumb.png"
       },
-      "outsideUnchanged": 1024300,
+      "outsideUnchanged": 1026486,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A08",
@@ -1462,7 +1512,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1487,9 +1537,11 @@
         "withCoat": "assets/lion/A08-with-coat.png",
         "thumb": "assets/lion/A08-thumb.png"
       },
-      "outsideUnchanged": 1023752,
+      "outsideUnchanged": 1025168,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A09",
@@ -1497,7 +1549,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1522,9 +1574,11 @@
         "withCoat": "assets/lion/A09-with-coat.png",
         "thumb": "assets/lion/A09-thumb.png"
       },
-      "outsideUnchanged": 1021426,
+      "outsideUnchanged": 1024537,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A10",
@@ -1532,7 +1586,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1557,9 +1611,11 @@
         "withCoat": "assets/lion/A10-with-coat.png",
         "thumb": "assets/lion/A10-thumb.png"
       },
-      "outsideUnchanged": 1027733,
+      "outsideUnchanged": 1026499,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A11",
@@ -1567,7 +1623,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1592,9 +1648,11 @@
         "withCoat": "assets/lion/A11-with-coat.png",
         "thumb": "assets/lion/A11-thumb.png"
       },
-      "outsideUnchanged": 1015039,
+      "outsideUnchanged": 1019874,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A12",
@@ -1602,7 +1660,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1627,9 +1685,11 @@
         "withCoat": "assets/lion/A12-with-coat.png",
         "thumb": "assets/lion/A12-thumb.png"
       },
-      "outsideUnchanged": 1033830,
+      "outsideUnchanged": 1038072,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "lion-A13",
@@ -1637,7 +1697,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1661,9 +1721,10 @@
         "withCoat": "assets/lion/A13-with-coat.png",
         "thumb": "assets/lion/A13-thumb.png"
       },
-      "outsideUnchanged": 1037274,
+      "outsideUnchanged": 1037996,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "lion-A14",
@@ -1671,7 +1732,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1695,9 +1756,10 @@
         "withCoat": "assets/lion/A14-with-coat.png",
         "thumb": "assets/lion/A14-thumb.png"
       },
-      "outsideUnchanged": 1037584,
+      "outsideUnchanged": 1038285,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "lion-A15",
@@ -1705,7 +1767,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1729,9 +1791,10 @@
         "withCoat": "assets/lion/A15-with-coat.png",
         "thumb": "assets/lion/A15-thumb.png"
       },
-      "outsideUnchanged": 1034658,
+      "outsideUnchanged": 1035555,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "lion-A16",
@@ -1739,7 +1802,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1763,9 +1826,10 @@
         "withCoat": "assets/lion/A16-with-coat.png",
         "thumb": "assets/lion/A16-thumb.png"
       },
-      "outsideUnchanged": 1038993,
+      "outsideUnchanged": 1039594,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "lion-A17",
@@ -1773,7 +1837,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1797,9 +1861,10 @@
         "withCoat": "assets/lion/A17-with-coat.png",
         "thumb": "assets/lion/A17-thumb.png"
       },
-      "outsideUnchanged": 1040212,
+      "outsideUnchanged": 1040719,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "lion-A18",
@@ -1807,7 +1872,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
       "canvas": [
         1024,
@@ -1831,9 +1896,10 @@
         "withCoat": "assets/lion/A18-with-coat.png",
         "thumb": "assets/lion/A18-thumb.png"
       },
-      "outsideUnchanged": 1043408,
+      "outsideUnchanged": 1043732,
       "borderPixels": 0,
-      "reviewFinding": "Posição abaixo da juba é provisória: rever encaixe com pescoço e gola."
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente.",
+      "fitRevision": 3
     },
     {
       "key": "horse-A01",
@@ -2039,7 +2105,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2064,9 +2130,11 @@
         "withCoat": "assets/horse/A07-with-coat.png",
         "thumb": "assets/horse/A07-thumb.png"
       },
-      "outsideUnchanged": 1032977,
+      "outsideUnchanged": 1033964,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A08",
@@ -2074,7 +2142,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2099,9 +2167,11 @@
         "withCoat": "assets/horse/A08-with-coat.png",
         "thumb": "assets/horse/A08-thumb.png"
       },
-      "outsideUnchanged": 1032654,
+      "outsideUnchanged": 1033440,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A09",
@@ -2109,7 +2179,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2134,9 +2204,11 @@
         "withCoat": "assets/horse/A09-with-coat.png",
         "thumb": "assets/horse/A09-thumb.png"
       },
-      "outsideUnchanged": 1031700,
+      "outsideUnchanged": 1032375,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A10",
@@ -2144,7 +2216,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2169,9 +2241,11 @@
         "withCoat": "assets/horse/A10-with-coat.png",
         "thumb": "assets/horse/A10-thumb.png"
       },
-      "outsideUnchanged": 1033557,
+      "outsideUnchanged": 1034112,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A11",
@@ -2179,7 +2253,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2204,9 +2278,11 @@
         "withCoat": "assets/horse/A11-with-coat.png",
         "thumb": "assets/horse/A11-thumb.png"
       },
-      "outsideUnchanged": 1028503,
+      "outsideUnchanged": 1029545,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A12",
@@ -2214,7 +2290,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2239,9 +2315,11 @@
         "withCoat": "assets/horse/A12-with-coat.png",
         "thumb": "assets/horse/A12-thumb.png"
       },
-      "outsideUnchanged": 1039310,
+      "outsideUnchanged": 1040096,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "horse-A13",
@@ -2249,7 +2327,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2273,8 +2351,10 @@
         "withCoat": "assets/horse/A13-with-coat.png",
         "thumb": "assets/horse/A13-thumb.png"
       },
-      "outsideUnchanged": 1044430,
-      "borderPixels": 0
+      "outsideUnchanged": 1043482,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "horse-A14",
@@ -2282,7 +2362,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2306,8 +2386,10 @@
         "withCoat": "assets/horse/A14-with-coat.png",
         "thumb": "assets/horse/A14-thumb.png"
       },
-      "outsideUnchanged": 1044542,
-      "borderPixels": 0
+      "outsideUnchanged": 1043620,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "horse-A15",
@@ -2315,7 +2397,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2339,8 +2421,10 @@
         "withCoat": "assets/horse/A15-with-coat.png",
         "thumb": "assets/horse/A15-thumb.png"
       },
-      "outsideUnchanged": 1043486,
-      "borderPixels": 0
+      "outsideUnchanged": 1042315,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "horse-A16",
@@ -2348,7 +2432,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2372,8 +2456,10 @@
         "withCoat": "assets/horse/A16-with-coat.png",
         "thumb": "assets/horse/A16-thumb.png"
       },
-      "outsideUnchanged": 1045041,
-      "borderPixels": 0
+      "outsideUnchanged": 1044234,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "horse-A17",
@@ -2381,7 +2467,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2405,8 +2491,10 @@
         "withCoat": "assets/horse/A17-with-coat.png",
         "thumb": "assets/horse/A17-thumb.png"
       },
-      "outsideUnchanged": 1045461,
-      "borderPixels": 0
+      "outsideUnchanged": 1044772,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "horse-A18",
@@ -2414,7 +2502,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
       "canvas": [
         1024,
@@ -2438,8 +2526,10 @@
         "withCoat": "assets/horse/A18-with-coat.png",
         "thumb": "assets/horse/A18-thumb.png"
       },
-      "outsideUnchanged": 1046671,
-      "borderPixels": 0
+      "outsideUnchanged": 1046240,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A01",
@@ -2645,7 +2735,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2670,9 +2760,11 @@
         "withCoat": "assets/frog/A07-with-coat.png",
         "thumb": "assets/frog/A07-thumb.png"
       },
-      "outsideUnchanged": 1036925,
+      "outsideUnchanged": 1038980,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A08",
@@ -2680,7 +2772,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2705,9 +2797,11 @@
         "withCoat": "assets/frog/A08-with-coat.png",
         "thumb": "assets/frog/A08-thumb.png"
       },
-      "outsideUnchanged": 1036034,
+      "outsideUnchanged": 1038253,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A09",
@@ -2715,7 +2809,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2740,9 +2834,11 @@
         "withCoat": "assets/frog/A09-with-coat.png",
         "thumb": "assets/frog/A09-thumb.png"
       },
-      "outsideUnchanged": 1035649,
+      "outsideUnchanged": 1037940,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A10",
@@ -2750,7 +2846,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2775,9 +2871,11 @@
         "withCoat": "assets/frog/A10-with-coat.png",
         "thumb": "assets/frog/A10-thumb.png"
       },
-      "outsideUnchanged": 1036747,
+      "outsideUnchanged": 1038852,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A11",
@@ -2785,7 +2883,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2810,9 +2908,11 @@
         "withCoat": "assets/frog/A11-with-coat.png",
         "thumb": "assets/frog/A11-thumb.png"
       },
-      "outsideUnchanged": 1033712,
+      "outsideUnchanged": 1036336,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A aba se aproxima/sobrepõe aos olhos salientes; reduzir ou redesenhar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A12",
@@ -2820,7 +2920,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2845,9 +2945,11 @@
         "withCoat": "assets/frog/A12-with-coat.png",
         "thumb": "assets/frog/A12-thumb.png"
       },
-      "outsideUnchanged": 1042536,
+      "outsideUnchanged": 1043605,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "frog-A13",
@@ -2855,7 +2957,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2879,8 +2981,10 @@
         "withCoat": "assets/frog/A13-with-coat.png",
         "thumb": "assets/frog/A13-thumb.png"
       },
-      "outsideUnchanged": 1033556,
-      "borderPixels": 0
+      "outsideUnchanged": 1034303,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A14",
@@ -2888,7 +2992,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2912,8 +3016,10 @@
         "withCoat": "assets/frog/A14-with-coat.png",
         "thumb": "assets/frog/A14-thumb.png"
       },
-      "outsideUnchanged": 1033967,
-      "borderPixels": 0
+      "outsideUnchanged": 1034706,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A15",
@@ -2921,7 +3027,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2945,8 +3051,10 @@
         "withCoat": "assets/frog/A15-with-coat.png",
         "thumb": "assets/frog/A15-thumb.png"
       },
-      "outsideUnchanged": 1030070,
-      "borderPixels": 0
+      "outsideUnchanged": 1030985,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A16",
@@ -2954,7 +3062,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -2978,8 +3086,10 @@
         "withCoat": "assets/frog/A16-with-coat.png",
         "thumb": "assets/frog/A16-thumb.png"
       },
-      "outsideUnchanged": 1035844,
-      "borderPixels": 0
+      "outsideUnchanged": 1036469,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A17",
@@ -2987,7 +3097,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -3011,8 +3121,10 @@
         "withCoat": "assets/frog/A17-with-coat.png",
         "thumb": "assets/frog/A17-thumb.png"
       },
-      "outsideUnchanged": 1037485,
-      "borderPixels": 0
+      "outsideUnchanged": 1038034,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "frog-A18",
@@ -3020,7 +3132,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
       "canvas": [
         1024,
@@ -3044,8 +3156,10 @@
         "withCoat": "assets/frog/A18-with-coat.png",
         "thumb": "assets/frog/A18-thumb.png"
       },
-      "outsideUnchanged": 1041706,
-      "borderPixels": 0
+      "outsideUnchanged": 1042043,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A01",
@@ -3251,7 +3365,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3276,9 +3390,11 @@
         "withCoat": "assets/otter/A07-with-coat.png",
         "thumb": "assets/otter/A07-thumb.png"
       },
-      "outsideUnchanged": 1008814,
+      "outsideUnchanged": 1015626,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A08",
@@ -3286,7 +3402,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3311,9 +3427,11 @@
         "withCoat": "assets/otter/A08-with-coat.png",
         "thumb": "assets/otter/A08-thumb.png"
       },
-      "outsideUnchanged": 1005768,
+      "outsideUnchanged": 1013128,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A09",
@@ -3321,7 +3439,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3346,9 +3464,11 @@
         "withCoat": "assets/otter/A09-with-coat.png",
         "thumb": "assets/otter/A09-thumb.png"
       },
-      "outsideUnchanged": 1004365,
+      "outsideUnchanged": 1012017,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A10",
@@ -3356,7 +3476,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3381,9 +3501,11 @@
         "withCoat": "assets/otter/A10-with-coat.png",
         "thumb": "assets/otter/A10-thumb.png"
       },
-      "outsideUnchanged": 1008235,
+      "outsideUnchanged": 1015156,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A11",
@@ -3391,7 +3513,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3416,9 +3538,11 @@
         "withCoat": "assets/otter/A11-with-coat.png",
         "thumb": "assets/otter/A11-thumb.png"
       },
-      "outsideUnchanged": 997620,
+      "outsideUnchanged": 1006605,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A12",
@@ -3426,7 +3550,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3451,9 +3575,11 @@
         "withCoat": "assets/otter/A12-with-coat.png",
         "thumb": "assets/otter/A12-thumb.png"
       },
-      "outsideUnchanged": 1028222,
+      "outsideUnchanged": 1031584,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "otter-A13",
@@ -3461,7 +3587,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3485,8 +3611,10 @@
         "withCoat": "assets/otter/A13-with-coat.png",
         "thumb": "assets/otter/A13-thumb.png"
       },
-      "outsideUnchanged": 1035053,
-      "borderPixels": 0
+      "outsideUnchanged": 1035789,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A14",
@@ -3494,7 +3622,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3518,8 +3646,10 @@
         "withCoat": "assets/otter/A14-with-coat.png",
         "thumb": "assets/otter/A14-thumb.png"
       },
-      "outsideUnchanged": 1035416,
-      "borderPixels": 0
+      "outsideUnchanged": 1036137,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A15",
@@ -3527,7 +3657,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3551,8 +3681,10 @@
         "withCoat": "assets/otter/A15-with-coat.png",
         "thumb": "assets/otter/A15-thumb.png"
       },
-      "outsideUnchanged": 1031903,
-      "borderPixels": 0
+      "outsideUnchanged": 1032822,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A16",
@@ -3560,7 +3692,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3584,8 +3716,10 @@
         "withCoat": "assets/otter/A16-with-coat.png",
         "thumb": "assets/otter/A16-thumb.png"
       },
-      "outsideUnchanged": 1037104,
-      "borderPixels": 0
+      "outsideUnchanged": 1037733,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A17",
@@ -3593,7 +3727,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3617,8 +3751,10 @@
         "withCoat": "assets/otter/A17-with-coat.png",
         "thumb": "assets/otter/A17-thumb.png"
       },
-      "outsideUnchanged": 1038573,
-      "borderPixels": 0
+      "outsideUnchanged": 1039114,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "otter-A18",
@@ -3626,7 +3762,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
       "canvas": [
         1024,
@@ -3650,8 +3786,10 @@
         "withCoat": "assets/otter/A18-with-coat.png",
         "thumb": "assets/otter/A18-thumb.png"
       },
-      "outsideUnchanged": 1042388,
-      "borderPixels": 0
+      "outsideUnchanged": 1042720,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A01",
@@ -3857,7 +3995,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -3882,9 +4020,11 @@
         "withCoat": "assets/capybara/A07-with-coat.png",
         "thumb": "assets/capybara/A07-thumb.png"
       },
-      "outsideUnchanged": 1022338,
+      "outsideUnchanged": 1024763,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A08",
@@ -3892,7 +4032,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -3917,9 +4057,11 @@
         "withCoat": "assets/capybara/A08-with-coat.png",
         "thumb": "assets/capybara/A08-thumb.png"
       },
-      "outsideUnchanged": 1020554,
+      "outsideUnchanged": 1022822,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A09",
@@ -3927,7 +4069,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -3952,9 +4094,11 @@
         "withCoat": "assets/capybara/A09-with-coat.png",
         "thumb": "assets/capybara/A09-thumb.png"
       },
-      "outsideUnchanged": 1018478,
+      "outsideUnchanged": 1021269,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A10",
@@ -3962,7 +4106,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -3987,9 +4131,11 @@
         "withCoat": "assets/capybara/A10-with-coat.png",
         "thumb": "assets/capybara/A10-thumb.png"
       },
-      "outsideUnchanged": 1024090,
+      "outsideUnchanged": 1024502,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A11",
@@ -3997,7 +4143,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4022,9 +4168,11 @@
         "withCoat": "assets/capybara/A11-with-coat.png",
         "thumb": "assets/capybara/A11-thumb.png"
       },
-      "outsideUnchanged": 1013125,
+      "outsideUnchanged": 1016027,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A12",
@@ -4032,7 +4180,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4057,9 +4205,11 @@
         "withCoat": "assets/capybara/A12-with-coat.png",
         "thumb": "assets/capybara/A12-thumb.png"
       },
-      "outsideUnchanged": 1033937,
+      "outsideUnchanged": 1036020,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "capybara-A13",
@@ -4067,7 +4217,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4091,8 +4241,10 @@
         "withCoat": "assets/capybara/A13-with-coat.png",
         "thumb": "assets/capybara/A13-thumb.png"
       },
-      "outsideUnchanged": 1037274,
-      "borderPixels": 0
+      "outsideUnchanged": 1036909,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A14",
@@ -4100,7 +4252,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4124,8 +4276,10 @@
         "withCoat": "assets/capybara/A14-with-coat.png",
         "thumb": "assets/capybara/A14-thumb.png"
       },
-      "outsideUnchanged": 1037584,
-      "borderPixels": 0
+      "outsideUnchanged": 1037227,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A15",
@@ -4133,7 +4287,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4157,8 +4311,10 @@
         "withCoat": "assets/capybara/A15-with-coat.png",
         "thumb": "assets/capybara/A15-thumb.png"
       },
-      "outsideUnchanged": 1034658,
-      "borderPixels": 0
+      "outsideUnchanged": 1034198,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A16",
@@ -4166,7 +4322,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4190,8 +4346,10 @@
         "withCoat": "assets/capybara/A16-with-coat.png",
         "thumb": "assets/capybara/A16-thumb.png"
       },
-      "outsideUnchanged": 1038993,
-      "borderPixels": 0
+      "outsideUnchanged": 1038671,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A17",
@@ -4199,7 +4357,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4223,8 +4381,10 @@
         "withCoat": "assets/capybara/A17-with-coat.png",
         "thumb": "assets/capybara/A17-thumb.png"
       },
-      "outsideUnchanged": 1040212,
-      "borderPixels": 0
+      "outsideUnchanged": 1039930,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "capybara-A18",
@@ -4232,7 +4392,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
       "canvas": [
         1024,
@@ -4256,8 +4416,10 @@
         "withCoat": "assets/capybara/A18-with-coat.png",
         "thumb": "assets/capybara/A18-thumb.png"
       },
-      "outsideUnchanged": 1043408,
-      "borderPixels": 0
+      "outsideUnchanged": 1043234,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A01",
@@ -4463,7 +4625,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4488,9 +4650,11 @@
         "withCoat": "assets/bear/A07-with-coat.png",
         "thumb": "assets/bear/A07-thumb.png"
       },
-      "outsideUnchanged": 1009299,
+      "outsideUnchanged": 1016622,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A08",
@@ -4498,7 +4662,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4523,9 +4687,11 @@
         "withCoat": "assets/bear/A08-with-coat.png",
         "thumb": "assets/bear/A08-thumb.png"
       },
-      "outsideUnchanged": 1008151,
+      "outsideUnchanged": 1015390,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A09",
@@ -4533,7 +4699,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4558,9 +4724,11 @@
         "withCoat": "assets/bear/A09-with-coat.png",
         "thumb": "assets/bear/A09-thumb.png"
       },
-      "outsideUnchanged": 1004663,
+      "outsideUnchanged": 1013507,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A10",
@@ -4568,7 +4736,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4593,9 +4761,11 @@
         "withCoat": "assets/bear/A10-with-coat.png",
         "thumb": "assets/bear/A10-thumb.png"
       },
-      "outsideUnchanged": 1014914,
+      "outsideUnchanged": 1020209,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A11",
@@ -4603,7 +4773,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4628,9 +4798,11 @@
         "withCoat": "assets/bear/A11-with-coat.png",
         "thumb": "assets/bear/A11-thumb.png"
       },
-      "outsideUnchanged": 995091,
+      "outsideUnchanged": 1007253,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A12",
@@ -4638,7 +4810,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4663,9 +4835,11 @@
         "withCoat": "assets/bear/A12-with-coat.png",
         "thumb": "assets/bear/A12-thumb.png"
       },
-      "outsideUnchanged": 1026476,
+      "outsideUnchanged": 1032233,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bear-A13",
@@ -4673,7 +4847,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4697,8 +4871,10 @@
         "withCoat": "assets/bear/A13-with-coat.png",
         "thumb": "assets/bear/A13-thumb.png"
       },
-      "outsideUnchanged": 1034683,
-      "borderPixels": 0
+      "outsideUnchanged": 1035053,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A14",
@@ -4706,7 +4882,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4730,8 +4906,10 @@
         "withCoat": "assets/bear/A14-with-coat.png",
         "thumb": "assets/bear/A14-thumb.png"
       },
-      "outsideUnchanged": 1035063,
-      "borderPixels": 0
+      "outsideUnchanged": 1035416,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A15",
@@ -4739,7 +4917,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4763,8 +4941,10 @@
         "withCoat": "assets/bear/A15-with-coat.png",
         "thumb": "assets/bear/A15-thumb.png"
       },
-      "outsideUnchanged": 1031447,
-      "borderPixels": 0
+      "outsideUnchanged": 1031903,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A16",
@@ -4772,7 +4952,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4796,8 +4976,10 @@
         "withCoat": "assets/bear/A16-with-coat.png",
         "thumb": "assets/bear/A16-thumb.png"
       },
-      "outsideUnchanged": 1036787,
-      "borderPixels": 0
+      "outsideUnchanged": 1037104,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A17",
@@ -4805,7 +4987,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4829,8 +5011,10 @@
         "withCoat": "assets/bear/A17-with-coat.png",
         "thumb": "assets/bear/A17-thumb.png"
       },
-      "outsideUnchanged": 1038298,
-      "borderPixels": 0
+      "outsideUnchanged": 1038573,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bear-A18",
@@ -4838,7 +5022,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
       "canvas": [
         1024,
@@ -4862,8 +5046,10 @@
         "withCoat": "assets/bear/A18-with-coat.png",
         "thumb": "assets/bear/A18-thumb.png"
       },
-      "outsideUnchanged": 1042207,
-      "borderPixels": 0
+      "outsideUnchanged": 1042388,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A01",
@@ -5069,7 +5255,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5094,9 +5280,11 @@
         "withCoat": "assets/armadillo/A07-with-coat.png",
         "thumb": "assets/armadillo/A07-thumb.png"
       },
-      "outsideUnchanged": 1027194,
+      "outsideUnchanged": 1028588,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A08",
@@ -5104,7 +5292,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5129,9 +5317,11 @@
         "withCoat": "assets/armadillo/A08-with-coat.png",
         "thumb": "assets/armadillo/A08-thumb.png"
       },
-      "outsideUnchanged": 1026686,
+      "outsideUnchanged": 1027837,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A09",
@@ -5139,7 +5329,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5164,9 +5354,11 @@
         "withCoat": "assets/armadillo/A09-with-coat.png",
         "thumb": "assets/armadillo/A09-thumb.png"
       },
-      "outsideUnchanged": 1024253,
+      "outsideUnchanged": 1026463,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A10",
@@ -5174,7 +5366,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5199,9 +5391,11 @@
         "withCoat": "assets/armadillo/A10-with-coat.png",
         "thumb": "assets/armadillo/A10-thumb.png"
       },
-      "outsideUnchanged": 1029190,
+      "outsideUnchanged": 1029565,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A11",
@@ -5209,7 +5403,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5234,9 +5428,11 @@
         "withCoat": "assets/armadillo/A11-with-coat.png",
         "thumb": "assets/armadillo/A11-thumb.png"
       },
-      "outsideUnchanged": 1019411,
+      "outsideUnchanged": 1022313,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A12",
@@ -5244,7 +5440,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5269,9 +5465,11 @@
         "withCoat": "assets/armadillo/A12-with-coat.png",
         "thumb": "assets/armadillo/A12-thumb.png"
       },
-      "outsideUnchanged": 1035136,
+      "outsideUnchanged": 1037256,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "armadillo-A13",
@@ -5279,7 +5477,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5303,8 +5501,10 @@
         "withCoat": "assets/armadillo/A13-with-coat.png",
         "thumb": "assets/armadillo/A13-thumb.png"
       },
-      "outsideUnchanged": 1042426,
-      "borderPixels": 0
+      "outsideUnchanged": 1041874,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A14",
@@ -5312,7 +5512,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5336,8 +5536,10 @@
         "withCoat": "assets/armadillo/A14-with-coat.png",
         "thumb": "assets/armadillo/A14-thumb.png"
       },
-      "outsideUnchanged": 1042593,
-      "borderPixels": 0
+      "outsideUnchanged": 1042054,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A15",
@@ -5345,7 +5547,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5369,8 +5571,10 @@
         "withCoat": "assets/armadillo/A15-with-coat.png",
         "thumb": "assets/armadillo/A15-thumb.png"
       },
-      "outsideUnchanged": 1041022,
-      "borderPixels": 0
+      "outsideUnchanged": 1040320,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A16",
@@ -5378,7 +5582,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5402,8 +5606,10 @@
         "withCoat": "assets/armadillo/A16-with-coat.png",
         "thumb": "assets/armadillo/A16-thumb.png"
       },
-      "outsideUnchanged": 1043351,
-      "borderPixels": 0
+      "outsideUnchanged": 1042877,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A17",
@@ -5411,7 +5617,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5435,8 +5641,10 @@
         "withCoat": "assets/armadillo/A17-with-coat.png",
         "thumb": "assets/armadillo/A17-thumb.png"
       },
-      "outsideUnchanged": 1043991,
-      "borderPixels": 0
+      "outsideUnchanged": 1043572,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "armadillo-A18",
@@ -5444,7 +5652,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
       "canvas": [
         1024,
@@ -5468,8 +5676,10 @@
         "withCoat": "assets/armadillo/A18-with-coat.png",
         "thumb": "assets/armadillo/A18-thumb.png"
       },
-      "outsideUnchanged": 1045744,
-      "borderPixels": 0
+      "outsideUnchanged": 1045509,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A01",
@@ -5675,7 +5885,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5700,9 +5910,11 @@
         "withCoat": "assets/panda/A07-with-coat.png",
         "thumb": "assets/panda/A07-thumb.png"
       },
-      "outsideUnchanged": 1015067,
+      "outsideUnchanged": 1021017,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A08",
@@ -5710,7 +5922,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5735,9 +5947,11 @@
         "withCoat": "assets/panda/A08-with-coat.png",
         "thumb": "assets/panda/A08-thumb.png"
       },
-      "outsideUnchanged": 1015131,
+      "outsideUnchanged": 1020479,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A09",
@@ -5745,7 +5959,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5770,9 +5984,11 @@
         "withCoat": "assets/panda/A09-with-coat.png",
         "thumb": "assets/panda/A09-thumb.png"
       },
-      "outsideUnchanged": 1012003,
+      "outsideUnchanged": 1018484,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A10",
@@ -5780,7 +5996,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5805,9 +6021,11 @@
         "withCoat": "assets/panda/A10-with-coat.png",
         "thumb": "assets/panda/A10-thumb.png"
       },
-      "outsideUnchanged": 1020980,
+      "outsideUnchanged": 1025190,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A11",
@@ -5815,7 +6033,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5840,9 +6058,11 @@
         "withCoat": "assets/panda/A11-with-coat.png",
         "thumb": "assets/panda/A11-thumb.png"
       },
-      "outsideUnchanged": 1003245,
+      "outsideUnchanged": 1012728,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A12",
@@ -5850,7 +6070,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5875,9 +6095,11 @@
         "withCoat": "assets/panda/A12-with-coat.png",
         "thumb": "assets/panda/A12-thumb.png"
       },
-      "outsideUnchanged": 1028934,
+      "outsideUnchanged": 1033891,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "panda-A13",
@@ -5885,7 +6107,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5909,8 +6131,10 @@
         "withCoat": "assets/panda/A13-with-coat.png",
         "thumb": "assets/panda/A13-thumb.png"
       },
-      "outsideUnchanged": 1035053,
-      "borderPixels": 0
+      "outsideUnchanged": 1035789,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A14",
@@ -5918,7 +6142,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5942,8 +6166,10 @@
         "withCoat": "assets/panda/A14-with-coat.png",
         "thumb": "assets/panda/A14-thumb.png"
       },
-      "outsideUnchanged": 1035416,
-      "borderPixels": 0
+      "outsideUnchanged": 1036137,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A15",
@@ -5951,7 +6177,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -5975,8 +6201,10 @@
         "withCoat": "assets/panda/A15-with-coat.png",
         "thumb": "assets/panda/A15-thumb.png"
       },
-      "outsideUnchanged": 1031903,
-      "borderPixels": 0
+      "outsideUnchanged": 1032822,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A16",
@@ -5984,7 +6212,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -6008,8 +6236,10 @@
         "withCoat": "assets/panda/A16-with-coat.png",
         "thumb": "assets/panda/A16-thumb.png"
       },
-      "outsideUnchanged": 1037104,
-      "borderPixels": 0
+      "outsideUnchanged": 1037733,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A17",
@@ -6017,7 +6247,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -6041,8 +6271,10 @@
         "withCoat": "assets/panda/A17-with-coat.png",
         "thumb": "assets/panda/A17-thumb.png"
       },
-      "outsideUnchanged": 1038573,
-      "borderPixels": 0
+      "outsideUnchanged": 1039114,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "panda-A18",
@@ -6050,7 +6282,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
       "canvas": [
         1024,
@@ -6074,8 +6306,10 @@
         "withCoat": "assets/panda/A18-with-coat.png",
         "thumb": "assets/panda/A18-thumb.png"
       },
-      "outsideUnchanged": 1042388,
-      "borderPixels": 0
+      "outsideUnchanged": 1042720,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A01",
@@ -6281,7 +6515,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6306,9 +6540,11 @@
         "withCoat": "assets/wolf/A07-with-coat.png",
         "thumb": "assets/wolf/A07-thumb.png"
       },
-      "outsideUnchanged": 1025780,
+      "outsideUnchanged": 1023444,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A08",
@@ -6316,7 +6552,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6341,9 +6577,11 @@
         "withCoat": "assets/wolf/A08-with-coat.png",
         "thumb": "assets/wolf/A08-thumb.png"
       },
-      "outsideUnchanged": 1024794,
+      "outsideUnchanged": 1022688,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A09",
@@ -6351,7 +6589,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6376,9 +6614,11 @@
         "withCoat": "assets/wolf/A09-with-coat.png",
         "thumb": "assets/wolf/A09-thumb.png"
       },
-      "outsideUnchanged": 1023452,
+      "outsideUnchanged": 1021072,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A10",
@@ -6386,7 +6626,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6411,9 +6651,11 @@
         "withCoat": "assets/wolf/A10-with-coat.png",
         "thumb": "assets/wolf/A10-thumb.png"
       },
-      "outsideUnchanged": 1027009,
+      "outsideUnchanged": 1026191,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A11",
@@ -6421,7 +6663,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6446,9 +6688,11 @@
         "withCoat": "assets/wolf/A11-with-coat.png",
         "thumb": "assets/wolf/A11-thumb.png"
       },
-      "outsideUnchanged": 1017386,
+      "outsideUnchanged": 1015759,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A12",
@@ -6456,7 +6700,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6481,9 +6725,11 @@
         "withCoat": "assets/wolf/A12-with-coat.png",
         "thumb": "assets/wolf/A12-thumb.png"
       },
-      "outsideUnchanged": 1034193,
+      "outsideUnchanged": 1034579,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "wolf-A13",
@@ -6491,7 +6737,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6515,8 +6761,10 @@
         "withCoat": "assets/wolf/A13-with-coat.png",
         "thumb": "assets/wolf/A13-thumb.png"
       },
-      "outsideUnchanged": 1037274,
-      "borderPixels": 0
+      "outsideUnchanged": 1038700,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A14",
@@ -6524,7 +6772,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6548,8 +6796,10 @@
         "withCoat": "assets/wolf/A14-with-coat.png",
         "thumb": "assets/wolf/A14-thumb.png"
       },
-      "outsideUnchanged": 1037584,
-      "borderPixels": 0
+      "outsideUnchanged": 1038971,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A15",
@@ -6557,7 +6807,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6581,8 +6831,10 @@
         "withCoat": "assets/wolf/A15-with-coat.png",
         "thumb": "assets/wolf/A15-thumb.png"
       },
-      "outsideUnchanged": 1034658,
-      "borderPixels": 0
+      "outsideUnchanged": 1036426,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A16",
@@ -6590,7 +6842,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6614,8 +6866,10 @@
         "withCoat": "assets/wolf/A16-with-coat.png",
         "thumb": "assets/wolf/A16-thumb.png"
       },
-      "outsideUnchanged": 1038993,
-      "borderPixels": 0
+      "outsideUnchanged": 1040196,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A17",
@@ -6623,7 +6877,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6647,8 +6901,10 @@
         "withCoat": "assets/wolf/A17-with-coat.png",
         "thumb": "assets/wolf/A17-thumb.png"
       },
-      "outsideUnchanged": 1040212,
-      "borderPixels": 0
+      "outsideUnchanged": 1041229,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "wolf-A18",
@@ -6656,7 +6912,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
       "canvas": [
         1024,
@@ -6680,8 +6936,10 @@
         "withCoat": "assets/wolf/A18-with-coat.png",
         "thumb": "assets/wolf/A18-thumb.png"
       },
-      "outsideUnchanged": 1043408,
-      "borderPixels": 0
+      "outsideUnchanged": 1044058,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A01",
@@ -6887,7 +7145,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -6912,9 +7170,11 @@
         "withCoat": "assets/rabbit/A07-with-coat.png",
         "thumb": "assets/rabbit/A07-thumb.png"
       },
-      "outsideUnchanged": 1037991,
+      "outsideUnchanged": 1036368,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A08",
@@ -6922,7 +7182,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -6947,9 +7207,11 @@
         "withCoat": "assets/rabbit/A08-with-coat.png",
         "thumb": "assets/rabbit/A08-thumb.png"
       },
-      "outsideUnchanged": 1038769,
+      "outsideUnchanged": 1036440,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A09",
@@ -6957,7 +7219,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -6982,9 +7244,11 @@
         "withCoat": "assets/rabbit/A09-with-coat.png",
         "thumb": "assets/rabbit/A09-thumb.png"
       },
-      "outsideUnchanged": 1036994,
+      "outsideUnchanged": 1035639,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A10",
@@ -6992,7 +7256,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7017,9 +7281,11 @@
         "withCoat": "assets/rabbit/A10-with-coat.png",
         "thumb": "assets/rabbit/A10-thumb.png"
       },
-      "outsideUnchanged": 1040149,
+      "outsideUnchanged": 1037251,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A11",
@@ -7027,7 +7293,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7052,9 +7318,11 @@
         "withCoat": "assets/rabbit/A11-with-coat.png",
         "thumb": "assets/rabbit/A11-thumb.png"
       },
-      "outsideUnchanged": 1033488,
+      "outsideUnchanged": 1032767,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A12",
@@ -7062,7 +7330,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7087,9 +7355,11 @@
         "withCoat": "assets/rabbit/A12-with-coat.png",
         "thumb": "assets/rabbit/A12-thumb.png"
       },
-      "outsideUnchanged": 1040797,
+      "outsideUnchanged": 1041090,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar. A copa está comprimida entre as orelhas."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "rabbit-A13",
@@ -7097,7 +7367,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7122,7 +7392,9 @@
         "thumb": "assets/rabbit/A13-thumb.png"
       },
       "outsideUnchanged": 1044430,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A14",
@@ -7130,7 +7402,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7155,7 +7427,9 @@
         "thumb": "assets/rabbit/A14-thumb.png"
       },
       "outsideUnchanged": 1044542,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A15",
@@ -7163,7 +7437,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7188,7 +7462,9 @@
         "thumb": "assets/rabbit/A15-thumb.png"
       },
       "outsideUnchanged": 1043486,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A16",
@@ -7196,7 +7472,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7221,7 +7497,9 @@
         "thumb": "assets/rabbit/A16-thumb.png"
       },
       "outsideUnchanged": 1045041,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A17",
@@ -7229,7 +7507,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7254,7 +7532,9 @@
         "thumb": "assets/rabbit/A17-thumb.png"
       },
       "outsideUnchanged": 1045461,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "rabbit-A18",
@@ -7262,7 +7542,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
       "canvas": [
         1024,
@@ -7287,7 +7567,9 @@
         "thumb": "assets/rabbit/A18-thumb.png"
       },
       "outsideUnchanged": 1046671,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A01",
@@ -7493,7 +7775,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7518,9 +7800,11 @@
         "withCoat": "assets/bird/A07-with-coat.png",
         "thumb": "assets/bird/A07-thumb.png"
       },
-      "outsideUnchanged": 1026747,
+      "outsideUnchanged": 1025195,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A08",
@@ -7528,7 +7812,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7553,9 +7837,11 @@
         "withCoat": "assets/bird/A08-with-coat.png",
         "thumb": "assets/bird/A08-thumb.png"
       },
-      "outsideUnchanged": 1026390,
+      "outsideUnchanged": 1024607,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A09",
@@ -7563,7 +7849,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7588,9 +7874,11 @@
         "withCoat": "assets/bird/A09-with-coat.png",
         "thumb": "assets/bird/A09-thumb.png"
       },
-      "outsideUnchanged": 1024164,
+      "outsideUnchanged": 1022744,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A10",
@@ -7598,7 +7886,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7623,9 +7911,11 @@
         "withCoat": "assets/bird/A10-with-coat.png",
         "thumb": "assets/bird/A10-thumb.png"
       },
-      "outsideUnchanged": 1027301,
+      "outsideUnchanged": 1025592,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A11",
@@ -7633,7 +7923,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7658,9 +7948,11 @@
         "withCoat": "assets/bird/A11-with-coat.png",
         "thumb": "assets/bird/A11-thumb.png"
       },
-      "outsideUnchanged": 1019173,
+      "outsideUnchanged": 1018173,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A12",
@@ -7668,7 +7960,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7693,9 +7985,11 @@
         "withCoat": "assets/bird/A12-with-coat.png",
         "thumb": "assets/bird/A12-thumb.png"
       },
-      "outsideUnchanged": 1034012,
+      "outsideUnchanged": 1035130,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "bird-A13",
@@ -7703,7 +7997,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7728,7 +8022,9 @@
         "thumb": "assets/bird/A13-thumb.png"
       },
       "outsideUnchanged": 1040041,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A14",
@@ -7736,7 +8032,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7761,7 +8057,9 @@
         "thumb": "assets/bird/A14-thumb.png"
       },
       "outsideUnchanged": 1040271,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A15",
@@ -7769,7 +8067,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7794,7 +8092,9 @@
         "thumb": "assets/bird/A15-thumb.png"
       },
       "outsideUnchanged": 1038076,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A16",
@@ -7802,7 +8102,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7827,7 +8127,9 @@
         "thumb": "assets/bird/A16-thumb.png"
       },
       "outsideUnchanged": 1041331,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A17",
@@ -7835,7 +8137,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7860,7 +8162,9 @@
         "thumb": "assets/bird/A17-thumb.png"
       },
       "outsideUnchanged": 1042228,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "bird-A18",
@@ -7868,7 +8172,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
       "canvas": [
         1024,
@@ -7893,7 +8197,9 @@
         "thumb": "assets/bird/A18-thumb.png"
       },
       "outsideUnchanged": 1044656,
-      "borderPixels": 0
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A01",
@@ -8099,7 +8405,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8124,9 +8430,11 @@
         "withCoat": "assets/dragon/A07-with-coat.png",
         "thumb": "assets/dragon/A07-thumb.png"
       },
-      "outsideUnchanged": 1023829,
+      "outsideUnchanged": 1024800,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A08",
@@ -8134,7 +8442,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8159,9 +8467,11 @@
         "withCoat": "assets/dragon/A08-with-coat.png",
         "thumb": "assets/dragon/A08-thumb.png"
       },
-      "outsideUnchanged": 1024061,
+      "outsideUnchanged": 1024348,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A09",
@@ -8169,7 +8479,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8194,9 +8504,11 @@
         "withCoat": "assets/dragon/A09-with-coat.png",
         "thumb": "assets/dragon/A09-thumb.png"
       },
-      "outsideUnchanged": 1021151,
+      "outsideUnchanged": 1021877,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A10",
@@ -8204,7 +8516,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8229,9 +8541,11 @@
         "withCoat": "assets/dragon/A10-with-coat.png",
         "thumb": "assets/dragon/A10-thumb.png"
       },
-      "outsideUnchanged": 1026454,
+      "outsideUnchanged": 1026554,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A11",
@@ -8239,7 +8553,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8264,9 +8578,11 @@
         "withCoat": "assets/dragon/A11-with-coat.png",
         "thumb": "assets/dragon/A11-thumb.png"
       },
-      "outsideUnchanged": 1013806,
+      "outsideUnchanged": 1016606,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A12",
@@ -8274,7 +8590,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8299,9 +8615,11 @@
         "withCoat": "assets/dragon/A12-with-coat.png",
         "thumb": "assets/dragon/A12-thumb.png"
       },
-      "outsideUnchanged": 1031575,
+      "outsideUnchanged": 1034396,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "dragon-A13",
@@ -8309,7 +8627,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8333,8 +8651,10 @@
         "withCoat": "assets/dragon/A13-with-coat.png",
         "thumb": "assets/dragon/A13-thumb.png"
       },
-      "outsideUnchanged": 1040041,
-      "borderPixels": 0
+      "outsideUnchanged": 1040680,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A14",
@@ -8342,7 +8662,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8366,8 +8686,10 @@
         "withCoat": "assets/dragon/A14-with-coat.png",
         "thumb": "assets/dragon/A14-thumb.png"
       },
-      "outsideUnchanged": 1040271,
-      "borderPixels": 0
+      "outsideUnchanged": 1040893,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A15",
@@ -8375,7 +8697,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8399,8 +8721,10 @@
         "withCoat": "assets/dragon/A15-with-coat.png",
         "thumb": "assets/dragon/A15-thumb.png"
       },
-      "outsideUnchanged": 1038076,
-      "borderPixels": 0
+      "outsideUnchanged": 1038850,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A16",
@@ -8408,7 +8732,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8432,8 +8756,10 @@
         "withCoat": "assets/dragon/A16-with-coat.png",
         "thumb": "assets/dragon/A16-thumb.png"
       },
-      "outsideUnchanged": 1041331,
-      "borderPixels": 0
+      "outsideUnchanged": 1041874,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A17",
@@ -8441,7 +8767,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8465,8 +8791,10 @@
         "withCoat": "assets/dragon/A17-with-coat.png",
         "thumb": "assets/dragon/A17-thumb.png"
       },
-      "outsideUnchanged": 1042228,
-      "borderPixels": 0
+      "outsideUnchanged": 1042701,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "dragon-A18",
@@ -8474,7 +8802,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
       "canvas": [
         1024,
@@ -8498,8 +8826,10 @@
         "withCoat": "assets/dragon/A18-with-coat.png",
         "thumb": "assets/dragon/A18-thumb.png"
       },
-      "outsideUnchanged": 1044656,
-      "borderPixels": 0
+      "outsideUnchanged": 1044951,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A01",
@@ -8705,7 +9035,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8730,9 +9060,11 @@
         "withCoat": "assets/owl/A07-with-coat.png",
         "thumb": "assets/owl/A07-thumb.png"
       },
-      "outsideUnchanged": 1009308,
+      "outsideUnchanged": 1013533,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A08",
@@ -8740,7 +9072,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8765,9 +9097,11 @@
         "withCoat": "assets/owl/A08-with-coat.png",
         "thumb": "assets/owl/A08-thumb.png"
       },
-      "outsideUnchanged": 1007547,
+      "outsideUnchanged": 1011448,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A09",
@@ -8775,7 +9109,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8800,9 +9134,11 @@
         "withCoat": "assets/owl/A09-with-coat.png",
         "thumb": "assets/owl/A09-thumb.png"
       },
-      "outsideUnchanged": 1004987,
+      "outsideUnchanged": 1010031,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A10",
@@ -8810,7 +9146,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8835,9 +9171,11 @@
         "withCoat": "assets/owl/A10-with-coat.png",
         "thumb": "assets/owl/A10-thumb.png"
       },
-      "outsideUnchanged": 1013078,
+      "outsideUnchanged": 1015277,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A11",
@@ -8845,7 +9183,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8870,9 +9208,11 @@
         "withCoat": "assets/owl/A11-with-coat.png",
         "thumb": "assets/owl/A11-thumb.png"
       },
-      "outsideUnchanged": 997320,
+      "outsideUnchanged": 1003660,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A12",
@@ -8880,7 +9220,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8905,9 +9245,11 @@
         "withCoat": "assets/owl/A12-with-coat.png",
         "thumb": "assets/owl/A12-thumb.png"
       },
-      "outsideUnchanged": 1027895,
+      "outsideUnchanged": 1030447,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "owl-A13",
@@ -8915,7 +9257,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8939,8 +9281,10 @@
         "withCoat": "assets/owl/A13-with-coat.png",
         "thumb": "assets/owl/A13-thumb.png"
       },
-      "outsideUnchanged": 1036537,
-      "borderPixels": 0
+      "outsideUnchanged": 1036909,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A14",
@@ -8948,7 +9292,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -8972,8 +9316,10 @@
         "withCoat": "assets/owl/A14-with-coat.png",
         "thumb": "assets/owl/A14-thumb.png"
       },
-      "outsideUnchanged": 1036868,
-      "borderPixels": 0
+      "outsideUnchanged": 1037227,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A15",
@@ -8981,7 +9327,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -9005,8 +9351,10 @@
         "withCoat": "assets/owl/A15-with-coat.png",
         "thumb": "assets/owl/A15-thumb.png"
       },
-      "outsideUnchanged": 1033736,
-      "borderPixels": 0
+      "outsideUnchanged": 1034198,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A16",
@@ -9014,7 +9362,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -9038,8 +9386,10 @@
         "withCoat": "assets/owl/A16-with-coat.png",
         "thumb": "assets/owl/A16-thumb.png"
       },
-      "outsideUnchanged": 1038357,
-      "borderPixels": 0
+      "outsideUnchanged": 1038671,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A17",
@@ -9047,7 +9397,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -9071,8 +9421,10 @@
         "withCoat": "assets/owl/A17-with-coat.png",
         "thumb": "assets/owl/A17-thumb.png"
       },
-      "outsideUnchanged": 1039660,
-      "borderPixels": 0
+      "outsideUnchanged": 1039930,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "owl-A18",
@@ -9080,7 +9432,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
       "canvas": [
         1024,
@@ -9104,8 +9456,10 @@
         "withCoat": "assets/owl/A18-with-coat.png",
         "thumb": "assets/owl/A18-thumb.png"
       },
-      "outsideUnchanged": 1043065,
-      "borderPixels": 0
+      "outsideUnchanged": 1043234,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A01",
@@ -9311,7 +9665,7 @@
       "id": "A07",
       "name": "Boné",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9336,9 +9690,11 @@
         "withCoat": "assets/raccoon/A07-with-coat.png",
         "thumb": "assets/raccoon/A07-thumb.png"
       },
-      "outsideUnchanged": 1016750,
+      "outsideUnchanged": 1020147,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A08",
@@ -9346,7 +9702,7 @@
       "id": "A08",
       "name": "Gorro",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9371,9 +9727,11 @@
         "withCoat": "assets/raccoon/A08-with-coat.png",
         "thumb": "assets/raccoon/A08-thumb.png"
       },
-      "outsideUnchanged": 1015206,
+      "outsideUnchanged": 1018464,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A09",
@@ -9381,7 +9739,7 @@
       "id": "A09",
       "name": "Bucket",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9406,9 +9764,11 @@
         "withCoat": "assets/raccoon/A09-with-coat.png",
         "thumb": "assets/raccoon/A09-thumb.png"
       },
-      "outsideUnchanged": 1012491,
+      "outsideUnchanged": 1017352,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A10",
@@ -9416,7 +9776,7 @@
       "id": "A10",
       "name": "Boina",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9441,9 +9801,11 @@
         "withCoat": "assets/raccoon/A10-with-coat.png",
         "thumb": "assets/raccoon/A10-thumb.png"
       },
-      "outsideUnchanged": 1019380,
+      "outsideUnchanged": 1021672,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A11",
@@ -9451,7 +9813,7 @@
       "id": "A11",
       "name": "Chapéu de palha",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9476,9 +9838,11 @@
         "withCoat": "assets/raccoon/A11-with-coat.png",
         "thumb": "assets/raccoon/A11-thumb.png"
       },
-      "outsideUnchanged": 1005907,
+      "outsideUnchanged": 1012836,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A12",
@@ -9486,7 +9850,7 @@
       "id": "A12",
       "name": "Viseira",
       "category": "Chapéus",
-      "status": "needs-fit-adjustment",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9511,9 +9875,11 @@
         "withCoat": "assets/raccoon/A12-with-coat.png",
         "thumb": "assets/raccoon/A12-thumb.png"
       },
-      "outsideUnchanged": 1030832,
+      "outsideUnchanged": 1034675,
       "borderPixels": 0,
-      "reviewFinding": "Rever copa, apoio e borda da máscara junto a orelhas/chifres. Não integrar antes de corrigir e aprovar."
+      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
+      "fitRevision": 3,
+      "occlusionRevision": 3
     },
     {
       "key": "raccoon-A13",
@@ -9521,7 +9887,7 @@
       "id": "A13",
       "name": "Bandana verde",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9545,8 +9911,10 @@
         "withCoat": "assets/raccoon/A13-with-coat.png",
         "thumb": "assets/raccoon/A13-thumb.png"
       },
-      "outsideUnchanged": 1037274,
-      "borderPixels": 0
+      "outsideUnchanged": 1038700,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A14",
@@ -9554,7 +9922,7 @@
       "id": "A14",
       "name": "Bandana terracota",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9578,8 +9946,10 @@
         "withCoat": "assets/raccoon/A14-with-coat.png",
         "thumb": "assets/raccoon/A14-thumb.png"
       },
-      "outsideUnchanged": 1037584,
-      "borderPixels": 0
+      "outsideUnchanged": 1038971,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A15",
@@ -9587,7 +9957,7 @@
       "id": "A15",
       "name": "Cachecol",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9611,8 +9981,10 @@
         "withCoat": "assets/raccoon/A15-with-coat.png",
         "thumb": "assets/raccoon/A15-thumb.png"
       },
-      "outsideUnchanged": 1034658,
-      "borderPixels": 0
+      "outsideUnchanged": 1036426,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A16",
@@ -9620,7 +9992,7 @@
       "id": "A16",
       "name": "Lenço",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9644,8 +10016,10 @@
         "withCoat": "assets/raccoon/A16-with-coat.png",
         "thumb": "assets/raccoon/A16-thumb.png"
       },
-      "outsideUnchanged": 1038993,
-      "borderPixels": 0
+      "outsideUnchanged": 1040196,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A17",
@@ -9653,7 +10027,7 @@
       "id": "A17",
       "name": "Gravata",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9677,8 +10051,10 @@
         "withCoat": "assets/raccoon/A17-with-coat.png",
         "thumb": "assets/raccoon/A17-thumb.png"
       },
-      "outsideUnchanged": 1040212,
-      "borderPixels": 0
+      "outsideUnchanged": 1041229,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     },
     {
       "key": "raccoon-A18",
@@ -9686,7 +10062,7 @@
       "id": "A18",
       "name": "Gravata borboleta",
       "category": "Pescoço",
-      "status": "draft-awaiting-visual-approval",
+      "status": "revised-awaiting-visual-approval",
       "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
       "canvas": [
         1024,
@@ -9710,8 +10086,10 @@
         "withCoat": "assets/raccoon/A18-with-coat.png",
         "thumb": "assets/raccoon/A18-thumb.png"
       },
-      "outsideUnchanged": 1043408,
-      "borderPixels": 0
+      "outsideUnchanged": 1044058,
+      "borderPixels": 0,
+      "fitRevision": 3,
+      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
     }
   ],
   "species": [

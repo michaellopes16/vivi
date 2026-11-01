@@ -1,7 +1,8 @@
 {
+  "revision": 3,
   "total": 288,
-  "needsFitAdjustment": 102,
-  "previouslyApprovedGeometry": 1,
-  "othersAwaitingVisualApproval": 185,
-  "notProductionReady": true
+  "revisedHatAndNeckFits": 192,
+  "approvedAutomatically": 0,
+  "awaitingVisualApproval": true,
+  "notes": "Revisão de posicionamento e contornos; conferir acabamento e aprovar no preview."
 }

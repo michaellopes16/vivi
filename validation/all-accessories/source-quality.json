@@ -1,0 +1,13 @@
+{
+  "foxOriginal": [
+    216,
+    299
+  ],
+  "compositionCanvas": [
+    1024,
+    1024
+  ],
+  "bodyIsRaster": true,
+  "accessoriesAreVector": true,
+  "svgExport": "mixed-vector-raster-not-fully-vector"
+}

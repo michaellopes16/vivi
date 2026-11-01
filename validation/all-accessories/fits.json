@@ -9,188 +9,220 @@
       596,
       490,
       117
-    ]
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "capybara": {
     "hat": [
-      565,
-      191,
-      260
+      530,
+      175,
+      255
     ],
     "neck": [
-      590,
+      490,
       455,
-      150
-    ]
+      155
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "rabbit": {
     "hat": [
       535,
-      395,
-      190
-    ],
-    "neck": [
-      532,
-      568,
-      90
-    ]
-  },
-  "cat": {
-    "hat": [
-      550,
-      270,
-      270
+      390,
+      180
     ],
     "neck": [
       535,
-      480,
-      100
-    ]
+      572,
+      90
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "cat": {
+    "hat": [
+      475,
+      255,
+      245
+    ],
+    "neck": [
+      475,
+      477,
+      105
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "bear": {
     "hat": [
-      520,
-      210,
-      320
-    ],
-    "neck": [
-      515,
-      455,
-      185
-    ]
-  },
-  "bird": {
-    "hat": [
-      605,
-      265,
-      250
-    ],
-    "neck": [
-      620,
-      470,
-      130
-    ]
-  },
-  "lion": {
-    "hat": [
-      520,
-      250,
-      260
-    ],
-    "neck": [
-      520,
-      626,
-      150
-    ],
-    "variant": "Itens de pescoço posicionados abaixo da juba; encaixe sujeito à aprovação."
-  },
-  "armadillo": {
-    "hat": [
-      560,
-      310,
-      240
-    ],
-    "neck": [
-      620,
-      510,
-      110
-    ]
-  },
-  "dragon": {
-    "hat": [
-      600,
-      260,
+      550,
+      205,
       290
     ],
     "neck": [
-      605,
-      455,
-      130
-    ]
+      520,
+      447,
+      180
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
-  "horse": {
+  "bird": {
     "hat": [
-      570,
-      250,
-      200
+      620,
+      255,
+      240
     ],
     "neck": [
       590,
+      480,
+      130
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "lion": {
+    "hat": [
+      535,
+      235,
+      245
+    ],
+    "neck": [
+      520,
+      620,
+      145
+    ],
+    "variant": "Itens de pescoço posicionados abaixo da juba; encaixe sujeito à aprovação.",
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "armadillo": {
+    "hat": [
+      535,
+      300,
+      220
+    ],
+    "neck": [
+      610,
+      505,
+      115
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "dragon": {
+    "hat": [
+      625,
+      255,
+      250
+    ],
+    "neck": [
+      615,
       470,
-      90
-    ]
+      125
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "horse": {
+    "hat": [
+      615,
+      245,
+      190
+    ],
+    "neck": [
+      600,
+      462,
+      100
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "panda": {
     "hat": [
-      550,
-      230,
-      300
+      555,
+      220,
+      270
+    ],
+    "neck": [
+      530,
+      472,
+      170
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+  },
+  "owl": {
+    "hat": [
+      565,
+      225,
+      280
     ],
     "neck": [
       550,
       465,
-      180
-    ]
-  },
-  "owl": {
-    "hat": [
-      560,
-      230,
-      300
+      155
     ],
-    "neck": [
-      560,
-      450,
-      160
-    ]
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "frog": {
     "hat": [
       550,
-      190,
-      160
+      165,
+      145
     ],
     "neck": [
-      530,
+      525,
       435,
-      200
+      190
     ],
-    "variant": "Chapéus estreitos entre os olhos salientes."
+    "variant": "Chapéus estreitos entre os olhos salientes.",
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "wolf": {
     "hat": [
-      590,
-      250,
-      260
+      640,
+      245,
+      245
     ],
     "neck": [
-      620,
-      450,
-      150
-    ]
+      615,
+      485,
+      140
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "raccoon": {
     "hat": [
-      550,
-      250,
-      280
+      445,
+      205,
+      270
     ],
     "neck": [
-      535,
+      455,
       475,
-      150
-    ]
+      140
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   },
   "otter": {
     "hat": [
-      430,
-      190,
-      300
+      403,
+      150,
+      270
     ],
     "neck": [
-      440,
-      385,
-      180
-    ]
+      395,
+      435,
+      170
+    ],
+    "revision": 3,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   }
 }
