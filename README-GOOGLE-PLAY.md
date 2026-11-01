@@ -160,3 +160,11 @@ Teste no Android: quatro humores no launcher, apenas um ícone visível, próxim
 `versionCode` 10. Reinstale o APK para disponibilizar o receiver corrigido, a ação +1/Concluir e o ícone monocromático de notificações. Ative as notificações no perfil; o Android 13+ precisa autorizar `POST_NOTIFICATIONS`. Configure `google-services.json` para o pacote `com.viva.rotina`; notificações de amigos usam FCM direto pelo servidor Vercel. As credenciais administrativas nunca entram no APK. Entrega push e ações com o app fechado precisam de verificação física antes da loja. O Android pode permitir dispensa de notificações contínuas e atrasar alarmes sob restrição de bateria.
 
 A versão web 1.4.0 está publicada. Isso não publica o APK na Google Play nem valida assinatura de produção. Continue usando AAB assinado e execute os testes fechados exigidos pela sua conta Play.
+
+### Limite desta compilação Android
+
+A compilação Kotlin/Java e a análise `lintVitalAnalyzeRelease` concluíram. O fluxo `assembleRelease` falhou ao gravar o relatório `lintVitalReportRelease` no Windows. O pacote de teste pode ser gerado a partir dos artefatos compilados com `:app:packageRelease -x :app:lintVitalRelease`, omitindo a etapa final de lint bloqueada pelo relatório; isto não significa que o relatório final de lint tenha passado. Corrigir esse impedimento e executar o fluxo completo antes da submissão à Play. O APK local usa a assinatura de desenvolvimento configurada no estágio, sem representar uma assinatura final da loja.
+
+
+APK de teste 1.4.1 gerado em 01/11/2026, pacote com.viva.rotina, versionCode 11, arm64-v8a. Empacotamento concluído; instalação tentada, mas o ADB retornou no devices/emulators found. SHA-256: 770F4C47272C85F70DC13E68156BD766124DA2437FE6CD1E5C36BA42CFCA0D24. Não representa aprovação funcional em aparelho nem release final da Play.
+
