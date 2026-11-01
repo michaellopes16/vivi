@@ -15,6 +15,13 @@ import java.util.*
 class ViviNativeModule : Module() {
   override fun definition() = ModuleDefinition {
     Name("ViviNative")
+    Function("adEnvironment") {
+      val result=JSONObject().put("android",Build.VERSION.RELEASE).put("sdk",Build.VERSION.SDK_INT)
+      if(Build.VERSION.SDK_INT>=26)try{val web=android.webkit.WebView.getCurrentWebViewPackage();result.put("webview",web?.packageName ?: "indisponivel");result.put("webviewVersion",web?.versionName ?: "indisponivel")}catch(_:Exception){result.put("webview","erro ao consultar")}
+      result.toString()
+    }
+    Function("ensureSoundChannels") { appContext.reactContext?.let { ViviSoundChannels.ensure(it) }; null }
+    Function("playCelebrationSound") { appContext.reactContext?.let { ViviSoundChannels.playCelebration(it) }; null }
     OnActivityEntersForeground { ViviReminder.activityPresent = true }
     OnActivityDestroys {
       ViviReminder.activityPresent = false
@@ -107,9 +114,9 @@ object ViviReminder {
       changeIcon(context,if(options.optBoolean("dynamicIcon",true))mood else "Happy")
       val manager=context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
       if(Build.VERSION.SDK_INT>=26) {
-        manager.createNotificationChannel(NotificationChannel("vivi-social","Cutucadas de amigos",NotificationManager.IMPORTANCE_DEFAULT))
+        ViviSoundChannels.ensure(context)
         manager.createNotificationChannel(NotificationChannel("vivi-next","Próxima atividade",NotificationManager.IMPORTANCE_LOW))
-        manager.createNotificationChannel(NotificationChannel("vivi-alerts","Horários das atividades",NotificationManager.IMPORTANCE_DEFAULT))
+        
       }
       val canNotify=Build.VERSION.SDK_INT<33||context.checkSelfPermission("android.permission.POST_NOTIFICATIONS")==PackageManager.PERMISSION_GRANTED
       val key=state.getString("uid")+"/"+today
@@ -119,6 +126,7 @@ object ViviReminder {
       fun builder(channel:String): Notification.Builder {
         val b=if(Build.VERSION.SDK_INT>=26)Notification.Builder(context,channel) else Notification.Builder(context)
         val small=context.resources.getIdentifier("vivi_notification","drawable",context.packageName)
+        if(Build.VERSION.SDK_INT<26&&channel=="vivi-alerts-sound-v1")b.setSound(android.net.Uri.parse("android.resource://${context.packageName}/raw/vivi_boa_hora"))
         b.setSmallIcon(if(small!=0)small else context.applicationInfo.icon).setContentIntent(open).setColor(0xFFF16A3B.toInt())
         if(icon!=0)b.setLargeIcon(BitmapFactory.decodeResource(context.resources,icon))
         return b
@@ -136,7 +144,7 @@ object ViviReminder {
         val parts=task.getString("time").split(":");val time=parts[0].toInt()*60+parts[1].toInt()
         val reminderKey=key+"/"+task.get("id").toString()
         if(minutes>=time&&minutes-time<=15&&!prefs.getBoolean(reminderKey,false)) {
-          manager.notify(reminderKey.hashCode(),builder("vivi-alerts").setContentTitle("Vivi • um passo de cada vez").setContentText(task.getString("name")).setAutoCancel(true).build())
+          manager.notify(reminderKey.hashCode(),builder("vivi-alerts-sound-v1").setContentTitle("Vivi • um passo de cada vez").setContentText(task.getString("name")).setAutoCancel(true).build())
           prefs.edit().putBoolean(reminderKey,true).apply()
         }
       }

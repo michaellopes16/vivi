@@ -182,3 +182,9 @@ Arquivo app-ads.txt preparado em https://viva-rouge-delta.vercel.app/app-ads.txt
 ## APK de diagnóstico 1.5.2
 
 Pacote Android gerado com sucesso, versionCode 14, mantendo anúncios de teste. Exibe “Detalhes do teste” após erro do SDK de anúncio, preservando código/mensagem no próprio aparelho. Nenhum diagnóstico é enviado automaticamente. Correções de consentimento e limites/rolagem da comemoração incluídas. A causa do carregamento ainda depende do código retornado pelo aparelho. O relato do usuário confirmou publicação UMP e falha subsequente no carregamento; não há exibição confirmada de anúncios ainda. Relatório final de lint permanece com limitação Windows já documentada.
+
+## Sons aprovados 1.6.0 (versionCode 15)
+
+Os quatro WAVs iniciais foram empacotados em res/raw por expo-notifications. Reinstalar o APK para habilitar sons e canais novos. Mantenha o volume de notificações audível e os canais permitidos no Android para testar; o lembrete fixo continua silencioso. Na versão atual, ative lembretes no perfil para ouvir a confirmação Passinho, programe uma atividade para ouvir Boa hora e receba uma cutucada de uma conta amiga para ouvir Cutucada. Complete uma rotina para ouvir Chama acesa. Silencioso, vibrar, Não Perturbe e as escolhas dos canais prevalecem.
+
+Diagnóstico de anúncios: o aparelho reportou internal-error / Unable to obtain a JavascriptEngine mesmo em outra conexão. O próximo diagnóstico adiciona a versão do Android e o provedor/versão WebView, sem envio automático. A entrega de anúncios permanece em validação e o modo de teste não concede diamantes. O manifesto não usa sharedUserId nem processo privilegiado. Não foi feita troca de Hermes ou atualização sem evidência de bibliotecas para tentar mascarar o erro.

@@ -46,3 +46,9 @@ Cards de foto/mosaico agora têm imagens até as bordas e marca/mensagem sobrepo
 ## 1.5.1 — retorno do teste no aparelho
 
 O usuário confirmou a publicação da mensagem UMP no AdMob em 01/11/2026. A propagação do painel e a nova tentativa de exibição ainda precisam ser confirmadas. Correção: erros de atualização de consentimento consultam canRequestAds antes de qualquer inicialização; nenhum anúncio é solicitado quando essa permissão é falsa. Mensagens de configuração não são expostas em inglês ao usuário. A comemoração passa a respeitar insets, altura máxima e rolagem. Testes de consentimento e recompensas passaram. Web publicada: dpl_JApwtRWV7C4pXvJVVS8gNP6L4vdL, READY.
+
+## Build 1.6.0 — sons e ambiente dos anúncios
+
+APK arm64 compilado, código 15, assinatura verificada. Os quatro WAVs originais foram encontrados dentro do APK por hash idêntico, mesmo com caminhos de recursos otimizados; os nomes raw/vivi_* permanecem disponíveis. SHA256 APK: 811485DE069E79097B3542FF568F33AB4CBD34E3E9CAC4421A2A286FAF0D0989. Instalação tentada: ADB sem dispositivos. Não há teste de reprodução no aparelho ainda.
+
+Web/servidor publicado: dpl_3f3foxwfJRiRwUfF4SJMDbNr7Ukf, READY. Som de cutucada escolhido por soundVersion do token, preservando compatibilidade de versões anteriores. A notificação fixa continua silenciosa. Anúncios de teste continuam com falha JavascriptEngine no aparelho do usuário, inclusive em dados móveis; o novo APK inclui o provedor/versão WebView em Detalhes do teste. Causa e resolução não confirmadas. A consulta é local e não envia diagnósticos automaticamente.

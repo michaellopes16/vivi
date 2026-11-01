@@ -121,3 +121,13 @@ A comemoração respeita insets superior/inferior, tem altura máxima e rolagem 
 ## Diagnóstico 1.5.2
 
 Após publicar a mensagem UMP, o usuário recebeu “Nenhum anúncio disponível agora”. Isso indica falha posterior no carregamento; ainda não identifica a causa, pois o APK usa unidades oficiais de teste. O app agora preserva o código e a mensagem do SDK em “Detalhes do teste”, apenas nos builds de teste, sem envio automático de logs. A causa do carregamento continua pendente de retorno do aparelho; não declarar que é apenas falta de inventário. Esta versão inclui também as correções de consentimento e da comemoração da 1.5.1.
+
+## Sons aprovados — 1.6.0
+
+Aplicados os quatro WAVs originais, sem usar as propostas “Vi-vi” posteriores: Passinho em avisos principais/risco e confirmação de lembretes; Boa hora nos horários de atividades; Cutucada no push dos amigos; Chama acesa ao concluir a rotina no app. A notificação fixa permanece de baixa importância e não toca a cada check/atualização.
+
+Os sons de notificação estão em assets/sounds e são empacotados pelo plugin expo-notifications em res/raw. Android 8+ usa novos canais estáveis terminados em sound-v1 porque o som de um canal existente não pode ser trocado por código. A migração preserva importância, silêncio e escolha explícita de som dos canais antigos de horários/amigos quando disponíveis. Os canais novos não são recriados a cada atualização; controles do Android prevalecem. A reprodução da conquista respeita modo silencioso/vibrar, Não Perturbe, notificações desativadas e o canal de conquistas. Na web a conquista tenta reproduzir áudio local e respeita as restrições de reprodução do navegador.
+
+O servidor escolhe o canal com som apenas para tokens registrados com soundVersion=1; versões antigas continuam recebendo o canal anterior. Fotos e informações da rotina não são enviadas ao serviço de áudio. Testes verificam os quatro WAVs, formato, duração, amplitude e finais sem corte.
+
+Anúncios: o retorno JavascriptEngine persistiu também nos dados móveis. Não há correção de carregamento confirmada. O manifesto não usa sharedUserId nem processo privilegiado e tem INTERNET/ACCESS_NETWORK_STATE. O diagnóstico de teste agora inclui Android/API e provedor/versão WebView, consultados localmente sem upload automático. Motor Hermes do React Native permanece inalterado. Atualizar/verificar WebView/Chrome e conferir o diagnóstico no aparelho são os próximos testes.

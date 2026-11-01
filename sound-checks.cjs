@@ -1,0 +1,4 @@
+const fs=require('fs'),assert=require('assert/strict'),channels=require('./lib/notification-sounds.cjs');
+assert.equal(new Set(Object.values(channels).map(c=>c.id)).size,4);
+for(const c of Object.values(channels)){const b=fs.readFileSync(__dirname+'/assets/sounds/'+c.sound);assert.equal(b.toString('ascii',0,4),'RIFF');assert.equal(b.toString('ascii',8,12),'WAVE');assert.equal(b.readUInt16LE(20),1);assert.equal(b.readUInt16LE(22),1);assert.equal(b.readUInt32LE(24),44100);assert.equal(b.readUInt16LE(34),16);assert.equal(b.readUInt32LE(40),b.length-44);const seconds=(b.length-44)/88200;assert(seconds>=1&&seconds<=2);let peak=0;for(let i=44;i<b.length;i+=2)peak=Math.max(peak,Math.abs(b.readInt16LE(i)));assert(peak>1000&&peak<17000);assert.equal(b.readInt16LE(44),0);assert.equal(b.readInt16LE(b.length-2),0)}
+console.log('Quatro sons aprovados: WAV PCM mono 44,1 kHz/16 bits, duração curta, sem truncamento/clipping e canais distintos.');

@@ -1,6 +1,6 @@
 {
   "name": "viva-rotina",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
@@ -8,7 +8,7 @@
     "android": "expo run:android",
     "web": "expo start --web",
     "build": "expo export --platform web",
-    "test": "node -r ./test-asset-loader.cjs checks.cjs && node -r ./test-asset-loader.cjs mascot-checks.cjs && node -r ./test-asset-loader.cjs sprite-checks.cjs && node -r ./test-asset-loader.cjs theme-checks.cjs && node -r ./test-asset-loader.cjs starter-checks.cjs && node -r ./test-asset-loader.cjs game-ui-checks.cjs && node -r ./test-asset-loader.cjs friends-checks.cjs && node -r ./test-asset-loader.cjs scripts/verify-avatar-originals.cjs && node -r ./test-asset-loader.cjs expression-render-checks.cjs && node -r ./test-asset-loader.cjs avatar-core-checks.cjs && node -r ./test-asset-loader.cjs recolor-checks.cjs && node -r ./test-asset-loader.cjs edge-checks.cjs && node -r ./test-asset-loader.cjs contour-checks.cjs && node -r ./test-asset-loader.cjs avatar-production-checks.cjs && node -r ./test-asset-loader.cjs competition-checks.cjs && node ad-checks.cjs && node ad-consent-checks.cjs"
+    "test": "node -r ./test-asset-loader.cjs checks.cjs && node -r ./test-asset-loader.cjs mascot-checks.cjs && node -r ./test-asset-loader.cjs sprite-checks.cjs && node -r ./test-asset-loader.cjs theme-checks.cjs && node -r ./test-asset-loader.cjs starter-checks.cjs && node -r ./test-asset-loader.cjs game-ui-checks.cjs && node -r ./test-asset-loader.cjs friends-checks.cjs && node -r ./test-asset-loader.cjs scripts/verify-avatar-originals.cjs && node -r ./test-asset-loader.cjs expression-render-checks.cjs && node -r ./test-asset-loader.cjs avatar-core-checks.cjs && node -r ./test-asset-loader.cjs recolor-checks.cjs && node -r ./test-asset-loader.cjs edge-checks.cjs && node -r ./test-asset-loader.cjs contour-checks.cjs && node -r ./test-asset-loader.cjs avatar-production-checks.cjs && node -r ./test-asset-loader.cjs competition-checks.cjs && node ad-checks.cjs && node ad-consent-checks.cjs && node sound-checks.cjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.0",
