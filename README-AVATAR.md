@@ -1,47 +1,19 @@
-# Editor de avatares — integração 1.2.0
+# Avatar público — versão 1.3.0
 
-## Arte original e composição
+A versão pública oferece os 16 personagens originais, recoloração regional, sete expressões e seis fundos. Roupas e acessórios não são renderizados nem oferecidos no editor, mesmo para perfis antigos; os campos de configuração legados continuam aceitos para preservar dados e compatibilidade.
 
-Os 16 animais são recortes exatos da prancha fornecida pelo usuário, sem redesenho dos personagens. `scripts/verify-avatar-originals.cjs` compara 472.596 pixels opacos com o arquivo fonte. A arte base permanece intacta; roupas, acessórios e expressões são camadas opcionais. Original/Sem remove essas camadas.
+Expressões: Original, Sorriso, Concentrado, Piscada, Alegre, Curioso e Sonolento. Fundos: Liso, Halo suave, Contorno, Colinas, Ondas e Noite. As três cenas são vetoriais e não dependem de imagens externas. A cor de base pode ser escolhida; Noite usa uma paleta própria escura para preservar o cenário.
 
-O formato é PNG com transparência composto em SVG, não uma vetorização da prancha. As máscaras de recoloração afetam regiões específicas, sem filtros globais. Cor principal/secundária não altera a roupa, os olhos ou os acessórios.
+A composição é compartilhada por prévia, perfil e ranking. A arte original não foi redesenhada. São PNGs com composição SVG, sem vetorização da fonte.
 
-## Catálogo ativo
+`npm test` inclui testes de domínio, temas, preservação dos pixels da fonte, sete expressões renderizadas nas 16 espécies e verificação de ausência de peças em perfis legados. As novas escolhas também foram verificadas no Firestore com conta descartável.
 
-- 16 personagens originais.
-- 14 roupas R01–R14, incluindo paletó social e jaqueta de couro.
-- 18 acessórios A01–A18: seis óculos, seis chapéus e seis peças de pescoço.
-- Expressões: Original, Sorriso, Concentrado e Piscada. São camadas locais nos olhos/sobrancelhas; não substituem o personagem inteiro.
-- Cores e fundos discretos, Aleatório, Restaurar, Cancelar e Salvar.
+## Desenvolvimento de roupas
 
-As opções são filtradas por espécie e encaixe: asas/chifres limitam certas roupas e chapéus; poses de perfil não exibem óculos frontais. O tatu oferece regata para preservar a carapaça. O terno R13 já inclui camisa e gravata e não acumula outra peça no pescoço. Trocar de espécie remove itens incompatíveis e mantém os demais.
+O trabalho anterior está preservado na branch local `feature/avatar-wardrobe-validation`, com worktree separado em `work/avatar-wardrobe-branch`. Inclui o casaco e óculos aprovados, as provas R01–R04 e o código de composição em validação. R01–R04 têm aprovação visual, mas ainda exigem acabamento de máscaras. Demais peças e espécies continuam pendentes.
 
-## Cor por roupa e persistência
+Continuar nesse worktree e levar para main somente após todas as validações solicitadas. A branch contém o editor anterior; ao integrar futuramente, aplicar os componentes de roupas sobre a main atual, preservando as novas expressões e fundos. Não restaurar o App inteiro por cima da versão pública. Não há remoto Git independente configurado neste checkout; ver estado de sincronização Sites no relatório de validação.
 
-`outfitColors` guarda `{R14: 'wine', R13: 'denim'}`, por IDs de peça e cor. Trocar de roupa e voltar recupera a cor anterior. Original remove a entrada daquele item e restaura a arte aprovada. Máscaras do tecido e uma camada de luminosidade preservam sombras e detalhes; ferragens, camisa e gravata do terno ficam fora da máscara de tecido.
+## Limites
 
-A configuração é persistida no perfil pelo cache por UID e Firestore, incluindo expressão, roupa, cores e acessórios. Regras validam IDs, o mapa limitado a 14 peças, cores e combinações por espécie. Configurações antigas são migradas para IDs novos.
-
-## Arquivos
-
-- `lib/avatar-catalogue.cjs`: espécies e compatibilidade.
-- `lib/avatar-items.cjs`: IDs e nomes dos itens aprovados.
-- `lib/avatar-fit.cjs`: posições por espécie no espaço 240 × 360.
-- `lib/avatar-original-data.cjs`: recortes e máscaras dos animais.
-- `lib/avatar-wearable-data.cjs`: itens aprovados separados, máscara de tecido e luminosidade.
-- `lib/avatar-wear.cjs`: encaixe das roupas/acessórios e miniaturas dos itens.
-- `lib/avatar-face-samples.cjs` e `avatar-expressions.cjs`: cores locais e expressões.
-- `lib/avatar-composer.cjs`: composição comum usada na prévia, perfil e ranking.
-- `assets/avatar/approved`: pranchas aprovadas, preservadas como fonte.
-
-## Gerar e testar
-
-Após `npm ci`, use `node scripts/extract-avatar-originals.cjs`, `node scripts/extract-avatar-wearables.cjs` e `node scripts/generate-avatar-assets.cjs`. Os recortes de roupas são preparados com transparência e resolução limitada, mantendo as fontes aprovadas. Mudanças nas fontes exigem nova revisão dos pontos de encaixe.
-
-`npm test` valida domínio, temas, IDs, 500 combinações, compatibilidade, cores por peça, persistência e fidelidade da arte original. A integração Firestore foi verificada com contas temporárias removidas ao final.
-
-## Interface e limites de verificação
-
-Prévia lateral no desktop e compacta no celular; opções com rolagem independente; foco/teclado na web; ações fora da rolagem e área segura do sistema. Claro/escuro preservados.
-
-Foram revisadas pranchas renderizadas pelo compositor para roupas, óculos, chapéus e expressões nas 16 espécies. Ainda falta validação interativa no aparelho e no navegador: o ADB não detectou o celular e o controle do navegador local está desativado no Work.
+Prévias são renderizações do compositor, não capturas de sessão interativa. Validação no aparelho e no navegador permanece pendente. AdMob continua pendente de cadastro e integração.

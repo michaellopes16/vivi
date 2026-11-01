@@ -69,3 +69,7 @@ Siga [README-GOOGLE-PLAY.md](README-GOOGLE-PLAY.md) para gerar APK/AAB, configur
 
 Responsável: Michael Lopes Bastos · suporte público: onerdnordestino@gmail.com. As páginas `public/privacidade.html` e `public/excluir-conta.html` acompanham o build web. O Perfil oferece exclusão autenticada por senha/Google; um tombstone mínimo bloqueia gravações de dispositivos antigos enquanto dados da nuvem, arquivos locais deste aparelho e identidade são removidos. O fluxo pode ser retomado após falha de conexão. Não limpa fotos exportadas ou guardadas em outro aparelho.
 
+
+## Atualização 1.3.0
+
+Editor público com Personagem, Cores, Rosto e Fundo. Roupas e acessórios ocultos na composição pública, preservados em `feature/avatar-wardrobe-validation` para validação separada. Sete expressões e fundos ilustrados Colinas, Ondas e Noite. Veja README-AVATAR.md.
