@@ -105,12 +105,13 @@
       220
     ],
     "neck": [
-      610,
-      505,
-      115
+      535,
+      515,
+      125
     ],
-    "revision": 3,
-    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+    "revision": 4,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário.",
+    "angle": 12
   },
   "dragon": {
     "hat": [
@@ -133,12 +134,13 @@
       190
     ],
     "neck": [
-      600,
-      462,
-      100
+      650,
+      510,
+      115
     ],
-    "revision": 3,
-    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+    "revision": 4,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário.",
+    "angle": 12
   },
   "panda": {
     "hat": [
@@ -190,12 +192,13 @@
       245
     ],
     "neck": [
-      615,
-      485,
+      662,
+      495,
       140
     ],
-    "revision": 3,
-    "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
+    "revision": 4,
+    "method": "Reobservado sobre a base real e gola R07 após relato do usuário.",
+    "angle": 8
   },
   "raccoon": {
     "hat": [
@@ -213,16 +216,16 @@
   },
   "otter": {
     "hat": [
-      403,
-      150,
-      270
+      393,
+      168,
+      245
     ],
     "neck": [
       395,
       435,
       170
     ],
-    "revision": 3,
+    "revision": 4,
     "method": "Reobservado sobre a base real e gola R07 após relato do usuário."
   }
 }

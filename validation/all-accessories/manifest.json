@@ -2351,10 +2351,10 @@
         "withCoat": "assets/horse/A13-with-coat.png",
         "thumb": "assets/horse/A13-thumb.png"
       },
-      "outsideUnchanged": 1043482,
+      "outsideUnchanged": 1041878,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "horse-A14",
@@ -2386,10 +2386,10 @@
         "withCoat": "assets/horse/A14-with-coat.png",
         "thumb": "assets/horse/A14-thumb.png"
       },
-      "outsideUnchanged": 1043620,
+      "outsideUnchanged": 1042059,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "horse-A15",
@@ -2421,10 +2421,10 @@
         "withCoat": "assets/horse/A15-with-coat.png",
         "thumb": "assets/horse/A15-thumb.png"
       },
-      "outsideUnchanged": 1042315,
+      "outsideUnchanged": 1040320,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "horse-A16",
@@ -2456,10 +2456,10 @@
         "withCoat": "assets/horse/A16-with-coat.png",
         "thumb": "assets/horse/A16-thumb.png"
       },
-      "outsideUnchanged": 1044234,
+      "outsideUnchanged": 1042879,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "horse-A17",
@@ -2491,10 +2491,10 @@
         "withCoat": "assets/horse/A17-with-coat.png",
         "thumb": "assets/horse/A17-thumb.png"
       },
-      "outsideUnchanged": 1044772,
+      "outsideUnchanged": 1043581,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "horse-A18",
@@ -2526,10 +2526,10 @@
         "withCoat": "assets/horse/A18-with-coat.png",
         "thumb": "assets/horse/A18-thumb.png"
       },
-      "outsideUnchanged": 1046240,
+      "outsideUnchanged": 1045491,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "frog-A01",
@@ -3390,10 +3390,10 @@
         "withCoat": "assets/otter/A07-with-coat.png",
         "thumb": "assets/otter/A07-thumb.png"
       },
-      "outsideUnchanged": 1015626,
+      "outsideUnchanged": 1021421,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -3427,10 +3427,10 @@
         "withCoat": "assets/otter/A08-with-coat.png",
         "thumb": "assets/otter/A08-thumb.png"
       },
-      "outsideUnchanged": 1013128,
+      "outsideUnchanged": 1019357,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -3464,10 +3464,10 @@
         "withCoat": "assets/otter/A09-with-coat.png",
         "thumb": "assets/otter/A09-thumb.png"
       },
-      "outsideUnchanged": 1012017,
+      "outsideUnchanged": 1018430,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -3501,10 +3501,10 @@
         "withCoat": "assets/otter/A10-with-coat.png",
         "thumb": "assets/otter/A10-thumb.png"
       },
-      "outsideUnchanged": 1015156,
+      "outsideUnchanged": 1021035,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -3538,10 +3538,10 @@
         "withCoat": "assets/otter/A11-with-coat.png",
         "thumb": "assets/otter/A11-thumb.png"
       },
-      "outsideUnchanged": 1006605,
+      "outsideUnchanged": 1013973,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -3575,10 +3575,10 @@
         "withCoat": "assets/otter/A12-with-coat.png",
         "thumb": "assets/otter/A12-thumb.png"
       },
-      "outsideUnchanged": 1031584,
+      "outsideUnchanged": 1034579,
       "borderPixels": 0,
-      "reviewFinding": "Centro e altura corrigidos sobre a cabeça real; conferir o acabamento da copa e apoio antes de aprovar.",
-      "fitRevision": 3,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual.",
+      "fitRevision": 4,
       "occlusionRevision": 3
     },
     {
@@ -5501,10 +5501,10 @@
         "withCoat": "assets/armadillo/A13-with-coat.png",
         "thumb": "assets/armadillo/A13-thumb.png"
       },
-      "outsideUnchanged": 1041874,
+      "outsideUnchanged": 1040678,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "armadillo-A14",
@@ -5536,10 +5536,10 @@
         "withCoat": "assets/armadillo/A14-with-coat.png",
         "thumb": "assets/armadillo/A14-thumb.png"
       },
-      "outsideUnchanged": 1042054,
+      "outsideUnchanged": 1040890,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "armadillo-A15",
@@ -5571,10 +5571,10 @@
         "withCoat": "assets/armadillo/A15-with-coat.png",
         "thumb": "assets/armadillo/A15-thumb.png"
       },
-      "outsideUnchanged": 1040320,
+      "outsideUnchanged": 1038835,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "armadillo-A16",
@@ -5606,10 +5606,10 @@
         "withCoat": "assets/armadillo/A16-with-coat.png",
         "thumb": "assets/armadillo/A16-thumb.png"
       },
-      "outsideUnchanged": 1042877,
+      "outsideUnchanged": 1041873,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "armadillo-A17",
@@ -5641,10 +5641,10 @@
         "withCoat": "assets/armadillo/A17-with-coat.png",
         "thumb": "assets/armadillo/A17-thumb.png"
       },
-      "outsideUnchanged": 1043572,
+      "outsideUnchanged": 1042698,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "armadillo-A18",
@@ -5676,10 +5676,10 @@
         "withCoat": "assets/armadillo/A18-with-coat.png",
         "thumb": "assets/armadillo/A18-thumb.png"
       },
-      "outsideUnchanged": 1045509,
+      "outsideUnchanged": 1044947,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "panda-A01",
@@ -6761,10 +6761,10 @@
         "withCoat": "assets/wolf/A13-with-coat.png",
         "thumb": "assets/wolf/A13-thumb.png"
       },
-      "outsideUnchanged": 1038700,
+      "outsideUnchanged": 1038708,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "wolf-A14",
@@ -6796,10 +6796,10 @@
         "withCoat": "assets/wolf/A14-with-coat.png",
         "thumb": "assets/wolf/A14-thumb.png"
       },
-      "outsideUnchanged": 1038971,
+      "outsideUnchanged": 1038976,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "wolf-A15",
@@ -6831,10 +6831,10 @@
         "withCoat": "assets/wolf/A15-with-coat.png",
         "thumb": "assets/wolf/A15-thumb.png"
       },
-      "outsideUnchanged": 1036426,
+      "outsideUnchanged": 1036403,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "wolf-A16",
@@ -6866,10 +6866,10 @@
         "withCoat": "assets/wolf/A16-with-coat.png",
         "thumb": "assets/wolf/A16-thumb.png"
       },
-      "outsideUnchanged": 1040196,
+      "outsideUnchanged": 1040183,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "wolf-A17",
@@ -6901,10 +6901,10 @@
         "withCoat": "assets/wolf/A17-with-coat.png",
         "thumb": "assets/wolf/A17-thumb.png"
       },
-      "outsideUnchanged": 1041229,
+      "outsideUnchanged": 1041243,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "wolf-A18",
@@ -6936,10 +6936,10 @@
         "withCoat": "assets/wolf/A18-with-coat.png",
         "thumb": "assets/wolf/A18-thumb.png"
       },
-      "outsideUnchanged": 1044058,
+      "outsideUnchanged": 1044044,
       "borderPixels": 0,
-      "fitRevision": 3,
-      "reviewFinding": "Centro corrigido para o pescoço e gola R07; revisão visual pendente."
+      "fitRevision": 4,
+      "reviewFinding": "Encaixe revisado após indicação do usuário: centro, apoio e orientação específicos. Aguardando conferência visual."
     },
     {
       "key": "rabbit-A01",
