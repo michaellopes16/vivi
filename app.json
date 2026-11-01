@@ -2,12 +2,12 @@
   "expo": {
     "name": "Vivi",
     "slug": "viva-rotina",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "android": {
       "package": "com.viva.rotina",
-      "versionCode": 7
+      "versionCode": 8
     },
     "web": {
       "bundler": "metro",

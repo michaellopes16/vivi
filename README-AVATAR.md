@@ -23,3 +23,13 @@ Prévias são renderizações do compositor, não capturas de sessão interativa
 A máscara de cor principal excluía tons claros pouco saturados e produzia manchas da pelagem original. Faixas de identificação ampliadas, com tratamento específico do coelho. Regiões principal/secundária agora são mutuamente exclusivas também para lobo e guaxinim. Amostras das camadas de expressão regeneradas a partir das máscaras corrigidas; campos dos olhos/sobrancelhas do coelho vinculados à pelagem.
 
 A mesma composição e os mesmos assets são usados em web e Android: o defeito existia em ambos, embora menos evidente em tamanho pequeno. `recolor-checks.cjs` valida pixels de regressão, ausência de sobreposição e transparência nas 16 espécies. Arte original sem alteração; nenhuma regra de nuvem mudou. Pranchas em resolução grande e pequena são renderizações, sem confirmação interativa no aparelho.
+
+## Correção 1.3.2 — contornos e pequenas falhas
+
+O aplicativo agora usa derivados de apresentação em `lib/avatar-clean-data.cjs`, gerados por `node scripts/clean-avatar-edges.cjs`. Os 16 originais continuam intactos em avatar-original-data.cjs e assets/avatar/originals.
+
+Tratamento determinístico: fechamento e mediana das máscaras para eliminar pequenas brechas; transições suaves de opacidade; remoção de contaminação do fundo creme nos pixels de contorno; preservação das dimensões, origem e pontos de encaixe. Máscaras ficam limitadas à silhueta e áreas escuras dos detalhes são preservadas. Não há geração de outro personagem nem filtros globais de recoloração.
+
+A limpeza reduz serrilhado e pontilhado. Não é vetorização nem reconstrução de detalhes: a prancha fornecida continua sendo uma fonte raster de resolução limitada. A ampliação extrema tem esse limite; não se deve descrever os derivados como uma arte vetorial ou uma nova ilustração de alta resolução.
+
+`edge-checks.cjs` verifica antialias real, máscaras suaves, limite de silhueta e estabilidade de dimensão/origem nas 16 espécies. Revisão em fundos escuros e tamanhos grandes/pequenos disponível em outputs/recolor-validation-16.png; comparação dos exemplos em outputs/avatar-edge-comparison.png. Renderizações do mesmo compositor usado por web/Android, não capturas de execução no aparelho.
