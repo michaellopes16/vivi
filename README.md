@@ -93,3 +93,21 @@ Validação: suíte `npm test`, exportação web e integração real com duas co
 ## Versão 1.4.1 — compartilhamento sobre a foto
 
 Fotos e mosaicos ocupam todo o card 1080 × 1350. Vivi, marca e mensagem ficam sobre a imagem, com degradê transparente para contraste, sem faixa branca. Fotos ímpares usam a última linha inteira. As mensagens são “Concluí a atividade [nome] no Vivi! 🔥” e “Tenho X dias de Ofensiva no Vivi! 🔥”. Os arquivos continuam locais. Validados os limites de mosaicos de 1 a 100 fotos, sintaxe JSX e testes de mascote/compartilhamento. O navegador automatizado está indisponível; a exportação precisa de conferência visual no aparelho.
+
+## Anúncios — versão 1.5.0
+
+AdMob Android integrado com SDK 15.7.0 e IDs públicos em `lib/ad-config.cjs` conforme a imagem aprovada: Recompensas 3489017890, pós-ofensiva 5927031864, bloqueio 8535837155, ranking/banner 8257681735; App ID 8914896334093891~1902503867. Web não carrega SDK nem exibe esses anúncios. iOS não está configurado.
+
+Os vídeos são voluntários: Recompensas, após a comemoração (oferta aparece depois de 3,2 s) e quando faltam diamantes para um bloqueio. Continuar, concluir atividades, compartilhar e usar o app não exigem anúncio. Banner identificado no fim do ranking, separado dos participantes. Falta de inventário ou consentimento não bloqueia as demais funções.
+
+Configuração de produção:
+
+1. Em cada um dos três blocos premiados no AdMob, configure recompensa **10**, item **Diamantes** (exatamente assim).
+2. Configure e verifique SSV nos três blocos: `https://viva-rouge-delta.vercel.app/api/admob-ssv`. O SDK envia `user_id` e `custom_data` com uma sessão aleatória emitida pelo servidor. Não preencher esses valores manualmente.
+3. Configure mensagens de privacidade no painel AdMob. O app usa UMP antes de inicializar anúncios, pede anúncios não personalizados e oferece Perfil → Privacidade dos anúncios. `delayAppMeasurementInit` está habilitado.
+4. O APK padrão usa **anúncios de teste oficiais e não credita diamantes**. Para ativar depois de validar no aparelho, gere outro build com `EXPO_PUBLIC_ADMOB_LIVE=true` e habilite `ADMOB_REWARDS_ENABLED=true` apenas no servidor Vercel. O binário não muda de modo remotamente.
+5. Complete a revisão/vinculação à Play e os requisitos app-ads.txt/privacidade da sua conta AdMob. A monetização comercial da hospedagem exige um plano permitido pela Vercel.
+
+Recompensas reais: 10 diamantes, até 3 por dia por conta, somando as três telas, com virada de São Paulo. Callback SSV verifica ECDSA/SHA256 nas chaves públicas do Google (cache 1h), unidade/valor/item, sessão com validade de 1h, conta ativa, transação inédita e contador transacional. Crédito é feito no estado privado com nova revisão, sem XP ou dia de ofensiva. Repetições não geram crédito. O app aguarda sincronização antes de oferecer vídeo; callback pode chegar após fechar o vídeo. A galeria de pódios é independente de anúncios.
+
+Testes `ad-checks.cjs`: assinatura válida/adulterada, chave desconhecida, parâmetros duplicados, transações repetidas/concorrentes, limite compartilhado, unidade incorreta, valor incorreto, conta excluída e XP preservado. `npm test` inclui esses casos. Não confundir esses testes com exibição de um anúncio em aparelho real.

@@ -168,3 +168,13 @@ A compilação Kotlin/Java e a análise `lintVitalAnalyzeRelease` concluíram. O
 
 APK de teste 1.4.1 gerado em 01/11/2026, pacote com.viva.rotina, versionCode 11, arm64-v8a. Empacotamento concluído; instalação tentada, mas o ADB retornou no devices/emulators found. SHA-256: 770F4C47272C85F70DC13E68156BD766124DA2437FE6CD1E5C36BA42CFCA0D24. Não representa aprovação funcional em aparelho nem release final da Play.
 
+
+## Anúncios Android (1.5.0, versionCode 12)
+
+Novo SDK nativo requer reinstalar o APK. O modo padrão usa blocos oficiais de teste e não credita diamantes. Os quatro IDs reais estão preparados, mas sua utilização requer gerar outro build com EXPO_PUBLIC_ADMOB_LIVE=true, após verificar SSV, mensagens de consentimento e o fluxo em aparelho. No servidor, habilitar ADMOB_REWARDS_ENABLED=true somente após configurar os três blocos premiados com quantidade 10 e item Diamantes. Callback: https://viva-rouge-delta.vercel.app/api/admob-ssv . No teste de verificação do painel, deixar custom_data vazio: assinatura válida é confirmada sem crédito, enquanto o app real envia sessão autenticada.
+
+Atualizar a declaração “Contém anúncios” e a seção Segurança dos dados da Google Play conforme os dados tratados pelo SDK AdMob. Configure app-ads.txt no site de desenvolvedor informado na ficha da loja, com a linha fornecida pelo AdMob. A privacidade foi atualizada e há controle UMP no perfil. iOS requer App ID próprio antes de qualquer build; não reutilizar o Android. A web não utiliza o SDK Android.
+
+O empacotamento de teste mantém a limitação do relatório final de lint documentada acima; testes em aparelho e aprovação da Play/AdMob não foram substituídos por compilação.
+
+Arquivo app-ads.txt preparado em https://viva-rouge-delta.vercel.app/app-ads.txt com o publisher ID informado. Use https://viva-rouge-delta.vercel.app como site do desenvolvedor na ficha da loja (ou publique a mesma linha no domínio escolhido). O Google precisa rastrear e reconhecer o vínculo; apenas hospedar o arquivo não significa verificação concluída.

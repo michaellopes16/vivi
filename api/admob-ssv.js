@@ -1,0 +1,4 @@
+const {verifyCallback}=require('../lib/ad-verification.cjs'),{credit}=require('../lib/ad-rewards-server.cjs');let cache=null,expires=0;
+module.exports=async(req,res)=>{res.setHeader('Cache-Control','no-store');if(req.method!=='GET')return res.status(405).json({error:'Método não permitido.'});try{if(!cache||Date.now()>expires){const r=await fetch('https://www.gstatic.com/admob/reward/verifier-keys.json',{signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('Chaves indisponíveis.');cache=(await r.json()).keys;expires=Date.now()+3600000}const p=verifyCallback(req.url,cache);if(!p.custom_data)return res.json({verified:true,credited:0});const db=require('./game.js')._test.services();const result=await credit(db,p);return res.json(result)}catch(e){console.error('AdMob SSV rejected',e.name);return res.status(400).json({error:'Callback não validado.'})}};
+
+

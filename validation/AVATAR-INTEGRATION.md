@@ -33,3 +33,12 @@ O bundle inicial de aproximadamente 32 MB foi reduzido para 5,41 MB na versão 1
 ## Publicação 1.4.1
 
 Cards de foto/mosaico agora têm imagens até as bordas e marca/mensagem sobrepostas. Vercel: dpl_BNDMbr9SUnJbrGNpmbAGCnK9Ev7k, READY. APK 1.4.1, código 11, arm64 gerado com bundle e 445 assets. A etapa final de lint foi omitida no pacote de teste após erro de escrita do relatório; não declarar lint release aprovado. Instalação tentada: ADB sem dispositivo. Galeria/câmera/notificações e compartilhamento precisam de conferência física.
+
+## Integração AdMob 1.5.0 — 01/11/2026
+
+- IDs corrigidos conforme a captura do painel (três premiados e banner do ranking).
+- SDK 15.7.0 compilado para Android/Expo 54. APK arm64, versionCode 12, gerado com anúncios oficiais de TESTE, sem crédito real. Assinatura verificada pelo apksigner. SHA256: 8306C2FD679B96BBC896F02C7D8FE16DE7C1EE9FF266B0A11582442BC2A078FC.
+- Oferta após 3,2 s da comemoração; anúncios voluntários nas recompensas e no bloqueio. Banner no final do ranking, oculto se largura da tela menor que 360 para evitar corte do formato 320px. Web não importa SDK nativo.
+- Suíte completa passou. Testes ECDSA, adulteração, repetição, concorrência, limite diário e preservação de XP passaram. API publicada testada com duas contas temporárias removidas: adStatus indica desativado e adStart não libera créditos; regressões de competições/cutucadas passaram.
+- Callback SSV publicado; chamadas sem assinatura retornam 400 por projeto. Campos personalizados vazios permitem verificação assinada do painel sem crédito.
+- Falta confirmar SSV no painel e testar exibição/consentimento em aparelho. Instalação tentada: ADB sem dispositivos. Os IDs reais não estão ativos no APK de teste. Relatório final de lint continua com limitação Windows documentada; empacotamento omite lintVitalRelease.
