@@ -17,3 +17,9 @@ Continuar nesse worktree e levar para main somente após todas as validações s
 ## Limites
 
 Prévias são renderizações do compositor, não capturas de sessão interativa. Validação no aparelho e no navegador permanece pendente. AdMob continua pendente de cadastro e integração.
+
+## Correção 1.3.1 — recoloração
+
+A máscara de cor principal excluía tons claros pouco saturados e produzia manchas da pelagem original. Faixas de identificação ampliadas, com tratamento específico do coelho. Regiões principal/secundária agora são mutuamente exclusivas também para lobo e guaxinim. Amostras das camadas de expressão regeneradas a partir das máscaras corrigidas; campos dos olhos/sobrancelhas do coelho vinculados à pelagem.
+
+A mesma composição e os mesmos assets são usados em web e Android: o defeito existia em ambos, embora menos evidente em tamanho pequeno. `recolor-checks.cjs` valida pixels de regressão, ausência de sobreposição e transparência nas 16 espécies. Arte original sem alteração; nenhuma regra de nuvem mudou. Pranchas em resolução grande e pequena são renderizações, sem confirmação interativa no aparelho.
