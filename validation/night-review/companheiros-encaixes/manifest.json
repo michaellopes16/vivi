@@ -1,0 +1,111 @@
+{
+  "status": "initial-registration-not-approved",
+  "note": "Bases originais individuais e âncoras iniciais derivadas das observações por espécie. Confirmar visualmente cada encaixe antes de criar peças.",
+  "characters": [
+    {
+      "id": "capybara",
+      "name": "Caju",
+      "base": "capybara-base-1024.png",
+      "anchors": "capybara-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "rabbit",
+      "name": "Luna",
+      "base": "rabbit-base-1024.png",
+      "anchors": "rabbit-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "cat",
+      "name": "Nino",
+      "base": "cat-base-1024.png",
+      "anchors": "cat-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "bear",
+      "name": "Theo",
+      "base": "bear-base-1024.png",
+      "anchors": "bear-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "bird",
+      "name": "Pio",
+      "base": "bird-base-1024.png",
+      "anchors": "bird-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "lion",
+      "name": "Sol",
+      "base": "lion-base-1024.png",
+      "anchors": "lion-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "armadillo",
+      "name": "Tito",
+      "base": "armadillo-base-1024.png",
+      "anchors": "armadillo-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "dragon",
+      "name": "Íris",
+      "base": "dragon-base-1024.png",
+      "anchors": "dragon-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "horse",
+      "name": "Gael",
+      "base": "horse-base-1024.png",
+      "anchors": "horse-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "panda",
+      "name": "Mei",
+      "base": "panda-base-1024.png",
+      "anchors": "panda-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "owl",
+      "name": "Olívia",
+      "base": "owl-base-1024.png",
+      "anchors": "owl-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "frog",
+      "name": "Zeca",
+      "base": "frog-base-1024.png",
+      "anchors": "frog-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "wolf",
+      "name": "Lupo",
+      "base": "wolf-base-1024.png",
+      "anchors": "wolf-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "raccoon",
+      "name": "Ravi",
+      "base": "raccoon-base-1024.png",
+      "anchors": "raccoon-anchors.json",
+      "status": "registration-awaiting-review"
+    },
+    {
+      "id": "otter",
+      "name": "Otto",
+      "base": "otter-base-1024.png",
+      "anchors": "otter-anchors.json",
+      "status": "registration-awaiting-review"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "transform": {
+    "x": 122,
+    "y": 115.58024691358025,
+    "scale": 3.2098765432098766,
+    "width": 780,
+    "height": 792.8395061728395
+  },
+  "anchors": {
+    "eyes": [
+      [
+        341,
+        230
+      ],
+      [
+        491,
+        223
+      ]
+    ],
+    "neck": [
+      397,
+      401
+    ],
+    "waist": [
+      397,
+      846
+    ],
+    "wrists": [
+      [
+        261,
+        808
+      ],
+      [
+        543,
+        811
+      ]
+    ],
+    "source": "Inicial: medidas específicas observadas na fonte, transformadas ao novo canvas; não são encaixes finais aprovados."
+  },
+  "status": "draft"
+}

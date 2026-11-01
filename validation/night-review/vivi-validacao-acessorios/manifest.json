@@ -1,0 +1,186 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "status": "draft-for-approval",
+  "note": "Protótipos SVG editáveis, adaptados à base e âncoras da Vivi. A02 mantém desenho aprovado; demais variações requerem aprovação. Não aplicados no app.",
+  "items": [
+    {
+      "id": "A01",
+      "name": "Redondos",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A02",
+      "name": "Retangulares",
+      "status": "previously-approved",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "Ovais",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A04",
+      "name": "Escuros",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A05",
+      "name": "Gatinho",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A06",
+      "name": "Quadrados",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A07",
+      "name": "Boné",
+      "status": "draft-for-approval",
+      "layers": [
+        "rear",
+        "base",
+        "front",
+        "ears"
+      ]
+    },
+    {
+      "id": "A08",
+      "name": "Gorro",
+      "status": "draft-for-approval",
+      "layers": [
+        "rear",
+        "base",
+        "front",
+        "ears"
+      ]
+    },
+    {
+      "id": "A09",
+      "name": "Bucket",
+      "status": "draft-for-approval",
+      "layers": [
+        "rear",
+        "base",
+        "front",
+        "ears"
+      ]
+    },
+    {
+      "id": "A10",
+      "name": "Boina",
+      "status": "draft-for-approval",
+      "layers": [
+        "rear",
+        "base",
+        "front",
+        "ears"
+      ]
+    },
+    {
+      "id": "A11",
+      "name": "Chapéu",
+      "status": "draft-for-approval",
+      "layers": [
+        "rear",
+        "base",
+        "front",
+        "ears"
+      ]
+    },
+    {
+      "id": "A12",
+      "name": "Viseira",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A13",
+      "name": "Bandana verde",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A14",
+      "name": "Bandana terracota",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A15",
+      "name": "Cachecol",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A16",
+      "name": "Lenço",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A17",
+      "name": "Gravata",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    },
+    {
+      "id": "A18",
+      "name": "Borboleta",
+      "status": "draft-for-approval",
+      "layers": [
+        "base",
+        "front"
+      ]
+    }
+  ]
+}
