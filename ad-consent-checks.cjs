@@ -1,0 +1,3 @@
+const assert=require('assert/strict'),{consentGate}=require('./lib/ad-consent.cjs');(async()=>{for(const [fails,allowed]of [[false,true],[true,true],[true,false],[false,false]]){let gathered=0;const sdk={gatherConsent:async()=>{gathered++;if(fails)throw Error('Publisher misconfiguration: no form(s) configured')},getConsentInfo:async()=>({canRequestAds:allowed})};if(allowed)assert.equal(await consentGate(sdk),true);else await assert.rejects(()=>consentGate(sdk),e=>!e.message.includes('Publisher'));assert.equal(gathered,1)}console.log('Consentimento: erro não ignora permissão; consentimento válido anterior é respeitado; erros técnicos não aparecem na UI.')})().catch(e=>{console.error(e);process.exitCode=1});
+
+

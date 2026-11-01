@@ -42,3 +42,7 @@ Cards de foto/mosaico agora têm imagens até as bordas e marca/mensagem sobrepo
 - Suíte completa passou. Testes ECDSA, adulteração, repetição, concorrência, limite diário e preservação de XP passaram. API publicada testada com duas contas temporárias removidas: adStatus indica desativado e adStart não libera créditos; regressões de competições/cutucadas passaram.
 - Callback SSV publicado; chamadas sem assinatura retornam 400 por projeto. Campos personalizados vazios permitem verificação assinada do painel sem crédito.
 - Falta confirmar SSV no painel e testar exibição/consentimento em aparelho. Instalação tentada: ADB sem dispositivos. Os IDs reais não estão ativos no APK de teste. Relatório final de lint continua com limitação Windows documentada; empacotamento omite lintVitalRelease.
+
+## 1.5.1 — retorno do teste no aparelho
+
+O usuário confirmou a publicação da mensagem UMP no AdMob em 01/11/2026. A propagação do painel e a nova tentativa de exibição ainda precisam ser confirmadas. Correção: erros de atualização de consentimento consultam canRequestAds antes de qualquer inicialização; nenhum anúncio é solicitado quando essa permissão é falsa. Mensagens de configuração não são expostas em inglês ao usuário. A comemoração passa a respeitar insets, altura máxima e rolagem. Testes de consentimento e recompensas passaram. Web publicada: dpl_JApwtRWV7C4pXvJVVS8gNP6L4vdL, READY.

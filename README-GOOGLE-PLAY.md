@@ -178,3 +178,7 @@ Atualizar a declaração “Contém anúncios” e a seção Segurança dos dado
 O empacotamento de teste mantém a limitação do relatório final de lint documentada acima; testes em aparelho e aprovação da Play/AdMob não foram substituídos por compilação.
 
 Arquivo app-ads.txt preparado em https://viva-rouge-delta.vercel.app/app-ads.txt com o publisher ID informado. Use https://viva-rouge-delta.vercel.app como site do desenvolvedor na ficha da loja (ou publique a mesma linha no domínio escolhido). O Google precisa rastrear e reconhecer o vínculo; apenas hospedar o arquivo não significa verificação concluída.
+
+## APK de diagnóstico 1.5.2
+
+Pacote Android gerado com sucesso, versionCode 14, mantendo anúncios de teste. Exibe “Detalhes do teste” após erro do SDK de anúncio, preservando código/mensagem no próprio aparelho. Nenhum diagnóstico é enviado automaticamente. Correções de consentimento e limites/rolagem da comemoração incluídas. A causa do carregamento ainda depende do código retornado pelo aparelho. O relato do usuário confirmou publicação UMP e falha subsequente no carregamento; não há exibição confirmada de anúncios ainda. Relatório final de lint permanece com limitação Windows já documentada.

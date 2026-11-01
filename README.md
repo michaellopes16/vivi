@@ -111,3 +111,13 @@ Configuração de produção:
 Recompensas reais: 10 diamantes, até 3 por dia por conta, somando as três telas, com virada de São Paulo. Callback SSV verifica ECDSA/SHA256 nas chaves públicas do Google (cache 1h), unidade/valor/item, sessão com validade de 1h, conta ativa, transação inédita e contador transacional. Crédito é feito no estado privado com nova revisão, sem XP ou dia de ofensiva. Repetições não geram crédito. O app aguarda sincronização antes de oferecer vídeo; callback pode chegar após fechar o vídeo. A galeria de pódios é independente de anúncios.
 
 Testes `ad-checks.cjs`: assinatura válida/adulterada, chave desconhecida, parâmetros duplicados, transações repetidas/concorrentes, limite compartilhado, unidade incorreta, valor incorreto, conta excluída e XP preservado. `npm test` inclui esses casos. Não confundir esses testes com exibição de um anúncio em aparelho real.
+
+## Correção 1.5.1 — consentimento e comemoração
+
+O retorno “Publisher misconfiguration / no form(s) configured” indica falta da mensagem de privacidade associada ao App ID no AdMob. Publicar em Privacidade e mensagens → Regulamentos europeus/GDPR → Criar mensagem → selecionar Vivi → política https://viva-rouge-delta.vercel.app/privacidade.html → publicar. Esse formulário é independente do SSV. O app não contorna consentimento: se a atualização falhar, só inicializa anúncios quando UMP ainda informa canRequestAds=true; caso contrário, informa indisponibilidade em português. Testes cobrem as quatro combinações de falha/estado de permissão anterior.
+
+A comemoração respeita insets superior/inferior, tem altura máxima e rolagem interna, com mascote menor para evitar corte em telas baixas. O modo de anúncios permanece de teste, sem diamantes. Exibição de banner/vídeo ainda depende do formulário e da validação em aparelho.
+
+## Diagnóstico 1.5.2
+
+Após publicar a mensagem UMP, o usuário recebeu “Nenhum anúncio disponível agora”. Isso indica falha posterior no carregamento; ainda não identifica a causa, pois o APK usa unidades oficiais de teste. O app agora preserva o código e a mensagem do SDK em “Detalhes do teste”, apenas nos builds de teste, sem envio automático de logs. A causa do carregamento continua pendente de retorno do aparelho; não declarar que é apenas falta de inventário. Esta versão inclui também as correções de consentimento e da comemoração da 1.5.1.
