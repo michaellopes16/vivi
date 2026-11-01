@@ -48,9 +48,9 @@ service cloud.firestore {
         && avatarColor(a.skin) && avatarColor(a.hairColor) && avatarColor(a.outfitColor) && avatarColor(a.background)
         && (!('secondary' in a) || a.secondary in ["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold"])
         && (!('accessoryColor' in a) || a.accessoryColor in ["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold"])
-        && (!('expression' in a) || a.expression in ["calm","friendly","focused","wink"])
+        && (!('expression' in a) || a.expression in ["calm","friendly","focused","wink","joyful","curious","sleepy"])
         && (!('scarf' in a) || a.scarf in ["none","A13","A14","A15","A16","A17","A18"])
-        && (!('backgroundStyle' in a) || a.backgroundStyle in ["solid","halo","line"])
+        && (!('backgroundStyle' in a) || a.backgroundStyle in ["solid","halo","line","meadow","waves","night"])
         && (!('body' in a) || a.body in ['slim','regular','broad'])
         && a.hair in ['bald','short','curly','long','braids','bun']
         && (!('outfitColors' in a) || validPieceColors(a.outfitColors))

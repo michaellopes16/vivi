@@ -108,4 +108,14 @@ test('Recuperar ofensiva exige saldo e não pode repetir o mesmo dia',()=>{const
 
 
 
+
+
+
+
+
+
+
+
+
+
 console.log(`${checks} verificações de domínio passaram.`);

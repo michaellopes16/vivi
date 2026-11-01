@@ -10,4 +10,4 @@ let styled=normalizeAvatar({species:'fox',outfit:'R14',outfitColors:{R14:'wine',
 for(const species of O.species)for(const expression of O.expression){const svg=composeAvatar(normalizeAvatar({species,expression}));assert.ok(svg.includes('id="original-character"'));assert.ok(!svg.includes('undefined'));if(expression!=='calm')assert.ok(svg.includes('radialGradient'));}
 const state=require('./lib/model.cjs').createInitial({});state.profile.avatar=styled;assert.deepEqual(require('./lib/model.cjs').normalizeState(state).profile.avatar.outfitColors,styled.outfitColors);
 assert.equal(Object.keys(WARDROBE).length,14);
-console.log('16 originais, 14 roupas, 18 acessórios, 4 expressões, cores por peça, persistência, 500 combinações e compatibilidade validados.');
+console.log('16 originais, 14 roupas, 18 acessórios, 7 expressões, cores por peça, persistência, 500 combinações e compatibilidade validados.');
