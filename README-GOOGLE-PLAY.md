@@ -154,3 +154,9 @@ Responsável: Michael Lopes Bastos. Suporte público: onerdnordestino@gmail.com.
 O pacote Android permanece `com.viva.rotina` para conservar a identidade no Firebase. O nome visível agora é Vivi. O certificado do APK local de teste usa a keystore de desenvolvimento; não o use como assinatura de publicação. O SHA-1 de teste foi cadastrado no Firebase. Os certificados finais de upload e Play App Signing precisam ser cadastrados separadamente.
 
 Teste no Android: quatro humores no launcher, apenas um ícone visível, próximo hábito na barra, fechamento manual, economia de bateria e reinicialização, permissão de câmera/galeria/notificações, foto local persistente, compartilhamento individual e mosaico, sincronização entre contas, recuperação de ofensiva, seguir/deixar de seguir e cutucadas. Fotos de outros aparelhos não são apagadas remotamente.
+
+## Atualização nativa 1.4.0
+
+`versionCode` 10. Reinstale o APK para disponibilizar o receiver corrigido, a ação +1/Concluir e o ícone monocromático de notificações. Ative as notificações no perfil; o Android 13+ precisa autorizar `POST_NOTIFICATIONS`. Configure `google-services.json` para o pacote `com.viva.rotina`; notificações de amigos usam FCM direto pelo servidor Vercel. As credenciais administrativas nunca entram no APK. Entrega push e ações com o app fechado precisam de verificação física antes da loja. O Android pode permitir dispensa de notificações contínuas e atrasar alarmes sob restrição de bateria.
+
+A versão web 1.4.0 está publicada. Isso não publica o APK na Google Play nem valida assinatura de produção. Continue usando AAB assinado e execute os testes fechados exigidos pela sua conta Play.

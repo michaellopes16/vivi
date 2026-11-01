@@ -1,6 +1,6 @@
 {
   "name": "viva-rotina",
-  "version": "1.3.3",
+  "version": "1.4.0",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
@@ -8,13 +8,14 @@
     "android": "expo run:android",
     "web": "expo start --web",
     "build": "expo export --platform web",
-    "test": "node checks.cjs && node mascot-checks.cjs && node sprite-checks.cjs && node theme-checks.cjs && node starter-checks.cjs && node game-ui-checks.cjs && node friends-checks.cjs && node scripts/verify-avatar-originals.cjs && node expression-render-checks.cjs && node avatar-core-checks.cjs && node recolor-checks.cjs && node edge-checks.cjs && node contour-checks.cjs && node avatar-production-checks.cjs"
+    "test": "node -r ./test-asset-loader.cjs checks.cjs && node -r ./test-asset-loader.cjs mascot-checks.cjs && node -r ./test-asset-loader.cjs sprite-checks.cjs && node -r ./test-asset-loader.cjs theme-checks.cjs && node -r ./test-asset-loader.cjs starter-checks.cjs && node -r ./test-asset-loader.cjs game-ui-checks.cjs && node -r ./test-asset-loader.cjs friends-checks.cjs && node -r ./test-asset-loader.cjs scripts/verify-avatar-originals.cjs && node -r ./test-asset-loader.cjs expression-render-checks.cjs && node -r ./test-asset-loader.cjs avatar-core-checks.cjs && node -r ./test-asset-loader.cjs recolor-checks.cjs && node -r ./test-asset-loader.cjs edge-checks.cjs && node -r ./test-asset-loader.cjs contour-checks.cjs && node -r ./test-asset-loader.cjs avatar-production-checks.cjs && node -r ./test-asset-loader.cjs competition-checks.cjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.0",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@react-native-google-signin/google-signin": "^17.0.0",
     "expo": "~54.0.0",
+    "expo-asset": "~12.0.9",
     "expo-file-system": "~19.0.11",
     "expo-image-picker": "~17.0.7",
     "expo-linear-gradient": "~15.0.8",
@@ -22,6 +23,7 @@
     "expo-notifications": "~0.32.0",
     "expo-sharing": "~14.0.8",
     "firebase": "^12.19.0",
+    "firebase-admin": "^13.10.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-native": "0.81.5",

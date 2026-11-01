@@ -60,12 +60,6 @@ service cloud.firestore {
         && a.beard in ['none','light','short','full','long','goatee','mustache']
         && (!('expression' in a) || (a.species in ["fox","capybara","rabbit","cat","bear","bird","lion","armadillo","dragon","horse","panda","owl","frog","wolf","raccoon","otter"]
           && a.beard=='none'
-          && (!(a.species in ['dragon','owl','frog']) || a.hat=='none')
-          && (!(a.species in ['rabbit','horse']) || a.hat in ['none','A07','A12'])
-          && (a.species!='bird' || a.hat in ['none','A12'])
-          && (!(a.species in ['capybara','armadillo','horse','frog','wolf']) || a.glasses=='none')
-          && (!(a.species in ['bird','owl','dragon']) || a.outfit in ['none','R01','R02','R03','R04','R12'])
-          && (a.species!='armadillo' || a.outfit in ['none','R12'])
           && (a.outfit!='R13' || a.scarf=='none')));
     }
     function validPublicProfile(d,uid) {
@@ -181,6 +175,10 @@ service cloud.firestore {
       allow delete: if isAuthenticated() && isDeleted(request.auth.uid)
         && (resource.data.from==request.auth.uid || resource.data.to==request.auth.uid);
     }
+    // Competition results, award ledgers and device tokens are server-only.
+    match /competitions/{document=**} { allow read, write: if false; }
+    match /rewardAccounts/{document=**} { allow read, write: if false; }
+    match /pushDevices/{document=**} { allow read, write: if false; }
     match /{document=**} { allow read, write: if false; }
   }
 }

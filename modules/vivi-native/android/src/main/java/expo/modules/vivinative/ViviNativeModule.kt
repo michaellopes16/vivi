@@ -8,6 +8,7 @@ import android.content.pm.PackageManager
 import android.graphics.BitmapFactory
 import android.os.Build
 import org.json.JSONObject
+import org.json.JSONArray
 import java.text.SimpleDateFormat
 import java.util.*
 
@@ -21,6 +22,13 @@ class ViviNativeModule : Module() {
     Function("setPhotoFlow") { active: Boolean ->
       appContext.reactContext?.getSharedPreferences("vivi-notifications",0)?.edit()?.putBoolean("externalPhoto",active)?.apply()
       null
+    }
+    Function("pendingEvents") { appContext.reactContext?.getSharedPreferences("vivi-notifications",0)?.getString("pendingEvents","[]") ?: "[]" }
+    Function("ackEvents") { ids: String ->
+      val prefs=appContext.reactContext?.getSharedPreferences("vivi-notifications",0)
+      val accepted=JSONArray(ids);val old=JSONArray(prefs?.getString("pendingEvents","[]") ?: "[]");val keep=JSONArray()
+      for(i in 0 until old.length()){val e=old.getJSONObject(i);if(!(0 until accepted.length()).any {accepted.optString(it)==e.optString("id")})keep.put(e)}
+      prefs?.edit()?.putString("pendingEvents",keep.toString())?.apply();null
     }
     Function("sync") { json: String ->
       val context = appContext.reactContext ?: return@Function null
@@ -50,6 +58,17 @@ class ViviReceiver : BroadcastReceiver() {
       val prefs=context.getSharedPreferences("vivi-notifications",0)
       prefs.edit().putString("dismissed",intent.getStringExtra("key")).apply()
       (context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager).cancel(7301)
+    } else if(intent.action=="vivi.check") {
+      val prefs=context.getSharedPreferences("vivi-notifications",0)
+      val raw=prefs.getString("snapshot",null) ?: return
+      try {val state=JSONObject(raw);val date=intent.getStringExtra("date");val taskId=intent.getStringExtra("taskId")
+        val zone=TimeZone.getTimeZone(state.getJSONObject("preferences").optString("timezone","America/Sao_Paulo"));val format=SimpleDateFormat("yyyy-MM-dd",Locale.US);format.timeZone=zone
+        if(date!=state.optString("date")||date!=format.format(Date())||state.optBoolean("done"))return
+        val tasks=state.getJSONArray("tasks");val events=JSONArray(prefs.getString("pendingEvents","[]"))
+        for(i in 0 until tasks.length()){val task=tasks.getJSONObject(i);if(task.optString("id")==taskId&&task.optInt("count")<task.optInt("goal")){val count=task.optInt("count")+1;task.put("count",count);events.put(JSONObject().put("id",UUID.randomUUID().toString()).put("uid",state.optString("uid")).put("date",date).put("taskId",taskId).put("targetCount",count))}}
+        state.put("done",(0 until tasks.length()).all {tasks.getJSONObject(it).optInt("count")>=tasks.getJSONObject(it).optInt("goal")})
+        prefs.edit().putString("snapshot",state.toString()).putString("pendingEvents",events.toString()).apply();ViviReminder.refresh(context)
+      }catch(_:Exception){}
     } else ViviReminder.refresh(context)
   }
 }
@@ -88,6 +107,7 @@ object ViviReminder {
       changeIcon(context,if(options.optBoolean("dynamicIcon",true))mood else "Happy")
       val manager=context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
       if(Build.VERSION.SDK_INT>=26) {
+        manager.createNotificationChannel(NotificationChannel("vivi-social","Cutucadas de amigos",NotificationManager.IMPORTANCE_DEFAULT))
         manager.createNotificationChannel(NotificationChannel("vivi-next","Próxima atividade",NotificationManager.IMPORTANCE_LOW))
         manager.createNotificationChannel(NotificationChannel("vivi-alerts","Horários das atividades",NotificationManager.IMPORTANCE_DEFAULT))
       }
@@ -98,13 +118,17 @@ object ViviReminder {
       val icon=context.resources.getIdentifier("vivi_"+mood.lowercase(Locale.US),"drawable",context.packageName)
       fun builder(channel:String): Notification.Builder {
         val b=if(Build.VERSION.SDK_INT>=26)Notification.Builder(context,channel) else Notification.Builder(context)
-        b.setSmallIcon(context.applicationInfo.icon).setContentIntent(open).setColor(0xFFF16A3B.toInt())
+        val small=context.resources.getIdentifier("vivi_notification","drawable",context.packageName)
+        b.setSmallIcon(if(small!=0)small else context.applicationInfo.icon).setContentIntent(open).setColor(0xFFF16A3B.toInt())
         if(icon!=0)b.setLargeIcon(BitmapFactory.decodeResource(context.resources,icon))
         return b
       }
-      if(canNotify&&options.optBoolean("persistentReminder")&&next!=null&&prefs.getString("dismissed",null)!=key) {
+      if(canNotify&&options.optBoolean("persistentReminder")&&tasks.length()>0&&prefs.getString("dismissed",null)!=key) {
         val close=PendingIntent.getBroadcast(context,7303,Intent(context,ViviReceiver::class.java).setAction("vivi.close").putExtra("key",key),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        val b=builder("vivi-next").setContentTitle("Vivi • próxima atividade").setContentText(next.getString("time")+" · "+next.getString("name")).setOngoing(true).setOnlyAlertOnce(true).setAutoCancel(false).setDeleteIntent(close)
+        val title=if(next!=null)"Vivi • próxima atividade" else "Vivi • rotina concluída!"
+        val detail=if(next!=null)next.getString("time")+" · "+next.getString("name")+" · "+(if(sameDay)next.optInt("count") else 0)+"/"+next.optInt("goal") else "Tudo feito por hoje. Até amanhã!"
+        val b=builder("vivi-next").setContentTitle(title).setContentText(detail).setOngoing(true).setOnlyAlertOnce(true).setAutoCancel(false).setDeleteIntent(close)
+        if(next!=null){val check=PendingIntent.getBroadcast(context,7304,Intent(context,ViviReceiver::class.java).setAction("vivi.check").putExtra("date",today).putExtra("taskId",next.optString("id")),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE);b.addAction(Notification.Action.Builder(null,if(next.optInt("goal")>1)"+1 check" else "Concluir",check).build())}
         b.addAction(Notification.Action.Builder(null,"Fechar",close).build())
         manager.notify(7301,b.build())
       } else manager.cancel(7301)
@@ -122,6 +146,6 @@ object ViviReminder {
       val trigger=Calendar.getInstance(zone);trigger.set(Calendar.SECOND,0);trigger.set(Calendar.MILLISECOND,0);trigger.add(Calendar.MINUTE,nextMinute-minutes)
       val alarms=context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
       alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP,trigger.timeInMillis,alarm(context))
-    } catch(_:Exception) { /* Permissions and launcher behavior vary by Android version. */ }
+    } catch(e:Exception) { android.util.Log.w("ViviReminder","Unable to refresh reminders",e) }
   }
 }

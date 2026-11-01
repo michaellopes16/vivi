@@ -1,0 +1,7 @@
+validation/
+android/
+node_modules/
+*.apk
+*.aab
+firebase-debug.log
+google-services.json

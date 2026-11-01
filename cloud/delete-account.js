@@ -1,11 +1,12 @@
 import {collection,collectionGroup,doc,getDoc,getDocs,query,where,limit,setDoc,writeBatch,serverTimestamp} from 'firebase/firestore';
+import {gameRequest} from './game-service';
 import {deleteUser} from 'firebase/auth';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {db} from './firebase-base';
 import {reauthenticateAccount} from './auth-client';
 import {clearAccountPhotos} from '../local-photos';
 import {clearReminders} from '../reminders';
-export async function removeAccount(user,password){await reauthenticateAccount(user,password);const uid=user.uid;
+export async function removeAccount(user,password){await reauthenticateAccount(user,password);await gameRequest('deleteData');const uid=user.uid;
  const tombstone=doc(db,'deletedAccounts',uid);if(!(await getDoc(tombstone)).exists())await setDoc(tombstone,{ownerUid:uid,deletedAt:serverTimestamp()});
  const refs=new Map();const add=ref=>refs.set(ref.path,ref);
  const following=await getDocs(collection(db,'connections',uid,'following')),followers=await getDocs(collection(db,'connections',uid,'followers'));

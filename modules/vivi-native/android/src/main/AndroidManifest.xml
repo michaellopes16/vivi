@@ -2,8 +2,8 @@
   <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
   <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
   <application>
-    <receiver android:name=".ViviReceiver" android:exported="false"/>
-    <receiver android:name=".ViviBootReceiver" android:exported="true">
+    <receiver android:name="expo.modules.vivinative.ViviReceiver" android:exported="false"/>
+    <receiver android:name="expo.modules.vivinative.ViviBootReceiver" android:exported="true">
       <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter>
     </receiver>
   </application>

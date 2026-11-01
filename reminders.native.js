@@ -4,3 +4,5 @@ export async function syncReminders({uid,state}){if(native)native.sync(JSON.stri
 export async function clearReminders(){native?.clear()}
 
 export async function setPhotoFlow(active){native?.setPhotoFlow(active)}
+export async function getNotificationEvents(){try{return JSON.parse(native?.pendingEvents()||'[]')}catch{return []}}
+export async function ackNotificationEvents(events){native?.ackEvents(JSON.stringify(events.map(e=>e.id)))}

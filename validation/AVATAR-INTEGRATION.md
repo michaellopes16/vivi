@@ -19,3 +19,12 @@ Não houve instalação/teste funcional no aparelho nesta rodada nem novo deploy
 Os acessórios são vetoriais; os corpos permanecem raster com cerca de 141–281 px de largura nas fontes originais. Limpar halos não recupera detalhes inexistentes. O SVG composto contém raster incorporado; não deve ser anunciado como personagem totalmente vetorizado ou em alta definição. Uma solução definitiva de nitidez exige fontes de maior definição ou vetorização artística fiel, ainda não realizada.
 
 O bundle gerado contém aproximadamente 32 MB de JavaScript, pois incorpora o catálogo em base64. Antes do lançamento em produção, separar o carregamento dos assets e verificar o tempo de abertura em aparelho real. Esta integração não constitui uma aprovação artística automática dos estudos.
+
+## Atualização 1.4.0 (2026-11-01)
+
+- Catálogo de roupas externalizado em 444 PNGs carregados pelo Expo Asset; metadados de 27,8 MB para 936 KB. Bundle web: aproximadamente 5,41 MB.
+- `npm test` passou, incluindo 16 espécies, composição, cores, expressões e checks de notificação idempotentes.
+- Firebase: regras publicadas; FCM habilitado. Testes reais locais e no endpoint Vercel passaram com duas contas temporárias em cada execução, removidas ao final: autenticação, adesão idempotente, cutucada com amizade mútua/intervalo e pódio de 180 diamantes creditado uma única vez.
+- Produção web: https://viva-rouge-delta.vercel.app/ — deploy dpl_FmozTBb8r5NBSzgdt8gXCcCbPZnS, READY. HTTP 200; cron sem credencial retorna 401.
+- Navegador automatizado indisponível nas configurações do Work. Não houve teste visual interativo nesta rodada. ADB sem dispositivos; entrega FCM e ações na notificação ainda exigem teste no aparelho.
+- A resolução raster original dos personagens continua sendo um limite conhecido e não foi apresentada como arte vetorial em alta definição.

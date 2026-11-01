@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path');require('./lib/avatar-asset-resolver.cjs').setAvatarAssetResolver(key=>'data:image/png;base64,'+fs.readFileSync(path.join(__dirname,'assets/avatar-wearables',key)).toString('base64'));
