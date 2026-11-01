@@ -72,4 +72,8 @@ Responsável: Michael Lopes Bastos · suporte público: onerdnordestino@gmail.co
 
 ## Atualização 1.3.0
 
-Editor público com Personagem, Cores, Rosto e Fundo. Roupas e acessórios ocultos na composição pública, preservados em `feature/avatar-wardrobe-validation` para validação separada. Sete expressões e fundos ilustrados Colinas, Ondas e Noite. Veja README-AVATAR.md.
+O editor publicado originalmente com Personagem, Cores, Rosto e Fundo foi ampliado nesta branch com Roupas e Acessórios. Miniaturas, prévia, ranking e perfil usam o mesmo compositor. A configuração mantém IDs por peça e cores em `outfitColors`; opções indisponíveis (coelho R04 e capivara R12) não são oferecidas. Trocar de personagem mantém itens compatíveis. Sete expressões e fundos ilustrados Colinas, Ondas e Noite continuam disponíveis.
+
+As bordas raster receberam descontaminação de cor para reduzir halos brancos em fundo escuro; os arquivos originais permanecem separados e intactos. Os corpos **não são vetores nem ganharam detalhes de alta resolução**: o SVG composto contém a base raster e acessórios vetoriais. A logo em `assets/vivi-logo-transparent.svg` é vetorial e o PNG 1024 é gerado com transparência. A geração de assets preserva essa separação do ícone opaco da ficha Play.
+
+Esta integração deve ser validada no build web e Android antes de publicação. O preview de revisão é local e não equivale a um deploy do app.

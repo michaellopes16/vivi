@@ -8,7 +8,7 @@
     "android": "expo run:android",
     "web": "expo start --web",
     "build": "expo export --platform web",
-    "test": "node checks.cjs && node mascot-checks.cjs && node sprite-checks.cjs && node theme-checks.cjs && node starter-checks.cjs && node game-ui-checks.cjs && node friends-checks.cjs && node scripts/verify-avatar-originals.cjs && node expression-render-checks.cjs && node avatar-core-checks.cjs && node recolor-checks.cjs && node edge-checks.cjs && node contour-checks.cjs"
+    "test": "node checks.cjs && node mascot-checks.cjs && node sprite-checks.cjs && node theme-checks.cjs && node starter-checks.cjs && node game-ui-checks.cjs && node friends-checks.cjs && node scripts/verify-avatar-originals.cjs && node expression-render-checks.cjs && node avatar-core-checks.cjs && node recolor-checks.cjs && node edge-checks.cjs && node contour-checks.cjs && node avatar-production-checks.cjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.0",

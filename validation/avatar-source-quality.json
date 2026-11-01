@@ -1,0 +1,149 @@
+{
+  "method": "Local interior color propagation removes white matte at raster edges. Source geometry and resolution unchanged.",
+  "characters": [
+    {
+      "id": "fox",
+      "source": [
+        216,
+        299
+      ],
+      "edgePixelsCorrected": 5902,
+      "detailRestoration": false
+    },
+    {
+      "id": "capybara",
+      "source": [
+        198,
+        281
+      ],
+      "edgePixelsCorrected": 4314,
+      "detailRestoration": false
+    },
+    {
+      "id": "rabbit",
+      "source": [
+        141,
+        301
+      ],
+      "edgePixelsCorrected": 5194,
+      "detailRestoration": false
+    },
+    {
+      "id": "cat",
+      "source": [
+        204,
+        289
+      ],
+      "edgePixelsCorrected": 5698,
+      "detailRestoration": false
+    },
+    {
+      "id": "bear",
+      "source": [
+        214,
+        275
+      ],
+      "edgePixelsCorrected": 4401,
+      "detailRestoration": false
+    },
+    {
+      "id": "bird",
+      "source": [
+        186,
+        262
+      ],
+      "edgePixelsCorrected": 4608,
+      "detailRestoration": false
+    },
+    {
+      "id": "lion",
+      "source": [
+        226,
+        281
+      ],
+      "edgePixelsCorrected": 5538,
+      "detailRestoration": false
+    },
+    {
+      "id": "armadillo",
+      "source": [
+        236,
+        269
+      ],
+      "edgePixelsCorrected": 4866,
+      "detailRestoration": false
+    },
+    {
+      "id": "dragon",
+      "source": [
+        249,
+        282
+      ],
+      "edgePixelsCorrected": 7007,
+      "detailRestoration": false
+    },
+    {
+      "id": "horse",
+      "source": [
+        213,
+        287
+      ],
+      "edgePixelsCorrected": 5502,
+      "detailRestoration": false
+    },
+    {
+      "id": "panda",
+      "source": [
+        186,
+        271
+      ],
+      "edgePixelsCorrected": 4150,
+      "detailRestoration": false
+    },
+    {
+      "id": "owl",
+      "source": [
+        184,
+        265
+      ],
+      "edgePixelsCorrected": 4679,
+      "detailRestoration": false
+    },
+    {
+      "id": "frog",
+      "source": [
+        182,
+        252
+      ],
+      "edgePixelsCorrected": 4932,
+      "detailRestoration": false
+    },
+    {
+      "id": "wolf",
+      "source": [
+        220,
+        260
+      ],
+      "edgePixelsCorrected": 5193,
+      "detailRestoration": false
+    },
+    {
+      "id": "raccoon",
+      "source": [
+        206,
+        252
+      ],
+      "edgePixelsCorrected": 4550,
+      "detailRestoration": false
+    },
+    {
+      "id": "otter",
+      "source": [
+        243,
+        247
+      ],
+      "edgePixelsCorrected": 4617,
+      "detailRestoration": false
+    }
+  ]
+}
