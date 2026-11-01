@@ -1,0 +1,7 @@
+{
+  "id": "wolf",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Lupo the GREY wolf. Add ONLY an open dark FOREST GREEN jacket over cream T-shirt, tailored to long canine torso and original arms. Preserve grey neck fur, pointed ears, long muzzle, large bushy tail and original paws. Collar below face, full sleeves at original wrists. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [612,483], waist [612,836], wrists [[557,833],[753,836]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-c8e3dd07-4440-4e17-8417-1550dd76f506.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

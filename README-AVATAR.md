@@ -39,3 +39,7 @@ A limpeza reduz serrilhado e pontilhado. Não é vetorização nem reconstruçã
 A experiência com vetorização automática integral foi rejeitada por perder detalhes; não está no pacote público. A composição usa a arte raster original tratada no interior, com contornos e máscaras SVG traçados em curvas. Não se trata de uma ilustração inteiramente vetorial ou reconstruída em alta resolução.
 
 O tatu tem agora uma região clara anatômica contínua, em vez de seleção por brilho que confundia manchas das orelhas e da testa com o focinho. Sua máscara primária é a silhueta menos essa região. Expressão do tatu vinculada à pelagem; contraste dos traços calculado pela cor selecionada. Os 16 personagens usam os contornos comuns. `scripts/prepare-avatar-contours.cjs` regenera os dados; `contour-checks.cjs` verifica a composição.
+
+## Desenvolvimento: primeiros encaixes dos companheiros
+
+Na branch feature/avatar-wardrobe-validation, validation/companions-first-fit reúne15estudos iniciais de roupa e óculos. As bases são imutáveis; camadas por espécie em1024×1024, com máscaras e áreas frontais de preservação. O laboratório local permite quatro combinações, cores da roupa e notas/decisões exportáveis. Esse material não reativa roupas no app público e não representa o catálogo completo adaptado.

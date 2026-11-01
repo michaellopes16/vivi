@@ -1,0 +1,7 @@
+{
+  "id": "dragon",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Íris the pastel GREEN dragon. Add ONLY an open dark NAVY sleeveless vest over a cream shirt, adapted to the long dragon torso. Preserve wings fully extended, original green arms/paws, horns, spine and tail. No sleeves over wings, no straps across wings, no human arms. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [616,468], waist [616,837], wrists [[532,830],[747,820]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-6c671cd4-177e-4e4b-a094-a8270af96608.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

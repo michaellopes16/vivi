@@ -1,0 +1,7 @@
+{
+  "id": "owl",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Olívia the PURPLE owl. Add ONLY an open dark NAVY sleeveless vest over a cream shirt, ONLY on the front breast. Original purple wings with feather layers stay entirely visible and in front at the sides. No invented arms or hands, no sleeves. Preserve feet and head tufts. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [544,451], waist [544,760], wrists []. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-1f1022c2-466e-4cc0-99c4-781315c1bf45.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

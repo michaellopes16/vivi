@@ -1,0 +1,115 @@
+{
+  "status": "asset-checks-passed-interactive-browser-qa-pending",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "items": [
+    {
+      "id": "capybara",
+      "samePixelsOutsideClothing": 916552,
+      "unchangedOpaquePixelsOutsideGlasses": 293171,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8"
+    },
+    {
+      "id": "rabbit",
+      "samePixelsOutsideClothing": 1008609,
+      "unchangedOpaquePixelsOutsideGlasses": 153202,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e"
+    },
+    {
+      "id": "cat",
+      "samePixelsOutsideClothing": 984546,
+      "unchangedOpaquePixelsOutsideGlasses": 230503,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7"
+    },
+    {
+      "id": "bear",
+      "samePixelsOutsideClothing": 896162,
+      "unchangedOpaquePixelsOutsideGlasses": 324717,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808"
+    },
+    {
+      "id": "bird",
+      "samePixelsOutsideClothing": 985436,
+      "unchangedOpaquePixelsOutsideGlasses": 214792,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad"
+    },
+    {
+      "id": "lion",
+      "samePixelsOutsideClothing": 988195,
+      "unchangedOpaquePixelsOutsideGlasses": 318820,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077"
+    },
+    {
+      "id": "armadillo",
+      "samePixelsOutsideClothing": 1005317,
+      "unchangedOpaquePixelsOutsideGlasses": 295720,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976"
+    },
+    {
+      "id": "dragon",
+      "samePixelsOutsideClothing": 993953,
+      "unchangedOpaquePixelsOutsideGlasses": 301666,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233"
+    },
+    {
+      "id": "horse",
+      "samePixelsOutsideClothing": 982255,
+      "unchangedOpaquePixelsOutsideGlasses": 239496,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5"
+    },
+    {
+      "id": "panda",
+      "samePixelsOutsideClothing": 925614,
+      "unchangedOpaquePixelsOutsideGlasses": 289574,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4"
+    },
+    {
+      "id": "owl",
+      "samePixelsOutsideClothing": 983535,
+      "unchangedOpaquePixelsOutsideGlasses": 282398,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138"
+    },
+    {
+      "id": "frog",
+      "samePixelsOutsideClothing": 963001,
+      "unchangedOpaquePixelsOutsideGlasses": 249098,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda"
+    },
+    {
+      "id": "wolf",
+      "samePixelsOutsideClothing": 963660,
+      "unchangedOpaquePixelsOutsideGlasses": 302028,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2"
+    },
+    {
+      "id": "raccoon",
+      "samePixelsOutsideClothing": 963173,
+      "unchangedOpaquePixelsOutsideGlasses": 322875,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c"
+    },
+    {
+      "id": "otter",
+      "samePixelsOutsideClothing": 953038,
+      "unchangedOpaquePixelsOutsideGlasses": 281834,
+      "maxTransparentEdgeRounding": 0,
+      "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2"
+    }
+  ],
+  "notes": "Base pixel a pixel fora da roupa; pixels opacos preservados fora dos óculos. Valores em bordas parcialmente transparentes são quantizações de rasterização PNG. Detecção de pupilas não significa aprovação do desenho/encaixe."
+}

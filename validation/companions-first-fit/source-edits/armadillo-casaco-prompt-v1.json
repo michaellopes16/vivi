@@ -1,0 +1,7 @@
+{
+  "id": "armadillo",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Tito the armadillo. Add ONLY an open dark FOREST GREEN short sleeveless vest over a cream shirt on the FRONT torso only. Preserve the entire patterned carapace on the left and long banded tail; do not cover, repaint or change the shell. Existing arms and paws remain visible. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [622,502], waist [622,812], wrists [[665,832]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-d2ec9e9e-6f83-4159-af22-80a0e5ee715f.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

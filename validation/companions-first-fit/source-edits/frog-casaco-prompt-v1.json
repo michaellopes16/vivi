@@ -1,0 +1,7 @@
+{
+  "id": "frog",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Zeca the OLIVE frog. Add ONLY an open dark FOREST GREEN jacket over cream T-shirt, round collar well below existing wide frog face. Thin sleeves follow original thin arms, ending at original webbed hands. Preserve big original feet, eye placement and wide head. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [520,422], waist [520,775], wrists [[367,805],[671,783]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-62825a05-8d9b-4620-b8e4-b012e6be1945.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

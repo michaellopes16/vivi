@@ -1,0 +1,7 @@
+{
+  "id": "cat",
+  "prompt": "Identity-preserving clothing edit. IMAGE1 is the exact original animal: Nino, the teal cat. Slim curved torso and long tail to the right. Neck at [472,466], wrists at [405,745] and [603,734], waist around [472,788]. Jacket should follow the actual slim feline torso and original angled arms. IMAGE2 shows the approved Vivi jacket STYLE ONLY; do not copy or stretch the fox silhouette. Add only an open dark forest GREEN casual jacket over a plain CREAM T-shirt, tailored directly to the existing animal torso/arms. Keep brown/colored original paws fully visible, sleeves end at existing wrists. Preserve EXACT 1024x1024 transparent canvas, framing, character scale and position, pose, face, expression, ears, tail, legs, feet, paws and original anatomy. Do not regenerate or redraw the animal, move members or invent human anatomy. Keep all non-clothing pixels unchanged. Flat simple illustration with solid greens and discreet broad shadows, no realistic fabric texture, intricate stitches, decorative zippers, accessories, text, scene or other object. Single full-body dressed animal, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-358f5ef8-f6d0-4a8e-8d5a-f7db6633cc6b.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "raccoon",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Ravi the RACCOON. Add ONLY an open dark FOREST GREEN jacket over cream T-shirt, tailored to small rounded raccoon torso and short arms. Preserve face mask, original paws, large ringed tail fully visible, and posture. Full sleeves end at existing wrists. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [453,456], waist [453,828], wrists [[341,813],[614,816]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-b1cbab2e-478e-4a5b-a11a-0c1a4e186500.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

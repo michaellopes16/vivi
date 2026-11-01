@@ -1,0 +1,7 @@
+{
+  "id": "horse",
+  "prompt": "Identity-preserving edit of IMAGE1, the EXACT original Gael the chestnut HORSE. Add ONLY an open dark FOREST GREEN casual jacket over cream T-shirt, tailored to elongated narrow horse torso. Preserve the long existing neck, head and dark mane in front of collar. Full sleeves end at original wrists; original hooves unchanged. IMAGE2 is approved Vivi jacket illustration STYLE reference ONLY. Create a species-specific tailored piece; never stretch or paste a fox jacket. Measured guides on this exact 1024 canvas: neck [599,447], waist [599,791], wrists [[540,737],[709,743]]. Preserve EXACT transparent 1024x1024 canvas, original frame, scale, position, anatomy, pose, face/expression, ears, eyes, nose, tail, wings/horns where present, legs, feet and paws. Keep every non-clothing pixel unchanged, no regenerated animal. Flat simple illustrated shapes, solid colors, discreet broad shadows matching source. No photographic fabric, fine stitches, extra accessories, text, scenery or objects. One full-body character, same exact framing.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-57e6853e-a8bd-47ff-805b-e37ff4a3531b.png",
+  "tool": "image_gen",
+  "status": "draft"
+}

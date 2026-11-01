@@ -1,0 +1,153 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "status": "drafts-not-approved",
+  "items": [
+    {
+      "id": "rabbit",
+      "name": "Luna",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 1008609,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "cat",
+      "name": "Nino",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 984546,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "bear",
+      "name": "Theo",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 896162,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "bird",
+      "name": "Pio",
+      "type": "vest",
+      "navy": true,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 985436,
+      "protected": "Asas e cauda fora do recorte de roupa; revisar borda dos ombros.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "lion",
+      "name": "Sol",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 988195,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "armadillo",
+      "name": "Tito",
+      "type": "vest",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 1005317,
+      "protected": "Carapaça deve continuar inteiramente visível.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "dragon",
+      "name": "Íris",
+      "type": "vest",
+      "navy": true,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 993953,
+      "protected": "Asas, chifres e cauda preservados.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "horse",
+      "name": "Gael",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 982255,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "panda",
+      "name": "Mei",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 925614,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "owl",
+      "name": "Olívia",
+      "type": "vest",
+      "navy": true,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 983535,
+      "protected": "Penas e asas são membros, não mangas; manter silhueta original.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "frog",
+      "name": "Zeca",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 963001,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "wolf",
+      "name": "Lupo",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 963660,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "raccoon",
+      "name": "Ravi",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 963173,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    },
+    {
+      "id": "otter",
+      "name": "Otto",
+      "type": "jacket",
+      "navy": false,
+      "status": "fit-draft-awaiting-approval",
+      "samePixelsOutsideLayers": 953038,
+      "protected": "Rosto, cauda, pose e patas originais preservados por composição.",
+      "checks": "Comparação exata de pixels fora das camadas; encaixe anatômico ainda requer revisão."
+    }
+  ]
+}
