@@ -33,3 +33,9 @@ Tratamento determinístico: fechamento e mediana das máscaras para eliminar peq
 A limpeza reduz serrilhado e pontilhado. Não é vetorização nem reconstrução de detalhes: a prancha fornecida continua sendo uma fonte raster de resolução limitada. A ampliação extrema tem esse limite; não se deve descrever os derivados como uma arte vetorial ou uma nova ilustração de alta resolução.
 
 `edge-checks.cjs` verifica antialias real, máscaras suaves, limite de silhueta e estabilidade de dimensão/origem nas 16 espécies. Revisão em fundos escuros e tamanhos grandes/pequenos disponível em outputs/recolor-validation-16.png; comparação dos exemplos em outputs/avatar-edge-comparison.png. Renderizações do mesmo compositor usado por web/Android, não capturas de execução no aparelho.
+
+## Correção 1.3.3 — contornos e tatu
+
+A experiência com vetorização automática integral foi rejeitada por perder detalhes; não está no pacote público. A composição usa a arte raster original tratada no interior, com contornos e máscaras SVG traçados em curvas. Não se trata de uma ilustração inteiramente vetorial ou reconstruída em alta resolução.
+
+O tatu tem agora uma região clara anatômica contínua, em vez de seleção por brilho que confundia manchas das orelhas e da testa com o focinho. Sua máscara primária é a silhueta menos essa região. Expressão do tatu vinculada à pelagem; contraste dos traços calculado pela cor selecionada. Os 16 personagens usam os contornos comuns. `scripts/prepare-avatar-contours.cjs` regenera os dados; `contour-checks.cjs` verifica a composição.
