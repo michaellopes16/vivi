@@ -1,0 +1,6 @@
+{
+  "pages": 16,
+  "slots": 288,
+  "inlineScripts": "parse-pass",
+  "interactiveBrowserTest": false
+}

@@ -1,0 +1,13 @@
+{
+  "species": 16,
+  "items": 288,
+  "individualAndCoatCompositions": 576,
+  "mixedCompositions": 96,
+  "pages": 16,
+  "baseHashes": "pass",
+  "approvedViviA02": "geometry-preserved",
+  "canvas": "1024x1024",
+  "inlineJs": "parse-pass",
+  "artisticApproval": false,
+  "interactiveBrowserTest": false
+}

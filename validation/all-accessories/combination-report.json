@@ -1,0 +1,11 @@
+{
+  "species": 16,
+  "mixedCompositions": 96,
+  "groupsPerComposition": 3,
+  "coat": "R07",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "status": "render-pass-artistic-review-pending"
+}
