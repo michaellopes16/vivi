@@ -10,26 +10,30 @@
     {
       "id": "R01",
       "name": "Camiseta",
-      "status": "pending",
-      "species": "fox"
+      "status": "visual-approved-mask-finishing-pending",
+      "species": "fox",
+      "approvedOn": "2026-11-01"
     },
     {
       "id": "R02",
       "name": "Gola V",
-      "status": "pending",
-      "species": "fox"
+      "status": "visual-approved-mask-finishing-pending",
+      "species": "fox",
+      "approvedOn": "2026-11-01"
     },
     {
       "id": "R03",
       "name": "Listrada",
-      "status": "pending",
-      "species": "fox"
+      "status": "visual-approved-mask-finishing-pending",
+      "species": "fox",
+      "approvedOn": "2026-11-01"
     },
     {
       "id": "R04",
       "name": "Polo",
-      "status": "pending",
-      "species": "fox"
+      "status": "visual-approved-mask-finishing-pending",
+      "species": "fox",
+      "approvedOn": "2026-11-01"
     },
     {
       "id": "R05",
@@ -199,5 +203,6 @@
       "status": "pending",
       "species": "fox"
     }
-  ]
+  ],
+  "next": "Finalizar camadas R01–R04 da Vivi; validar R05/R06/R08/R09 e demais peças. Adaptar outras espécies somente após Vivi completa."
 }
