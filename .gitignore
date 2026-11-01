@@ -17,5 +17,5 @@ google-services.json
 GoogleService-Info.plist
 service-account*.json
 credentials.json
-android/
-ios/
+/android/
+/ios/

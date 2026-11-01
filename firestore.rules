@@ -7,6 +7,8 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function isAuthenticated() { return request.auth != null; }
+    function isDeleted(uid) { return exists(/databases/$(database)/documents/deletedAccounts/$(uid)); }
+    function activeOwner(uid) { return isOwner(uid) && !isDeleted(uid); }
     function isOwner(uid) { return isAuthenticated() && request.auth.uid == uid; }
     function uidUnchanged(uid) { return request.resource.data.ownerUid == uid; }
     function uidNotModified() { return request.resource.data.ownerUid == resource.data.ownerUid; }
@@ -21,13 +23,163 @@ service cloud.firestore {
     }
     match /users/{uid}/app/state {
       allow read: if isOwner(uid);
-      allow create: if isOwner(uid) && isValidAppState(request.resource.data)
+      allow create: if activeOwner(uid) && isValidAppState(request.resource.data)
         && uidUnchanged(uid) && request.resource.data.revision == 1;
-      allow update: if isOwner(uid) && isValidAppState(request.resource.data)
+      allow update: if activeOwner(uid) && isValidAppState(request.resource.data)
         && uidUnchanged(uid) && uidNotModified()
         && request.resource.data.schemaVersion == resource.data.schemaVersion
         && request.resource.data.revision == resource.data.revision + 1;
       allow delete: if isOwner(uid);
+    }
+
+    // publicProfiles/{uid}: nickname<=24, searchName<=60, bio<=140, allowlisted
+    // avatar, opt-in discoverable/ranking/allowPokes, bounded self-reported XP,
+    // week YYYY-MM-DD, streak<=3660, immutable UID and server updatedAt.
+    // connections/{uid}/following/{target} and reciprocal followers/{from}:
+    // immutable from/to, server at. Owner creates/deletes both atomically.
+    // pokes/{to}/from/{from}: latest reminder, mutual follow, opt-in,
+    // server at and >=6-hour per-pair cooldown. Only recipient reads inbox.
+    function avatarColor(v) { return v is string && v in ["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold","#F8D4BA","#EFC19D","#D8A079","#BD805A","#9D603E","#7B462E","#593321","#3D241C","#FFF4DD","#8B96A9","#302D36","#DE9362","#D9B8EC","#99C9B3","#9ABBDD","#211D1B","#483027","#754831","#B9783A","#D5AC62","#E3DACB","#965B64","#4D6585","#3D8064","#D96A3E","#547B9C","#8C648C","#D0A14D","#344A55","#EEE6D6","#252525","#FFFFFF","#355B80","#B6413A","#F8E6D4","#DDEADD","#DDE9F0","#EADFEB","#F3E8C7"]; }
+    function validPieceColors(m) { return m is map && m.size()<=14 && m.keys().hasOnly(["R01","R02","R03","R04","R05","R06","R07","R08","R09","R10","R11","R12","R13","R14"]) && m.values().hasOnly(["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold"]); }
+    function validAvatar(a) {
+      return a is map && a.keys().hasAll(['skin','hairColor','hair','outfit','outfitColor','glasses','beard','background'])
+        && a.keys().hasOnly(["species","skin","secondary","expression","outfit","outfitColor","glasses","hat","scarf","beard","accessoryColor","hairColor","background","backgroundStyle","body","hair","outfitColors"])
+        && (!('species' in a) || a.species in ["fox","capybara","rabbit","cat","bear","bird","lion","armadillo","dragon","horse","panda","owl","frog","wolf","raccoon","otter","dog"])
+        && avatarColor(a.skin) && avatarColor(a.hairColor) && avatarColor(a.outfitColor) && avatarColor(a.background)
+        && (!('secondary' in a) || a.secondary in ["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold"])
+        && (!('accessoryColor' in a) || a.accessoryColor in ["terracotta","orange","oat","cocoa","chocolate","ivory","cream","slate","charcoal","lilac","sage","teal","blue","olive","forest","rose","white","denim","wine","gold"])
+        && (!('expression' in a) || a.expression in ["calm","friendly","focused","wink"])
+        && (!('scarf' in a) || a.scarf in ["none","A13","A14","A15","A16","A17","A18"])
+        && (!('backgroundStyle' in a) || a.backgroundStyle in ["solid","halo","line"])
+        && (!('body' in a) || a.body in ['slim','regular','broad'])
+        && a.hair in ['bald','short','curly','long','braids','bun']
+        && (!('outfitColors' in a) || validPieceColors(a.outfitColors))
+        && a.outfit in ['R01','R02','R03','R04','R05','R06','R07','R08','R09','R10','R11','R12','R13','R14','none','tshirt','jacket','hoodie','vneck','polo','striped','shirt','denim','leather','cardigan','blazer','sport','sweatshirt','dress','longdress','skirt','pleated','overalls']
+        && a.glasses in ['A01','A02','A03','A04','A05','A06','none','round','square','sunglasses','catEye','aviator']
+        && (!('hat' in a) || a.hat in ['A07','A08','A09','A10','A11','A12','none','cap','beanie','bucket','fedora','beret','headband','sunhat'])
+        && a.beard in ['none','light','short','full','long','goatee','mustache']
+        && (!('expression' in a) || (a.species in ["fox","capybara","rabbit","cat","bear","bird","lion","armadillo","dragon","horse","panda","owl","frog","wolf","raccoon","otter"]
+          && a.beard=='none'
+          && (!(a.species in ['dragon','owl','frog']) || a.hat=='none')
+          && (!(a.species in ['rabbit','horse']) || a.hat in ['none','A07','A12'])
+          && (a.species!='bird' || a.hat in ['none','A12'])
+          && (!(a.species in ['capybara','armadillo','horse','frog','wolf']) || a.glasses=='none')
+          && (!(a.species in ['bird','owl','dragon']) || a.outfit in ['none','R01','R02','R03','R04','R12'])
+          && (a.species!='armadillo' || a.outfit in ['none','R12'])
+          && (a.outfit!='R13' || a.scarf=='none')));
+    }
+    function validPublicProfile(d,uid) {
+      return d.keys().hasAll(['uid','nickname','searchName','bio','avatar','discoverable','ranking','allowPokes','xp','week','streak','updatedAt'])
+        && d.keys().hasOnly(['uid','nickname','searchName','bio','avatar','discoverable','ranking','allowPokes','xp','week','streak','updatedAt'])
+        && d.uid==uid && d.nickname is string && d.nickname.size()>0 && d.nickname.size()<=24
+        && d.searchName is string && d.searchName.size()<=60
+        && d.bio is string && d.bio.size()<=140 && validAvatar(d.avatar)
+        && d.discoverable is bool && d.ranking is bool && d.allowPokes is bool
+        && d.xp is int && d.xp>=0 && d.xp<=100000
+        && d.streak is int && d.streak>=0 && d.streak<=3660
+        && d.week is string && d.week.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && d.updatedAt is timestamp && d.updatedAt==request.time;
+    }
+    match /publicProfiles/{uid} {
+      allow get: if isAuthenticated();
+      allow list: if isAuthenticated() && resource.data.discoverable==true && request.query.limit<=100;
+      allow create: if activeOwner(uid) && validPublicProfile(request.resource.data,uid);
+      allow update: if activeOwner(uid) && validPublicProfile(request.resource.data,uid) && request.resource.data.uid==resource.data.uid;
+      allow delete: if isOwner(uid);
+    }
+    function validConnection(d,from,to) {
+      return d.keys().hasAll(['from','to','at']) && d.keys().hasOnly(['from','to','at'])
+        && d.from==from && d.to==to && from!=to && from.size()<=128 && to.size()<=128
+        && d.at is timestamp && d.at==request.time;
+    }
+    match /connections/{from}/following/{to} {
+      allow read: if isOwner(from);
+      allow create: if activeOwner(from) && !isDeleted(to) && validConnection(request.resource.data,from,to)
+        && get(/databases/$(database)/documents/publicProfiles/$(to)).data.discoverable==true
+        && getAfter(/databases/$(database)/documents/connections/$(to)/followers/$(from)).data.from==from;
+      allow delete: if (isOwner(from) || (isOwner(to) && isDeleted(to))) && !existsAfter(/databases/$(database)/documents/connections/$(to)/followers/$(from));
+    }
+    match /connections/{to}/followers/{from} {
+      allow read: if isOwner(to);
+      allow create: if activeOwner(from) && validConnection(request.resource.data,from,to)
+        && getAfter(/databases/$(database)/documents/connections/$(from)/following/$(to)).data.to==to;
+      allow delete: if (isOwner(from) || (isOwner(to) && isDeleted(to))) && !existsAfter(/databases/$(database)/documents/connections/$(from)/following/$(to));
+    }
+    function validPoke(d,from,to) {
+      return !isDeleted(to) && validConnection(d,from,to)
+        && exists(/databases/$(database)/documents/connections/$(from)/following/$(to))
+        && exists(/databases/$(database)/documents/connections/$(to)/following/$(from))
+        && get(/databases/$(database)/documents/publicProfiles/$(to)).data.allowPokes==true;
+    }
+    match /pokes/{to}/from/{from} {
+      allow read: if isOwner(to);
+      allow create: if activeOwner(from) && validPoke(request.resource.data,from,to);
+      allow update: if activeOwner(from) && validPoke(request.resource.data,from,to)
+        && request.resource.data.from==resource.data.from && request.resource.data.to==resource.data.to
+        && request.time>=resource.data.at+duration.value(6,'h');
+      // The sender cannot delete a reminder to reset its cooldown.
+    }
+
+    // Shared challenge: creator UID, name<=80, days1..365, YYYY-MM-DD start,
+    // server createdAt. Immutable after creation. Invitation code is document ID.
+    // Members: own UID, sanitized nickname/avatar, bounded self-reported days,
+    // immutable joinedAt and server updatedAt. Per-user list mirrors membership.
+    function validChallenge(d) {
+      return d.keys().hasAll(['creator','name','days','started','createdAt'])
+        && d.keys().hasOnly(['creator','name','days','started','createdAt'])
+        && d.creator==request.auth.uid && d.name is string && d.name.size()>0 && d.name.size()<=80
+        && d.days is int && d.days>=1 && d.days<=365
+        && d.started is string && d.started.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && d.createdAt==request.time;
+    }
+    function validMember(d,uid,id) {
+      return d.keys().hasAll(['uid','nickname','avatar','daysDone','joinedAt','updatedAt'])
+        && d.keys().hasOnly(['uid','nickname','avatar','daysDone','joinedAt','updatedAt'])
+        && d.uid==uid && d.nickname is string && d.nickname.size()>0 && d.nickname.size()<=24
+        && validAvatar(d.avatar) && d.daysDone is int && d.daysDone>=0
+        && d.daysDone<=getAfter(/databases/$(database)/documents/challenges/$(id)).data.days
+        && !isDeleted(getAfter(/databases/$(database)/documents/challenges/$(id)).data.creator)
+        && d.joinedAt is timestamp && d.updatedAt==request.time;
+    }
+    match /challenges/{id} {
+      allow get: if isAuthenticated();
+      allow list: if isAuthenticated() && resource.data.creator==request.auth.uid && request.query.limit<=100;
+      allow delete: if isAuthenticated() && resource.data.creator==request.auth.uid && isDeleted(request.auth.uid);
+      allow create: if activeOwner(request.auth.uid) && id.matches('^[a-zA-Z0-9]{20}$') && validChallenge(request.resource.data)
+        && existsAfter(/databases/$(database)/documents/challenges/$(id)/members/$(request.auth.uid));
+      match /members/{uid} {
+        allow delete: if (isOwner(uid) && isDeleted(uid)) || (isAuthenticated() && isDeleted(request.auth.uid) && get(/databases/$(database)/documents/challenges/$(id)).data.creator==request.auth.uid);
+        allow get: if isOwner(uid) || (isAuthenticated() && exists(/databases/$(database)/documents/challenges/$(id)/members/$(request.auth.uid)));
+        allow list: if isAuthenticated() && request.query.limit<=100 && exists(/databases/$(database)/documents/challenges/$(id)/members/$(request.auth.uid));
+        allow create: if activeOwner(uid) && validMember(request.resource.data,uid,id)
+          && request.resource.data.daysDone==0 && request.resource.data.joinedAt==request.time
+          && existsAfter(/databases/$(database)/documents/challengeLists/$(uid)/items/$(id));
+        allow update: if activeOwner(uid) && validMember(request.resource.data,uid,id)
+          && request.resource.data.uid==resource.data.uid && request.resource.data.joinedAt==resource.data.joinedAt;
+      }
+    }
+    function validChallengeList(d,uid,id) {
+      return d.keys().hasAll(['uid','challengeId','joinedAt']) && d.keys().hasOnly(['uid','challengeId','joinedAt'])
+        && d.uid==uid && d.challengeId==id && d.joinedAt==request.time;
+    }
+    match /challengeLists/{uid}/items/{id} {
+      allow delete: if isOwner(uid) && isDeleted(uid);
+      allow read: if isOwner(uid);
+      allow create: if activeOwner(uid) && validChallengeList(request.resource.data,uid,id)
+        && existsAfter(/databases/$(database)/documents/challenges/$(id)/members/$(uid));
+    }
+
+    // Deletion tombstone: only UID and server date, never recreated by a stale device.
+    match /deletedAccounts/{uid} {
+      allow get: if isOwner(uid);
+      allow create: if isOwner(uid) && request.resource.data.keys().hasAll(['ownerUid','deletedAt'])
+        && request.resource.data.keys().hasOnly(['ownerUid','deletedAt']) && request.resource.data.ownerUid==uid
+        && request.resource.data.deletedAt==request.time;
+    }
+    match /{path=**}/from/{sender} {
+      allow read: if isAuthenticated() && isDeleted(request.auth.uid) && resource.data.from==request.auth.uid;
+      allow delete: if isAuthenticated() && isDeleted(request.auth.uid)
+        && (resource.data.from==request.auth.uid || resource.data.to==request.auth.uid);
     }
     match /{document=**} { allow read, write: if false; }
   }

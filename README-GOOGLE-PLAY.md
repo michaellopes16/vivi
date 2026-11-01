@@ -1,4 +1,4 @@
-# Publicar o Viva na Google Play
+# Publicar o Vivi na Google Play
 
 Guia preparado em 31/10/2026. A publicação web na Vercel não gera o aplicativo Android: para a loja, gere um **Android App Bundle assinado (`.aab`)**. O perfil `preview` gera um `.apk` apenas para instalar e testar. Este guia não afirma que um AAB já foi compilado ou aprovado pela Google Play.
 
@@ -39,7 +39,7 @@ O SDK Expo 54 usa Android API 36. Em 31/10/2026, a regra de envio de apps novos/
 
 ## 3. Firebase e login Google no Android
 
-O projeto Firebase do Viva é `viva-rotina-31out26`. O banco Standard `(default)` fica em `southamerica-east1` (São Paulo). Nunca configure o banco em modo de teste com leitura pública.
+O projeto Firebase do Vivi é `viva-rotina-31out26`. O banco Standard `(default)` fica em `southamerica-east1` (São Paulo). Nunca configure o banco em modo de teste com leitura pública.
 
 Faça login e obtenha a configuração do aplicativo Android:
 
@@ -51,7 +51,7 @@ npx -y firebase-tools@latest apps:list --project viva-rotina-31out26
 Se ainda não houver um app Android com o pacote correto:
 
 ```powershell
-npx -y firebase-tools@latest apps:create ANDROID "Viva Android" --package-name com.viva.rotina --project viva-rotina-31out26
+npx -y firebase-tools@latest apps:create ANDROID "Vivi Android" --package-name com.viva.rotina --project viva-rotina-31out26
 ```
 
 Copie o **appId Android retornado** e baixe sua configuração:
@@ -92,6 +92,18 @@ Permita que o EAS gerencie a keystore se você ainda não tiver uma chave. Guard
 
 Teste cadastro, login/sair/trocar usuário, Google, recuperação de senha, objetivos aparecendo uma vez por conta, sincronização entre dois aparelhos, uso offline e retorno da conexão, notificações e animações com a opção de reduzir movimento do Android.
 
+### Instalar o APK por USB no Windows
+
+Ative a depuração USB, conecte com um cabo de dados e aceite a autorização do computador na tela do celular. Confira `adb devices -l`: o estado deve ser `device`, e não `unauthorized` ou `offline`.
+
+Depois de baixar o APK gerado pelo perfil `preview`, execute na pasta do projeto:
+
+```powershell
+.\scripts\install-android.ps1 -Apk 'C:\caminho\vivi-preview.apk' -Launch
+```
+
+Se houver vários aparelhos, acrescente `-Serial 'SERIAL_DO_APARELHO'`. O script usa atualização com `adb install -r` e não desinstala uma versão existente. Em caso de assinatura incompatível, a instalação falha: preserve os dados e resolva a assinatura antes de substituir o app. Um bundle JavaScript exportado pelo Expo não é um APK instalável.
+
 ## 5. Gerar o AAB da loja
 
 ```powershell
@@ -106,12 +118,12 @@ Fontes: [build Android de produção](https://docs.expo.dev/tutorial/eas/android
 
 No Play Console, crie o app e configure:
 
-- Nome “Viva”, idioma, categoria e endereço de suporte do responsável.
+- Nome “Vivi”, idioma, categoria e endereço de suporte do responsável.
 - Ícone 512 × 512, arte 1024 × 500 e capturas **reais do Android**. Os arquivos de marca estão em `assets/play/`; as capturas precisam ser obtidas no aparelho ou emulador testado.
 - Política de privacidade pública e formulário Segurança dos dados coerentes com Firebase Auth, e-mail/Google e histórico de hábitos.
 - Classificação indicativa, público-alvo, declaração de anúncios e instruções de acesso para revisão quando solicitadas.
 - Caminho de exclusão de conta dentro do app e um endereço web para solicitar exclusão. A existência de login implica essa exigência da loja; não declare uma funcionalidade que ainda não tiver sido validada.
-- Descrição fiel: hábitos, ofensivas, bloqueios, cristais e sincronização. Os rankings e participantes demonstrativos não devem ser anunciados como competição real entre usuários.
+- Descrição fiel: hábitos, ofensivas, bloqueios, cristais e sincronização. Rankings usam perfis reais e pontuação autorrelatada; não anuncie competição com prevenção de fraude ou premiação em dinheiro.
 
 Fontes: [exclusão de conta](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en-EN), [Segurança dos dados](https://support.google.com/googleplay/android-developer/answer/10787469).
 
@@ -132,3 +144,13 @@ Contas pessoais Google Play criadas após 13/11/2023 precisam, conforme a regra 
 O código, os perfis de build e este procedimento estão preparados. A geração de um AAB, a validação em aparelho, o cadastro dos certificados finais de assinatura e a aprovação da loja são etapas próprias; não são comprovadas pela publicação web. Não habilite cobrança/Blaze apenas para usar Auth e o banco deste projeto: acompanhe os limites gratuitos e avalie qualquer mudança de plano antes de aceitá-la.
 
 O arquivo `.easignore` inclui o `google-services.json` no upload nativo, embora o Git o ignore. Ele é configuração pública cliente; mantenha chaves administrativas e arquivos de assinatura fora desse upload. Os provedores e domínios web já foram configurados; a assinatura Android final ainda precisa ser cadastrada e testada.
+
+## Responsável, política e exclusão
+
+Responsável: Michael Lopes Bastos. Suporte público: onerdnordestino@gmail.com. Política web: https://viva-rouge-delta.vercel.app/privacidade.html. Exclusão de conta: https://viva-rouge-delta.vercel.app/excluir-conta.html. O fluxo autenticado está no Perfil; exige confirmação de acesso e bloqueia recriação por outro dispositivo. Declare esses comportamentos na ficha e valide novamente o formulário Segurança dos dados antes de enviar.
+
+## Validação específica do APK
+
+O pacote Android permanece `com.viva.rotina` para conservar a identidade no Firebase. O nome visível agora é Vivi. O certificado do APK local de teste usa a keystore de desenvolvimento; não o use como assinatura de publicação. O SHA-1 de teste foi cadastrado no Firebase. Os certificados finais de upload e Play App Signing precisam ser cadastrados separadamente.
+
+Teste no Android: quatro humores no launcher, apenas um ícone visível, próximo hábito na barra, fechamento manual, economia de bateria e reinicialização, permissão de câmera/galeria/notificações, foto local persistente, compartilhamento individual e mosaico, sincronização entre contas, recuperação de ofensiva, seguir/deixar de seguir e cutucadas. Fotos de outros aparelhos não são apagadas remotamente.

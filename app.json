@@ -1,21 +1,30 @@
 {
   "expo": {
-    "name": "Viva",
+    "name": "Vivi",
     "slug": "viva-rotina",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "android": {
-      "package": "com.viva.rotina"
+      "package": "com.viva.rotina",
+      "versionCode": 5
     },
     "web": {
       "bundler": "metro",
       "output": "single",
-      "name": "Viva — sua rotina ganha vida",
+      "name": "Vivi — sua rotina ganha vida",
       "favicon": "./assets/vivi-face-icon.png"
     },
     "plugins": [
-      "expo-notifications"
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Escolha uma foto para guardar sua atividade neste aparelho.",
+          "cameraPermission": "Registre uma foto da sua atividade. A foto fica apenas no aparelho.",
+          "microphonePermission": false
+        }
+      ]
     ],
     "icon": "./assets/vivi-face-icon.png"
   }

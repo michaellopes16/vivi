@@ -1,0 +1,9 @@
+function database(){return new Promise((resolve,reject)=>{const req=indexedDB.open('vivi-local-photos',1);req.onupgradeneeded=()=>req.result.createObjectStore('photos');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(Error('Armazenamento de fotos indisponível.'))})}
+async function request(mode,operation){const db=await database();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('photos',mode),req=operation(tx.objectStore('photos'));let result;req.onsuccess=()=>{result=req.result};tx.oncomplete=()=>resolve(result);tx.onerror=()=>reject(Error('Não foi possível salvar a foto neste navegador.'));tx.onabort=()=>reject(Error('Não foi possível salvar a foto.'))})}finally{db.close()}}
+const key=(uid,date,id)=>`${uid}/${date}/${id}`;
+export async function savePhoto(uid,date,id,asset){const blob=await(await fetch(asset.uri)).blob();if(blob.size>15*1024*1024)throw Error('Escolha uma foto com até 15 MB.');await request('readwrite',s=>s.put(blob,key(uid,date,id)));return URL.createObjectURL(blob)}
+export async function getPhoto(uid,date,id){const blob=await request('readonly',s=>s.get(key(uid,date,id)));return blob?URL.createObjectURL(blob):null}
+export async function deletePhoto(uid,date,id){await request('readwrite',s=>s.delete(key(uid,date,id)))}
+export async function saveExport(uid,blob,name){await request('readwrite',s=>s.put(blob,`${uid}/exports/${Date.now()}-${name}`))}
+export function releasePhoto(uri){if(uri?.startsWith('blob:'))URL.revokeObjectURL(uri)}
+export async function clearAccountPhotos(uid){const db=await database();try{await new Promise((resolve,reject)=>{const tx=db.transaction('photos','readwrite'),req=tx.objectStore('photos').openCursor();req.onsuccess=()=>{const c=req.result;if(c){if(String(c.key).startsWith(uid+'/'))c.delete();c.continue()}};tx.oncomplete=resolve;tx.onerror=()=>reject(Error('Não foi possível limpar fotos locais.'))})}finally{db.close()}}

@@ -1,31 +1,37 @@
 {
   "name": "viva-rotina",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",
     "web": "expo start --web",
-    "build": "expo export --platform web"
+    "build": "expo export --platform web",
+    "test": "node checks.cjs && node mascot-checks.cjs && node sprite-checks.cjs && node theme-checks.cjs && node starter-checks.cjs && node game-ui-checks.cjs && node friends-checks.cjs && node scripts/verify-avatar-originals.cjs && node expression-render-checks.cjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.0",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@react-native-google-signin/google-signin": "^17.0.0",
     "expo": "~54.0.0",
+    "expo-file-system": "~19.0.11",
+    "expo-image-picker": "~17.0.7",
     "expo-linear-gradient": "~15.0.8",
+    "expo-modules-core": "~3.0.15",
     "expo-notifications": "~0.32.0",
     "expo-sharing": "~14.0.8",
     "firebase": "^12.19.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
     "react-native-svg": "15.12.1",
     "react-native-view-shot": "4.0.3",
     "react-native-web": "^0.21.0"
   },
   "devDependencies": {
-    "@resvg/resvg-js": "^2.6.2"
+    "@resvg/resvg-js": "^2.6.2",
+    "pngjs": "^7.0.0"
   }
 }

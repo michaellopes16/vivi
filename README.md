@@ -1,6 +1,6 @@
-# Viva — um dia de cada vez
+# Vivi — um dia de cada vez
 
-React Native + Expo para hábitos e ofensivas. Web em Vercel e Sites; Firebase Authentication e Firestore Standard em São Paulo para contas e dados privados.
+React Native + Expo para hábitos e ofensivas. Web em Vercel; Firebase Authentication e Firestore Standard em São Paulo para contas e dados privados.
 
 ## Executar
 
@@ -10,17 +10,41 @@ React Native + Expo para hábitos e ofensivas. Web em Vercel e Sites; Firebase A
 
 Cadastro mínimo por e-mail/senha, login Google e recuperação de senha. Senhas e tokens Google não ficam no documento de hábitos. Cada UID tem documento privado em `users/{uid}/app/state` e cache separado. Listeners sincronizam dispositivos; revisões transacionais detectam conflitos para evitar sobrescrita silenciosa. A interface distingue salvamento na nuvem, alterações pendentes e modo local.
 
-A introdução de objetivos aparece uma vez por conta e personaliza a rotina inicial. O modo “Conhecer o Viva neste dispositivo” continua local. A rotina anterior só é importada para uma conta se o usuário marcar essa opção na introdução.
+A primeira tela é de entrar. O cadastro por e-mail pede senha e confirmação; a introdução pergunta nome e objetivos uma vez por conta. Contas novas começam sem saldo ou desafios fictícios. Ao concluir a introdução, recebem atividades iniciais baseadas nos objetivos escolhidos; Escolher depois mantém a rotina vazia. Rotinas já existentes são preservadas. A rotina anterior só é importada se o usuário escolher essa opção. O perfil guarda nome, nome público, descrição, avatar e preferências na nuvem.
+
+Atividades é a tela principal. No celular, a barra inferior usa react-native-safe-area-context para respeitar a barra de navegação do sistema e oferece Atividades, Ranking e Recompensas; Mais reúne Amigos, Desafios e Meu progresso. O perfil abre somente pelos avatares do cabeçalho ou da barra lateral, sem ocupar uma aba. O editor usa os **16 personagens exatos da prancha fornecida pelo usuário**, com PNGs transparentes e composição SVG com máscaras regionais. Não são personagens redesenhados nem vetorizações. Seleção, cores, fundo, aleatório, restaurar, cancelar e salvar estão disponíveis. O editor integra 14 roupas, 18 acessórios e quatro expressões opcionais, com itens filtrados por espécie. A cor é salva separadamente por peça. A arte original do personagem é preservada como camada base. Veja [README-AVATAR.md](README-AVATAR.md).
+
+Os temas claro/escuro são preservados. A saída da conta fica somente no perfil.
 
 `firebase.public.json` contém configuração pública cliente e OAuth Web, não uma chave administrativa. Nunca adicione credenciais de serviço, tokens administrativos ou keystores ao cliente ou ao Git.
 
 ## Atividades e Vivi
 
-Atividades com horários, quantidades, 16 ícones e checks. Dia completo rende 30 cristais e, a cada sete dias de ofensiva, mais 100. Um bloqueio custa 100 e protege um dia incompleto sem aumentar o contador. Sem bloqueio, a sequência reinicia. O saldo antigo foi preservado.
+Atividades com horários, quantidades, 16 ícones e checks. Metas múltiplas mostram contador, barra e confirmação temporária de cada check. O indicador de sincronização bem-sucedida saiu do cabeçalho; erros e conflitos continuam visíveis. A saída da conta fica somente no perfil. Dia completo rende 30 cristais e, a cada sete dias de ofensiva, mais 100. Um bloqueio custa 100 e protege um dia incompleto sem aumentar o contador. Sem bloqueio, a sequência reinicia. O saldo antigo foi preservado.
 
-A Vivi usa um **sprite sheet real de 32 poses**, com movimentos nos membros, orelhas, cauda e rosto. O player troca quadros em vez de transformar um único desenho. Veja [SPRITES.md](SPRITES.md). Comemoração central e confetes aparecem ao concluir o dia. O cartão para compartilhar é PNG 1080 × 1350 com contador real. As animações respeitam redução de movimento.
+A Vivi usa um **sprite sheet real de 32 poses**, com recortes específicos nas oito poses da comemoração e margem de segurança para não cortar a personagem, movimentos nos membros, orelhas, cauda e rosto. O player troca quadros em vez de transformar um único desenho. Veja [SPRITES.md](SPRITES.md). Comemoração central e confetes aparecem ao concluir o dia. O cartão para compartilhar é PNG 1080 × 1350 com contador real. As animações respeitam redução de movimento.
 
-Na web, favicon e imagens de notificação acompanham o humor. No Android, o launcher continua com ícone fixo; alertas usam expressões e cores. Google nativo precisa dos certificados SHA-1 de assinatura cadastrados.
+Na web, favicon e imagens de notificação acompanham o humor. O módulo local `modules/vivi-native` implementa quatro aliases de launcher Android, lembrete contínuo com botão Fechar e alarmes locais para atualizar horário, próxima atividade e humor mesmo com a interface fechada. O plugin `plugins/with-vivi-android.js` registra os aliases e imagens. Para evitar fechamento da tela por launchers Android, mudanças do ícone ficam adiadas enquanto a atividade Android existir, inclusive quando uma câmera ou galeria externa estiver aberta; o humor dentro do app e nas notificações muda imediatamente. Atraso de 30 minutos deixa a Vivi preocupada; de duas horas, determinada; dia completo, satisfeita. O relógio usa o fuso salvo no perfil.
+
+Alarmes são inexatos e podem ser atrasados pelo modo de economia de bateria. Android 14+ permite dispensar notificações contínuas com um gesto. O botão Fechar respeita a escolha até o próximo dia. No navegador, o lembrete depende do app aberto e do suporte a `requireInteraction`; há também um lembrete dentro da tela. Google nativo precisa dos certificados SHA-1 da assinatura do APK cadastrados.
+
+Checks completos ficam desativados até a virada do dia. No dia seguinte, as mesmas atividades reaparecem desmarcadas e habilitadas; abrir, atualizar ou trocar de tela não reinicia a rotina.
+
+## Amigos e desafios
+
+Perfis públicos contêm apenas nome público, avatar, descrição e progresso; não incluem e-mail, hábitos ou fotos. É possível seguir e deixar de seguir pessoas reais. Cutucadas exigem seguimento mútuo, permissão do destinatário e intervalo mínimo de seis horas por par, imposto nas regras do banco. O destinatário vê as cutucadas na aba Amigos ao abrir o app; não há serviço de push remoto para cutucadas com o app fechado nesta versão.
+
+Desafios compartilhados têm código de convite, duração e ranking dos participantes. A leitura do ranking exige participação. O ranking semanal geral/amigos usa até 100 perfis visíveis reais e reinicia na segunda-feira. As pontuações são autorrelatadas: não são adequadas para premiação financeira ou competição com prevenção de fraude.
+
+## Fotos e compartilhamento local
+
+Após concluir uma atividade, botões grandes e separados permitem tirar uma foto, escolher da galeria ou compartilhar. O fluxo registra localmente a tarefa/data antes de abrir a câmera e tenta recuperar o resultado se o Android recriar a tela. No Android, evita recompressão do bitmap na captura e mantém o limite de 15 MB. Trocas de atalho são bloqueadas durante a captura. Ainda é necessário validar o comportamento no aparelho real. Compartilhar gera um card PNG 1080 × 1350 com o texto da conquista e a raposinha no canto inferior esquerdo. Ao completar o dia, é possível escolher o card da Vivi ou um mosaico das fotos daquele dia.
+
+Fotos e exportações não entram no Firestore nem em um serviço de armazenamento remoto. Web usa IndexedDB por UID/data/atividade; Android usa o diretório privado do app e desativa backup automático do Android. Exportações ficam locais e o compartilhamento só ocorre ao acionar o sistema de compartilhamento. Limpar dados do navegador ou desinstalar o app remove esses arquivos; use Baixar/Compartilhar para guardá-los fora do app.
+
+## Anúncios
+
+O AdMob ainda não foi cadastrado pelo responsável, portanto anúncios e recompensas por vídeo não estão ativos. Nenhum temporizador ou callback cliente concede cristais por um vídeo fictício. Para monetizar, ainda é necessário integrar e validar o SDK/consentimento e um backend de verificação SSV com App ID e unidade recompensada reais. Os cristais por hábitos continuam sendo parte do estado privado, sem valor monetário.
 
 ## Firebase e regras
 
@@ -30,11 +54,18 @@ Passaram 24 verificações reais com contas fictícias descartáveis: cadastro, 
 
 I've set up prototype Security Rules to keep the data in Firestore safe. They are designed to be secure for private, UID-scoped app data with bounded payloads, immutable ownership, server timestamps, and revision checks. However, you should review and verify them before broadly sharing your app. If you'd like, I can help you harden these rules.
 
-Os hábitos ficam em JSON privado limitado a 262144 caracteres. As regras protegem a propriedade e a estrutura do documento; não verificam se a pessoa realmente realizou as atividades. Rankings e participantes continuam demonstrativos.
+Os hábitos ficam em JSON privado limitado a 262144 caracteres. As regras protegem a propriedade e a estrutura do documento; não verificam se a pessoa realmente realizou as atividades. Novas regras validam avatares, perfis, conexões recíprocas, cutucadas e desafios, com validação em criação e atualização e bloqueio padrão dos demais caminhos. Passaram também 27 verificações sociais, 17 verificações de desafios e 20 verificações de exclusão/isolamento com contas descartáveis. O índice de grupo usado na limpeza de cutucadas precisa estar READY antes de disponibilizar a exclusão.
 
 ## Validar e publicar
 
-`node checks.cjs`, `node mascot-checks.cjs` e `npm run build`.
+`npm test` executa regras de domínio, sanitização do avatar/arte, integridade do sprite sheet, variações visuais do editor, persistência de tema e contraste dos textos e botões principais. `npm run build` exporta a web. Os testes de domínio cobrem fuso/meia-noite, bloqueios, recuperação, repetição de checks, bônus, XP semanal, próxima atividade e exclusão de fotos do estado remoto. O Metro usa dois workers para limitar o consumo de memória durante builds.
+
+Os scripts de validação usados no desenvolvimento criam contas descartáveis e não fazem parte do aplicativo publicado. A compilação JavaScript Android sem bytecode é apenas análise; um APK exige prebuild e Gradle/EAS. Não confunda exportação de bundle com validação do launcher, câmera ou permissões em aparelho.
 
 Siga [README-GOOGLE-PLAY.md](README-GOOGLE-PLAY.md) para gerar APK/AAB, configurar assinatura/SHA-1 e preparar a ficha da loja. A publicação web não comprova geração de AAB nem testes em aparelho. iOS ainda não foi validado.
+
+
+## Privacidade e exclusão
+
+Responsável: Michael Lopes Bastos · suporte público: onerdnordestino@gmail.com. As páginas `public/privacidade.html` e `public/excluir-conta.html` acompanham o build web. O Perfil oferece exclusão autenticada por senha/Google; um tombstone mínimo bloqueia gravações de dispositivos antigos enquanto dados da nuvem, arquivos locais deste aparelho e identidade são removidos. O fluxo pode ser retomado após falha de conexão. Não limpa fotos exportadas ou guardadas em outro aparelho.
 

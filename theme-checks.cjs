@@ -1,0 +1,9 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');const source=fs.readFileSync('theme.js','utf8'),context={};vm.createContext(context);vm.runInContext(source.slice(source.indexOf('export const palettes'),source.indexOf('const ThemeContext')).replace('export const','var'),context);const palettes=context.palettes;
+function luminance(hex){const c=hex.slice(1).match(/../g).map(v=>{const n=parseInt(v,16)/255;return n<=.04045?n/12.92:((n+.055)/1.055)**2.4});return c[0]*.2126+c[1]*.7152+c[2]*.0722}
+function contrast(a,b){const x=luminance(a),y=luminance(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+for(const p of Object.values(palettes)){for(const bg of ['background','surface'])for(const fg of ['ink','muted'])assert.ok(contrast(p[fg],p[bg])>=4.5,`${p.mode} ${fg}/${bg}`);for(const bg of ['orange','green'])assert.ok(contrast(p.onAccent,p[bg])>=4.5,`${p.mode} button ${bg}`);assert.notEqual(p.background,p.surface)}
+const {normalizeProfile}=require('./lib/model.cjs'),{fullAvatarSvg,optionSvg}=require('./avatar-editor-art.cjs'),{AVATAR_OPTIONS,normalizeAvatar}=require('./lib/avatar.cjs');assert.equal(normalizeProfile({preferences:{theme:'dark'}}).preferences.theme,'dark');assert.equal(normalizeProfile({preferences:{theme:'invalid'}}).preferences.theme,'light');
+for(const category of ['species','skin','secondary','backgroundStyle'])assert.equal(new Set(AVATAR_OPTIONS[category].map(value=>optionSvg(category,value,normalizeAvatar()))).size,AVATAR_OPTIONS[category].length,category+' visual variants');
+assert.ok(!fullAvatarSvg({hairColor:'" onload="alert(1)',body:'malicious'}).includes('onload'));
+assert.ok(!fullAvatarSvg().includes('url(#crop)'));
+console.log('Temas claros/escuros, contraste, persistência, miniaturas distintas e SVG do avatar validados.');

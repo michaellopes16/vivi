@@ -1,1 +1,1 @@
-{"indexes":[],"fieldOverrides":[{"collectionGroup":"app","fieldPath":"stateJson","indexes":[]}]}
+{"indexes":[],"fieldOverrides":[{"collectionGroup":"app","fieldPath":"stateJson","indexes":[]},{"collectionGroup":"from","fieldPath":"from","indexes":[{"order":"ASCENDING","queryScope":"COLLECTION"},{"order":"DESCENDING","queryScope":"COLLECTION"},{"order":"ASCENDING","queryScope":"COLLECTION_GROUP"}]}]}

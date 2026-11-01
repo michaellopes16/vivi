@@ -1,0 +1,1024 @@
+{
+  "version": 2,
+  "status": "originals-ready",
+  "format": "raster-originals-with-regional-masks",
+  "capabilities": {
+    "characters": "ready",
+    "regionalColors": "ready",
+    "background": "ready",
+    "expressions": "four-local-expressions",
+    "clothing": "approved-and-fitted",
+    "accessories": "approved-and-fitted"
+  },
+  "viewBox": [
+    0,
+    0,
+    240,
+    360
+  ],
+  "layers": [
+    "background",
+    "original-character",
+    "primary-mask",
+    "secondary-mask"
+  ],
+  "colors": {
+    "terracotta": "#C7734F",
+    "orange": "#D97B3F",
+    "oat": "#CDA56E",
+    "cocoa": "#845C43",
+    "chocolate": "#59483E",
+    "ivory": "#F4E7CF",
+    "cream": "#FFF6E8",
+    "slate": "#78848E",
+    "charcoal": "#343C3F",
+    "lilac": "#AC91BD",
+    "sage": "#8FA68D",
+    "teal": "#397D7D",
+    "blue": "#789ABD",
+    "olive": "#9CA660",
+    "forest": "#244B43",
+    "rose": "#CDA19D",
+    "white": "#FAFAF5",
+    "denim": "#56748D",
+    "wine": "#80566B",
+    "gold": "#C09B54"
+  },
+  "characters": {
+    "fox": {
+      "name": "Vivi",
+      "label": "Raposa",
+      "primary": "orange",
+      "secondary": "ivory",
+      "width": 68,
+      "headScale": 0.84,
+      "headY": 24,
+      "tail": "fox",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "fox",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "capybara": {
+      "name": "Caju",
+      "label": "Capivara",
+      "primary": "oat",
+      "secondary": "ivory",
+      "width": 96,
+      "headScale": 0.9,
+      "headY": 29,
+      "tail": "none",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "capybara",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "rabbit": {
+      "name": "Luna",
+      "label": "Coelho",
+      "primary": "lilac",
+      "secondary": "ivory",
+      "width": 59,
+      "headScale": 0.76,
+      "headY": 18,
+      "tail": "puff",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "rabbit",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "cat": {
+      "name": "Nino",
+      "label": "Gato",
+      "primary": "teal",
+      "secondary": "ivory",
+      "width": 65,
+      "headScale": 0.83,
+      "headY": 25,
+      "tail": "cat",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "cat",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "bear": {
+      "name": "Theo",
+      "label": "Urso",
+      "primary": "cocoa",
+      "secondary": "oat",
+      "width": 105,
+      "headScale": 0.9,
+      "headY": 32,
+      "tail": "none",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "bear",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "bird": {
+      "name": "Pio",
+      "label": "Pássaro",
+      "primary": "blue",
+      "secondary": "ivory",
+      "width": 73,
+      "headScale": 0.78,
+      "headY": 32,
+      "tail": "feathers",
+      "wings": true,
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "id": "bird",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "lion": {
+      "name": "Sol",
+      "label": "Leão",
+      "primary": "oat",
+      "secondary": "ivory",
+      "width": 79,
+      "headScale": 0.85,
+      "headY": 28,
+      "tail": "lion",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "lion",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "armadillo": {
+      "name": "Tito",
+      "label": "Tatu",
+      "primary": "cocoa",
+      "secondary": "oat",
+      "width": 84,
+      "headScale": 0.78,
+      "headY": 31,
+      "tail": "armadillo",
+      "shell": true,
+      "outfits": [
+        "none",
+        "R12"
+      ],
+      "id": "armadillo",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "dragon": {
+      "name": "Íris",
+      "label": "Dragão",
+      "primary": "sage",
+      "secondary": "ivory",
+      "width": 80,
+      "headScale": 0.82,
+      "headY": 27,
+      "tail": "dragon",
+      "wings": true,
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "id": "dragon",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "horse": {
+      "name": "Gael",
+      "label": "Cavalo",
+      "primary": "terracotta",
+      "secondary": "ivory",
+      "width": 74,
+      "headScale": 0.85,
+      "headY": 23,
+      "tail": "horse",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "horse",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "panda": {
+      "name": "Mei",
+      "label": "Panda",
+      "primary": "charcoal",
+      "secondary": "ivory",
+      "width": 103,
+      "headScale": 0.9,
+      "headY": 31,
+      "tail": "none",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "panda",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "owl": {
+      "name": "Olívia",
+      "label": "Coruja",
+      "primary": "wine",
+      "secondary": "ivory",
+      "width": 84,
+      "headScale": 0.83,
+      "headY": 28,
+      "tail": "feathers",
+      "wings": true,
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "id": "owl",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "frog": {
+      "name": "Zeca",
+      "label": "Sapo",
+      "primary": "olive",
+      "secondary": "ivory",
+      "width": 68,
+      "headScale": 0.86,
+      "headY": 33,
+      "tail": "none",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "frog",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none"
+      ],
+      "hats": [
+        "none"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "wolf": {
+      "name": "Lupo",
+      "label": "Lobo",
+      "primary": "slate",
+      "secondary": "ivory",
+      "width": 77,
+      "headScale": 0.85,
+      "headY": 26,
+      "tail": "fox",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "wolf",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "raccoon": {
+      "name": "Ravi",
+      "label": "Guaxinim",
+      "primary": "slate",
+      "secondary": "ivory",
+      "width": 77,
+      "headScale": 0.83,
+      "headY": 29,
+      "tail": "raccoon",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "raccoon",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    },
+    "otter": {
+      "name": "Otto",
+      "label": "Lontra",
+      "primary": "terracotta",
+      "secondary": "ivory",
+      "width": 72,
+      "headScale": 0.8,
+      "headY": 31,
+      "tail": "otter",
+      "outfits": [
+        "none",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "id": "otter",
+      "status": "ready",
+      "source": "original-reference",
+      "glasses": [
+        "none",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "hats": [
+        "none",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "scarves": [
+        "none",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "beards": [
+        "none"
+      ],
+      "expressions": [
+        "calm",
+        "friendly",
+        "focused",
+        "wink"
+      ],
+      "anchorStatus": "fitted-v1"
+    }
+  }
+}

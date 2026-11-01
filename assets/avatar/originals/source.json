@@ -1,0 +1,168 @@
+{
+  "source": "16 mascotes animais para produtividade diária.png",
+  "width": 1446,
+  "height": 1088,
+  "method": "Recorte e remoção determinística do fundo conectado às bordas; sem redesenho ou geração de personagem.",
+  "characters": {
+    "fox": {
+      "width": 216,
+      "height": 299,
+      "crop": {
+        "x": 152,
+        "y": 9,
+        "width": 200,
+        "height": 283
+      }
+    },
+    "capybara": {
+      "width": 198,
+      "height": 281,
+      "crop": {
+        "x": 486,
+        "y": 27,
+        "width": 182,
+        "height": 265
+      }
+    },
+    "rabbit": {
+      "width": 141,
+      "height": 301,
+      "crop": {
+        "x": 830,
+        "y": 7,
+        "width": 125,
+        "height": 285
+      }
+    },
+    "cat": {
+      "width": 204,
+      "height": 289,
+      "crop": {
+        "x": 1112,
+        "y": 19,
+        "width": 188,
+        "height": 273
+      }
+    },
+    "bear": {
+      "width": 214,
+      "height": 275,
+      "crop": {
+        "x": 153,
+        "y": 300,
+        "width": 198,
+        "height": 259
+      }
+    },
+    "bird": {
+      "width": 186,
+      "height": 262,
+      "crop": {
+        "x": 487,
+        "y": 308,
+        "width": 170,
+        "height": 246
+      }
+    },
+    "lion": {
+      "width": 226,
+      "height": 281,
+      "crop": {
+        "x": 788,
+        "y": 297,
+        "width": 210,
+        "height": 265
+      }
+    },
+    "armadillo": {
+      "width": 236,
+      "height": 269,
+      "crop": {
+        "x": 1101,
+        "y": 307,
+        "width": 220,
+        "height": 253
+      }
+    },
+    "dragon": {
+      "width": 249,
+      "height": 282,
+      "crop": {
+        "x": 130,
+        "y": 564,
+        "width": 233,
+        "height": 266
+      }
+    },
+    "horse": {
+      "width": 213,
+      "height": 287,
+      "crop": {
+        "x": 449,
+        "y": 558,
+        "width": 197,
+        "height": 271
+      }
+    },
+    "panda": {
+      "width": 186,
+      "height": 271,
+      "crop": {
+        "x": 809,
+        "y": 574,
+        "width": 170,
+        "height": 255
+      }
+    },
+    "owl": {
+      "width": 184,
+      "height": 265,
+      "crop": {
+        "x": 1118,
+        "y": 580,
+        "width": 168,
+        "height": 249
+      }
+    },
+    "frog": {
+      "width": 182,
+      "height": 252,
+      "crop": {
+        "x": 176,
+        "y": 841,
+        "width": 166,
+        "height": 236
+      }
+    },
+    "wolf": {
+      "width": 220,
+      "height": 260,
+      "crop": {
+        "x": 454,
+        "y": 830,
+        "width": 204,
+        "height": 244
+      }
+    },
+    "raccoon": {
+      "width": 206,
+      "height": 252,
+      "crop": {
+        "x": 821,
+        "y": 837,
+        "width": 190,
+        "height": 236
+      }
+    },
+    "otter": {
+      "width": 243,
+      "height": 247,
+      "crop": {
+        "x": 1115,
+        "y": 842,
+        "width": 227,
+        "height": 231
+      }
+    }
+  }
+}
