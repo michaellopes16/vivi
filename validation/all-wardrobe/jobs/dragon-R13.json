@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R13",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1000225,
+  "changedPixels": 48351,
+  "fabricPixels": 37299,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R13-layer.png",
+    "mask": "assets/dragon/R13-mask.png",
+    "preview": "assets/dragon/R13-preview.png",
+    "thumb": "assets/dragon/R13-thumb.png"
+  }
+}

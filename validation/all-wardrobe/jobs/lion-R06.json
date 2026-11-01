@@ -1,0 +1,29 @@
+{
+  "key": "lion-R06",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 989174,
+  "changedPixels": 59402,
+  "fabricPixels": 43118,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R06-layer.png",
+    "mask": "assets/lion/R06-mask.png",
+    "preview": "assets/lion/R06-preview.png",
+    "thumb": "assets/lion/R06-thumb.png"
+  }
+}

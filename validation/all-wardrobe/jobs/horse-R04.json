@@ -1,0 +1,29 @@
+{
+  "key": "horse-R04",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1000055,
+  "changedPixels": 48521,
+  "fabricPixels": 48233,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R04-layer.png",
+    "mask": "assets/horse/R04-mask.png",
+    "preview": "assets/horse/R04-preview.png",
+    "thumb": "assets/horse/R04-thumb.png"
+  }
+}

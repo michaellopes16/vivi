@@ -1,0 +1,29 @@
+{
+  "key": "otter-R05",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#789ABD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 967029,
+  "changedPixels": 81547,
+  "fabricPixels": 81422,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R05-layer.png",
+    "mask": "assets/otter/R05-mask.png",
+    "preview": "assets/otter/R05-preview.png",
+    "thumb": "assets/otter/R05-thumb.png"
+  }
+}

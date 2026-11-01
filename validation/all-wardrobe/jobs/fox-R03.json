@@ -1,0 +1,24 @@
+{
+  "key": "fox-R03",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R03-layer.png",
+    "mask": "assets/fox/R03-mask.png",
+    "preview": "assets/fox/R03-preview.png",
+    "thumb": "assets/fox/R03-thumb.png"
+  },
+  "priorApproval": "Desenho aprovado; acabamento em revisão",
+  "defaultColor": null
+}

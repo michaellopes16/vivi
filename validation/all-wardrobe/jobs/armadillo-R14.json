@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R14",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1003708,
+  "changedPixels": 44868,
+  "fabricPixels": 23270,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R14-layer.png",
+    "mask": "assets/armadillo/R14-mask.png",
+    "preview": "assets/armadillo/R14-preview.png",
+    "thumb": "assets/armadillo/R14-thumb.png"
+  }
+}

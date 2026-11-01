@@ -1,0 +1,29 @@
+{
+  "key": "cat-R14",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 984564,
+  "changedPixels": 64012,
+  "fabricPixels": 44308,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R14-layer.png",
+    "mask": "assets/cat/R14-mask.png",
+    "preview": "assets/cat/R14-preview.png",
+    "thumb": "assets/cat/R14-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R01",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1008830,
+  "changedPixels": 39746,
+  "fabricPixels": 39719,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R01-layer.png",
+    "mask": "assets/armadillo/R01-mask.png",
+    "preview": "assets/armadillo/R01-preview.png",
+    "thumb": "assets/armadillo/R01-thumb.png"
+  }
+}

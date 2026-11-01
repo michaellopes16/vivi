@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R03",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1003446,
+  "changedPixels": 45130,
+  "fabricPixels": 23561,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R03-layer.png",
+    "mask": "assets/dragon/R03-mask.png",
+    "preview": "assets/dragon/R03-preview.png",
+    "thumb": "assets/dragon/R03-thumb.png"
+  }
+}

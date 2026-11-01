@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R12",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 985851,
+  "changedPixels": 62725,
+  "fabricPixels": 62698,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R12-layer.png",
+    "mask": "assets/raccoon/R12-mask.png",
+    "preview": "assets/raccoon/R12-preview.png",
+    "thumb": "assets/raccoon/R12-thumb.png"
+  }
+}

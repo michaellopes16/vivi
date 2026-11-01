@@ -1,0 +1,29 @@
+{
+  "key": "otter-R03",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 949221,
+  "changedPixels": 99355,
+  "fabricPixels": 50186,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R03-layer.png",
+    "mask": "assets/otter/R03-mask.png",
+    "preview": "assets/otter/R03-preview.png",
+    "thumb": "assets/otter/R03-thumb.png"
+  }
+}

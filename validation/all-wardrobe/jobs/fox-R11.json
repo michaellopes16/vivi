@@ -1,0 +1,24 @@
+{
+  "key": "fox-R11",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R11-layer.png",
+    "mask": "assets/fox/R11-mask.png",
+    "preview": "assets/fox/R11-preview.png",
+    "thumb": "assets/fox/R11-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

@@ -1,0 +1,29 @@
+{
+  "key": "bird-R02",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 992525,
+  "changedPixels": 56051,
+  "fabricPixels": 56047,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R02-layer.png",
+    "mask": "assets/bird/R02-mask.png",
+    "preview": "assets/bird/R02-preview.png",
+    "thumb": "assets/bird/R02-thumb.png"
+  }
+}

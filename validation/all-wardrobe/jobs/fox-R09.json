@@ -1,0 +1,24 @@
+{
+  "key": "fox-R09",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R09-layer.png",
+    "mask": "assets/fox/R09-mask.png",
+    "preview": "assets/fox/R09-preview.png",
+    "thumb": "assets/fox/R09-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R02",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1009006,
+  "changedPixels": 39570,
+  "fabricPixels": 39570,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R02-layer.png",
+    "mask": "assets/dragon/R02-mask.png",
+    "preview": "assets/dragon/R02-preview.png",
+    "thumb": "assets/dragon/R02-thumb.png"
+  }
+}

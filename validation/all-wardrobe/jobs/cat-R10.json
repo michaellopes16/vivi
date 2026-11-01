@@ -1,0 +1,29 @@
+{
+  "key": "cat-R10",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 982021,
+  "changedPixels": 66555,
+  "fabricPixels": 47604,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R10-layer.png",
+    "mask": "assets/cat/R10-mask.png",
+    "preview": "assets/cat/R10-preview.png",
+    "thumb": "assets/cat/R10-thumb.png"
+  }
+}

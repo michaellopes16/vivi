@@ -1,0 +1,29 @@
+{
+  "key": "cat-R01",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1000727,
+  "changedPixels": 47849,
+  "fabricPixels": 47764,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R01-layer.png",
+    "mask": "assets/cat/R01-mask.png",
+    "preview": "assets/cat/R01-preview.png",
+    "thumb": "assets/cat/R01-thumb.png"
+  }
+}

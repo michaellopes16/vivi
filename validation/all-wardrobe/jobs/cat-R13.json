@@ -1,0 +1,29 @@
+{
+  "key": "cat-R13",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 983428,
+  "changedPixels": 65148,
+  "fabricPixels": 53437,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R13-layer.png",
+    "mask": "assets/cat/R13-mask.png",
+    "preview": "assets/cat/R13-preview.png",
+    "thumb": "assets/cat/R13-thumb.png"
+  }
+}

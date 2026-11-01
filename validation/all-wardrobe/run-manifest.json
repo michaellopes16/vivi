@@ -1,0 +1,24 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "newJobs": 195,
+  "existingCompanionCoats": 15,
+  "existingVivi": 14,
+  "expectedTotal": 224,
+  "status": "draft-batch-finished-with-two-unavailable-items",
+  "noPublicDeployment": true,
+  "ready": 222,
+  "unavailable": [
+    {
+      "key": "rabbit-R04",
+      "reason": "image-service-safety-rejection"
+    },
+    {
+      "key": "capybara-R12",
+      "reason": "image-service-usage-limit"
+    }
+  ],
+  "notIntegratedInProduction": true
+}

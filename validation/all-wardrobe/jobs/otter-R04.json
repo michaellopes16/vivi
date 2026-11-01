@@ -1,0 +1,29 @@
+{
+  "key": "otter-R04",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 973634,
+  "changedPixels": 74942,
+  "fabricPixels": 74582,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R04-layer.png",
+    "mask": "assets/otter/R04-mask.png",
+    "preview": "assets/otter/R04-preview.png",
+    "thumb": "assets/otter/R04-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R09",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 952552,
+  "changedPixels": 96024,
+  "fabricPixels": 95887,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R09-layer.png",
+    "mask": "assets/raccoon/R09-mask.png",
+    "preview": "assets/raccoon/R09-preview.png",
+    "thumb": "assets/raccoon/R09-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "horse-R01",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1002822,
+  "changedPixels": 45754,
+  "fabricPixels": 45713,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R01-layer.png",
+    "mask": "assets/horse/R01-mask.png",
+    "preview": "assets/horse/R01-preview.png",
+    "thumb": "assets/horse/R01-thumb.png"
+  }
+}

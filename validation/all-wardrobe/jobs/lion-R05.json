@@ -1,0 +1,29 @@
+{
+  "key": "lion-R05",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#789ABD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 994967,
+  "changedPixels": 53609,
+  "fabricPixels": 53512,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R05-layer.png",
+    "mask": "assets/lion/R05-mask.png",
+    "preview": "assets/lion/R05-preview.png",
+    "thumb": "assets/lion/R05-thumb.png"
+  }
+}

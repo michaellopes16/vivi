@@ -1,0 +1,29 @@
+{
+  "key": "frog-R04",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 985409,
+  "changedPixels": 63167,
+  "fabricPixels": 62690,
+  "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+  "files": {
+    "layer": "assets/frog/R04-layer.png",
+    "mask": "assets/frog/R04-mask.png",
+    "preview": "assets/frog/R04-preview.png",
+    "thumb": "assets/frog/R04-thumb.png"
+  }
+}

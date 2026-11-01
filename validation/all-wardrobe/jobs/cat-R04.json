@@ -1,0 +1,29 @@
+{
+  "key": "cat-R04",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1000006,
+  "changedPixels": 48570,
+  "fabricPixels": 48184,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R04-layer.png",
+    "mask": "assets/cat/R04-mask.png",
+    "preview": "assets/cat/R04-preview.png",
+    "thumb": "assets/cat/R04-thumb.png"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "key": "otter-R06",
+  "prompt": "Identity-preserving clothing edit. IMAGE1 is the EXACT original animal Otto; IMAGE2 shows Vivi wearing the required garment and is STYLE/CUT reference ONLY. Add ONLY this garment: Open denim-style jacket, structured collar, two small patch pockets, full sleeves on mammals, plain CREAM T-shirt beneath. Flat illustration without realistic denim texture. IMPORTANT ANATOMY: Tailor directly to this animal body and original arms; do not reuse a fox torso outline. Tailor it directly to IMAGE1 body and pose, never stretch or paste a fox torso. MAIN FABRIC MUST BE muted saturated VIOLET #8456A6 for regional recoloring preparation. Use that calibration color only on fabric; preserve CREAM stripes/lining/under-shirt, WHITE suit shirt, WINE tie and SILVER hardware as separate colors. Do NOT tint animal fur/scales/feathers. Preserve EXACT square transparent canvas, framing, scale, animal position, anatomy, pose, face/expression, eyes, ears, tail, wings/horns/shell, legs, feet and paws. Leave original paws visible, sleeves end at the actual original wrists. Hood DOWN on hoodies, never over ears/horns. No trousers, shoes, glasses, hat, other accessories, text, scenery or new objects. Simple flat illustration matching original, solid colors and discreet broad shadow. No photo fabric texture, realistic folds, detailed stitches or human anatomy. Single full-body character, exact same framing as IMAGE1.",
+  "source": "C:\\Users\\1413955\\.codex\\generated_images\\01a18fc0-0fcc-7fa1-a0bc-29654e7b2695\\exec-ec59a638-d091-41b8-aab2-87f63003fd2e.png",
+  "tool": "image_gen",
+  "attempt": 1,
+  "processed": true
+}

@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R14",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 998359,
+  "changedPixels": 50217,
+  "fabricPixels": 26638,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R14-layer.png",
+    "mask": "assets/dragon/R14-mask.png",
+    "preview": "assets/dragon/R14-preview.png",
+    "thumb": "assets/dragon/R14-thumb.png"
+  }
+}

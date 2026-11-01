@@ -1,0 +1,29 @@
+{
+  "key": "bear-R03",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 922826,
+  "changedPixels": 125750,
+  "fabricPixels": 67618,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R03-layer.png",
+    "mask": "assets/bear/R03-mask.png",
+    "preview": "assets/bear/R03-preview.png",
+    "thumb": "assets/bear/R03-thumb.png"
+  }
+}

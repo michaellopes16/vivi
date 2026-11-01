@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R02",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 980794,
+  "changedPixels": 67782,
+  "fabricPixels": 67705,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R02-layer.png",
+    "mask": "assets/raccoon/R02-mask.png",
+    "preview": "assets/raccoon/R02-preview.png",
+    "thumb": "assets/raccoon/R02-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "panda-R09",
+  "species": "panda",
+  "name": "Mei",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 918026,
+  "changedPixels": 130550,
+  "fabricPixels": 130357,
+  "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
+  "files": {
+    "layer": "assets/panda/R09-layer.png",
+    "mask": "assets/panda/R09-mask.png",
+    "preview": "assets/panda/R09-preview.png",
+    "thumb": "assets/panda/R09-thumb.png"
+  }
+}

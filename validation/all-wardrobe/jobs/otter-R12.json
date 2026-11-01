@@ -1,0 +1,29 @@
+{
+  "key": "otter-R12",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 987857,
+  "changedPixels": 60719,
+  "fabricPixels": 60719,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R12-layer.png",
+    "mask": "assets/otter/R12-mask.png",
+    "preview": "assets/otter/R12-preview.png",
+    "thumb": "assets/otter/R12-thumb.png"
+  }
+}

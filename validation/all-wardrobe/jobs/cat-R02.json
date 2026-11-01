@@ -1,0 +1,29 @@
+{
+  "key": "cat-R02",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1003483,
+  "changedPixels": 45093,
+  "fabricPixels": 44976,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R02-layer.png",
+    "mask": "assets/cat/R02-mask.png",
+    "preview": "assets/cat/R02-preview.png",
+    "thumb": "assets/cat/R02-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "otter-R13",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 955340,
+  "changedPixels": 93236,
+  "fabricPixels": 74710,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R13-layer.png",
+    "mask": "assets/otter/R13-mask.png",
+    "preview": "assets/otter/R13-preview.png",
+    "thumb": "assets/otter/R13-thumb.png"
+  }
+}

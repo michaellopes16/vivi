@@ -1,0 +1,24 @@
+{
+  "key": "fox-R01",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R01-layer.png",
+    "mask": "assets/fox/R01-mask.png",
+    "preview": "assets/fox/R01-preview.png",
+    "thumb": "assets/fox/R01-thumb.png"
+  },
+  "priorApproval": "Desenho aprovado; acabamento em revisão",
+  "defaultColor": null
+}

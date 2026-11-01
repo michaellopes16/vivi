@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R03",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 950872,
+  "changedPixels": 97704,
+  "fabricPixels": 53135,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R03-layer.png",
+    "mask": "assets/capybara/R03-mask.png",
+    "preview": "assets/capybara/R03-preview.png",
+    "thumb": "assets/capybara/R03-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "bear-R12",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 956638,
+  "changedPixels": 91938,
+  "fabricPixels": 91938,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R12-layer.png",
+    "mask": "assets/bear/R12-mask.png",
+    "preview": "assets/bear/R12-preview.png",
+    "thumb": "assets/bear/R12-thumb.png"
+  }
+}

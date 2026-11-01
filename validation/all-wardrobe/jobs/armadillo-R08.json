@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R08",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1004011,
+  "changedPixels": 44565,
+  "fabricPixels": 19665,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R08-layer.png",
+    "mask": "assets/armadillo/R08-mask.png",
+    "preview": "assets/armadillo/R08-preview.png",
+    "thumb": "assets/armadillo/R08-thumb.png"
+  }
+}

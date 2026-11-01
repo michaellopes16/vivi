@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R13",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 961367,
+  "changedPixels": 87209,
+  "fabricPixels": 74285,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R13-layer.png",
+    "mask": "assets/wolf/R13-mask.png",
+    "preview": "assets/wolf/R13-preview.png",
+    "thumb": "assets/wolf/R13-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "frog-R06",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 967066,
+  "changedPixels": 81510,
+  "fabricPixels": 50939,
+  "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+  "files": {
+    "layer": "assets/frog/R06-layer.png",
+    "mask": "assets/frog/R06-mask.png",
+    "preview": "assets/frog/R06-preview.png",
+    "thumb": "assets/frog/R06-thumb.png"
+  }
+}

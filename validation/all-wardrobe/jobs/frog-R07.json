@@ -1,0 +1,24 @@
+{
+  "key": "frog-R07",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "casaco",
+  "defaultColor": "#244B43",
+  "files": {
+    "layer": "assets/frog/R07-layer.png",
+    "mask": "assets/frog/R07-mask.png",
+    "preview": "assets/frog/R07-preview.png",
+    "thumb": "assets/frog/R07-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R09",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 929499,
+  "changedPixels": 119077,
+  "fabricPixels": 118898,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R09-layer.png",
+    "mask": "assets/capybara/R09-mask.png",
+    "preview": "assets/capybara/R09-preview.png",
+    "thumb": "assets/capybara/R09-thumb.png"
+  }
+}

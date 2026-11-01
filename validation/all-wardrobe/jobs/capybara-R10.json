@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R10",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 925073,
+  "changedPixels": 123503,
+  "fabricPixels": 87005,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R10-layer.png",
+    "mask": "assets/capybara/R10-mask.png",
+    "preview": "assets/capybara/R10-preview.png",
+    "thumb": "assets/capybara/R10-thumb.png"
+  }
+}

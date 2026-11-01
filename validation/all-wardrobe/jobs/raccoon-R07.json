@@ -1,0 +1,24 @@
+{
+  "key": "raccoon-R07",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "casaco",
+  "defaultColor": "#244B43",
+  "files": {
+    "layer": "assets/raccoon/R07-layer.png",
+    "mask": "assets/raccoon/R07-mask.png",
+    "preview": "assets/raccoon/R07-preview.png",
+    "thumb": "assets/raccoon/R07-thumb.png"
+  }
+}

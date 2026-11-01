@@ -1,0 +1,29 @@
+{
+  "key": "lion-R13",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 990253,
+  "changedPixels": 58323,
+  "fabricPixels": 55590,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R13-layer.png",
+    "mask": "assets/lion/R13-mask.png",
+    "preview": "assets/lion/R13-preview.png",
+    "thumb": "assets/lion/R13-thumb.png"
+  }
+}

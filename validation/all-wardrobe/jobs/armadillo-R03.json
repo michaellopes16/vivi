@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R03",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1005225,
+  "changedPixels": 43351,
+  "fabricPixels": 22468,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R03-layer.png",
+    "mask": "assets/armadillo/R03-mask.png",
+    "preview": "assets/armadillo/R03-preview.png",
+    "thumb": "assets/armadillo/R03-thumb.png"
+  }
+}

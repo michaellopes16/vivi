@@ -1,0 +1,22 @@
+{
+  "expected": 224,
+  "checked": 222,
+  "unavailable": [
+    {
+      "key": "capybara-R12",
+      "status": "service-error"
+    },
+    {
+      "key": "rabbit-R04",
+      "status": "service-error"
+    }
+  ],
+  "baseHashesVerified": 16,
+  "preservedOutsideLayerPixels": 216699114,
+  "canvas": [
+    1024,
+    1024
+  ],
+  "status": "automated-integrity-pass",
+  "artisticApproval": false
+}

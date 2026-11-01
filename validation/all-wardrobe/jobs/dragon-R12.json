@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R12",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1010204,
+  "changedPixels": 38372,
+  "fabricPixels": 38362,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R12-layer.png",
+    "mask": "assets/dragon/R12-mask.png",
+    "preview": "assets/dragon/R12-preview.png",
+    "thumb": "assets/dragon/R12-thumb.png"
+  }
+}

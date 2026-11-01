@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R10",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 963071,
+  "changedPixels": 85505,
+  "fabricPixels": 56202,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R10-layer.png",
+    "mask": "assets/wolf/R10-mask.png",
+    "preview": "assets/wolf/R10-preview.png",
+    "thumb": "assets/wolf/R10-thumb.png"
+  }
+}

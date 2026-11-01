@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R02",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 983885,
+  "changedPixels": 64691,
+  "fabricPixels": 64649,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R02-layer.png",
+    "mask": "assets/wolf/R02-mask.png",
+    "preview": "assets/wolf/R02-preview.png",
+    "thumb": "assets/wolf/R02-thumb.png"
+  }
+}

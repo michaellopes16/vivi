@@ -1,0 +1,24 @@
+{
+  "key": "fox-R06",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R06-layer.png",
+    "mask": "assets/fox/R06-mask.png",
+    "preview": "assets/fox/R06-preview.png",
+    "thumb": "assets/fox/R06-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

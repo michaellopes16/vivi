@@ -1,0 +1,29 @@
+{
+  "key": "bird-R11",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 988321,
+  "changedPixels": 60255,
+  "fabricPixels": 37065,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R11-layer.png",
+    "mask": "assets/bird/R11-mask.png",
+    "preview": "assets/bird/R11-preview.png",
+    "thumb": "assets/bird/R11-thumb.png"
+  }
+}

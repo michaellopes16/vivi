@@ -1,0 +1,29 @@
+{
+  "key": "horse-R11",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 980581,
+  "changedPixels": 67995,
+  "fabricPixels": 44082,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R11-layer.png",
+    "mask": "assets/horse/R11-mask.png",
+    "preview": "assets/horse/R11-preview.png",
+    "thumb": "assets/horse/R11-thumb.png"
+  }
+}

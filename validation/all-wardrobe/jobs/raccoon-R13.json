@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R13",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 958887,
+  "changedPixels": 89689,
+  "fabricPixels": 77750,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R13-layer.png",
+    "mask": "assets/raccoon/R13-mask.png",
+    "preview": "assets/raccoon/R13-preview.png",
+    "thumb": "assets/raccoon/R13-thumb.png"
+  }
+}

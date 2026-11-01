@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R01",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 974499,
+  "changedPixels": 74077,
+  "fabricPixels": 73951,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R01-layer.png",
+    "mask": "assets/raccoon/R01-mask.png",
+    "preview": "assets/raccoon/R01-preview.png",
+    "thumb": "assets/raccoon/R01-thumb.png"
+  }
+}

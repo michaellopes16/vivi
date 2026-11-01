@@ -1,0 +1,29 @@
+{
+  "key": "bear-R09",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 893572,
+  "changedPixels": 155004,
+  "fabricPixels": 154812,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R09-layer.png",
+    "mask": "assets/bear/R09-mask.png",
+    "preview": "assets/bear/R09-preview.png",
+    "thumb": "assets/bear/R09-thumb.png"
+  }
+}

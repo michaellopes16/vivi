@@ -1,0 +1,29 @@
+{
+  "key": "bear-R11",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 914303,
+  "changedPixels": 134273,
+  "fabricPixels": 93146,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R11-layer.png",
+    "mask": "assets/bear/R11-mask.png",
+    "preview": "assets/bear/R11-preview.png",
+    "thumb": "assets/bear/R11-thumb.png"
+  }
+}

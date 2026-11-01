@@ -1,0 +1,29 @@
+{
+  "key": "bird-R09",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 985647,
+  "changedPixels": 62929,
+  "fabricPixels": 62919,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R09-layer.png",
+    "mask": "assets/bird/R09-mask.png",
+    "preview": "assets/bird/R09-preview.png",
+    "thumb": "assets/bird/R09-thumb.png"
+  }
+}

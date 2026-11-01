@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R08",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 924041,
+  "changedPixels": 124535,
+  "fabricPixels": 84657,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R08-layer.png",
+    "mask": "assets/capybara/R08-mask.png",
+    "preview": "assets/capybara/R08-preview.png",
+    "thumb": "assets/capybara/R08-thumb.png"
+  }
+}

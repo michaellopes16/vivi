@@ -1,0 +1,24 @@
+{
+  "key": "fox-R14",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R14-layer.png",
+    "mask": "assets/fox/R14-mask.png",
+    "preview": "assets/fox/R14-preview.png",
+    "thumb": "assets/fox/R14-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

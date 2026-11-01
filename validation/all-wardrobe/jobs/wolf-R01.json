@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R01",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 978028,
+  "changedPixels": 70548,
+  "fabricPixels": 70514,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R01-layer.png",
+    "mask": "assets/wolf/R01-mask.png",
+    "preview": "assets/wolf/R01-preview.png",
+    "thumb": "assets/wolf/R01-thumb.png"
+  }
+}

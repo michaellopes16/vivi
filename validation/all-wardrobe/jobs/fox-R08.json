@@ -1,0 +1,24 @@
+{
+  "key": "fox-R08",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R08-layer.png",
+    "mask": "assets/fox/R08-mask.png",
+    "preview": "assets/fox/R08-preview.png",
+    "thumb": "assets/fox/R08-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R01",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1005816,
+  "changedPixels": 42760,
+  "fabricPixels": 42760,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R01-layer.png",
+    "mask": "assets/dragon/R01-mask.png",
+    "preview": "assets/dragon/R01-preview.png",
+    "thumb": "assets/dragon/R01-thumb.png"
+  }
+}

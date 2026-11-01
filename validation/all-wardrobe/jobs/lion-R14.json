@@ -1,0 +1,29 @@
+{
+  "key": "lion-R14",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 986802,
+  "changedPixels": 61774,
+  "fabricPixels": 43830,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R14-layer.png",
+    "mask": "assets/lion/R14-mask.png",
+    "preview": "assets/lion/R14-preview.png",
+    "thumb": "assets/lion/R14-thumb.png"
+  }
+}

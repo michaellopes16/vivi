@@ -1,0 +1,29 @@
+{
+  "key": "bird-R10",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 986033,
+  "changedPixels": 62543,
+  "fabricPixels": 38590,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R10-layer.png",
+    "mask": "assets/bird/R10-mask.png",
+    "preview": "assets/bird/R10-preview.png",
+    "thumb": "assets/bird/R10-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "horse-R02",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1000970,
+  "changedPixels": 47606,
+  "fabricPixels": 47551,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R02-layer.png",
+    "mask": "assets/horse/R02-mask.png",
+    "preview": "assets/horse/R02-preview.png",
+    "thumb": "assets/horse/R02-thumb.png"
+  }
+}

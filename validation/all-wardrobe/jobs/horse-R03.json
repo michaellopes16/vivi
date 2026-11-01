@@ -1,0 +1,29 @@
+{
+  "key": "horse-R03",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 993726,
+  "changedPixels": 54850,
+  "fabricPixels": 29023,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R03-layer.png",
+    "mask": "assets/horse/R03-mask.png",
+    "preview": "assets/horse/R03-preview.png",
+    "thumb": "assets/horse/R03-thumb.png"
+  }
+}

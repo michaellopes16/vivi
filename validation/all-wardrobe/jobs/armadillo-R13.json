@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R13",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1007550,
+  "changedPixels": 41026,
+  "fabricPixels": 32319,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R13-layer.png",
+    "mask": "assets/armadillo/R13-mask.png",
+    "preview": "assets/armadillo/R13-preview.png",
+    "thumb": "assets/armadillo/R13-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "otter-R11",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 960672,
+  "changedPixels": 87904,
+  "fabricPixels": 58977,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R11-layer.png",
+    "mask": "assets/otter/R11-mask.png",
+    "preview": "assets/otter/R11-preview.png",
+    "thumb": "assets/otter/R11-thumb.png"
+  }
+}

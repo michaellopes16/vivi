@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R10",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 957389,
+  "changedPixels": 91187,
+  "fabricPixels": 58725,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R10-layer.png",
+    "mask": "assets/raccoon/R10-mask.png",
+    "preview": "assets/raccoon/R10-preview.png",
+    "thumb": "assets/raccoon/R10-thumb.png"
+  }
+}

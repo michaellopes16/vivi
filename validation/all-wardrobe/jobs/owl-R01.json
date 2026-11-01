@@ -1,0 +1,29 @@
+{
+  "key": "owl-R01",
+  "species": "owl",
+  "name": "Olívia",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 988018,
+  "changedPixels": 60558,
+  "fabricPixels": 60558,
+  "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
+  "files": {
+    "layer": "assets/owl/R01-layer.png",
+    "mask": "assets/owl/R01-mask.png",
+    "preview": "assets/owl/R01-preview.png",
+    "thumb": "assets/owl/R01-thumb.png"
+  }
+}

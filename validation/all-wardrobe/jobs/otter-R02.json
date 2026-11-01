@@ -1,0 +1,29 @@
+{
+  "key": "otter-R02",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 973421,
+  "changedPixels": 75155,
+  "fabricPixels": 75063,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R02-layer.png",
+    "mask": "assets/otter/R02-mask.png",
+    "preview": "assets/otter/R02-preview.png",
+    "thumb": "assets/otter/R02-thumb.png"
+  }
+}

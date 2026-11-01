@@ -1,0 +1,24 @@
+{
+  "key": "owl-R07",
+  "species": "owl",
+  "name": "Olívia",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "defaultColor": "#293E5C",
+  "files": {
+    "layer": "assets/owl/R07-layer.png",
+    "mask": "assets/owl/R07-mask.png",
+    "preview": "assets/owl/R07-preview.png",
+    "thumb": "assets/owl/R07-thumb.png"
+  }
+}

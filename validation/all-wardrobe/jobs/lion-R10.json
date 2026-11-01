@@ -1,0 +1,29 @@
+{
+  "key": "lion-R10",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 985231,
+  "changedPixels": 63345,
+  "fabricPixels": 47832,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R10-layer.png",
+    "mask": "assets/lion/R10-mask.png",
+    "preview": "assets/lion/R10-preview.png",
+    "thumb": "assets/lion/R10-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "bear-R01",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 934600,
+  "changedPixels": 113976,
+  "fabricPixels": 113878,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R01-layer.png",
+    "mask": "assets/bear/R01-mask.png",
+    "preview": "assets/bear/R01-preview.png",
+    "thumb": "assets/bear/R01-thumb.png"
+  }
+}

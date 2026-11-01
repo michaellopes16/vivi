@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R06",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 965506,
+  "changedPixels": 83070,
+  "fabricPixels": 53713,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R06-layer.png",
+    "mask": "assets/raccoon/R06-mask.png",
+    "preview": "assets/raccoon/R06-preview.png",
+    "thumb": "assets/raccoon/R06-thumb.png"
+  }
+}

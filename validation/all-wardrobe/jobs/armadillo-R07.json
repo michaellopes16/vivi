@@ -1,0 +1,24 @@
+{
+  "key": "armadillo-R07",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "defaultColor": "#244B43",
+  "files": {
+    "layer": "assets/armadillo/R07-layer.png",
+    "mask": "assets/armadillo/R07-mask.png",
+    "preview": "assets/armadillo/R07-preview.png",
+    "thumb": "assets/armadillo/R07-thumb.png"
+  }
+}

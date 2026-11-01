@@ -1,0 +1,29 @@
+{
+  "key": "lion-R11",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 986421,
+  "changedPixels": 62155,
+  "fabricPixels": 44631,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R11-layer.png",
+    "mask": "assets/lion/R11-mask.png",
+    "preview": "assets/lion/R11-preview.png",
+    "thumb": "assets/lion/R11-thumb.png"
+  }
+}

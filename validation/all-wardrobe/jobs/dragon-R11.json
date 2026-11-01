@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R11",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1001476,
+  "changedPixels": 47100,
+  "fabricPixels": 25084,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R11-layer.png",
+    "mask": "assets/dragon/R11-mask.png",
+    "preview": "assets/dragon/R11-preview.png",
+    "thumb": "assets/dragon/R11-thumb.png"
+  }
+}

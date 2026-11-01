@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R04",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1009751,
+  "changedPixels": 38825,
+  "fabricPixels": 38536,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R04-layer.png",
+    "mask": "assets/armadillo/R04-mask.png",
+    "preview": "assets/armadillo/R04-preview.png",
+    "thumb": "assets/armadillo/R04-thumb.png"
+  }
+}

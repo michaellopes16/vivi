@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R04",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 973963,
+  "changedPixels": 74613,
+  "fabricPixels": 74117,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R04-layer.png",
+    "mask": "assets/raccoon/R04-mask.png",
+    "preview": "assets/raccoon/R04-preview.png",
+    "thumb": "assets/raccoon/R04-thumb.png"
+  }
+}

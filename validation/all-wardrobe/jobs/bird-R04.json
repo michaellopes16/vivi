@@ -1,0 +1,29 @@
+{
+  "key": "bird-R04",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 992498,
+  "changedPixels": 56078,
+  "fabricPixels": 55678,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R04-layer.png",
+    "mask": "assets/bird/R04-mask.png",
+    "preview": "assets/bird/R04-preview.png",
+    "thumb": "assets/bird/R04-thumb.png"
+  }
+}

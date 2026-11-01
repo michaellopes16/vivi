@@ -1,0 +1,29 @@
+{
+  "key": "bird-R05",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#789ABD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 994120,
+  "changedPixels": 54456,
+  "fabricPixels": 54456,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R05-layer.png",
+    "mask": "assets/bird/R05-mask.png",
+    "preview": "assets/bird/R05-preview.png",
+    "thumb": "assets/bird/R05-thumb.png"
+  }
+}

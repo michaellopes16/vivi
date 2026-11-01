@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R04",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1006463,
+  "changedPixels": 42113,
+  "fabricPixels": 41843,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R04-layer.png",
+    "mask": "assets/dragon/R04-mask.png",
+    "preview": "assets/dragon/R04-preview.png",
+    "thumb": "assets/dragon/R04-thumb.png"
+  }
+}

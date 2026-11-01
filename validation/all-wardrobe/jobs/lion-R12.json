@@ -1,0 +1,29 @@
+{
+  "key": "lion-R12",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1011948,
+  "changedPixels": 36628,
+  "fabricPixels": 36604,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R12-layer.png",
+    "mask": "assets/lion/R12-mask.png",
+    "preview": "assets/lion/R12-preview.png",
+    "thumb": "assets/lion/R12-thumb.png"
+  }
+}

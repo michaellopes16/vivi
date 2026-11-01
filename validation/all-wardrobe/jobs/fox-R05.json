@@ -1,0 +1,24 @@
+{
+  "key": "fox-R05",
+  "species": "fox",
+  "name": "Vivi",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "existing-vivi-draft",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "files": {
+    "layer": "assets/fox/R05-layer.png",
+    "mask": "assets/fox/R05-mask.png",
+    "preview": "assets/fox/R05-preview.png",
+    "thumb": "assets/fox/R05-thumb.png"
+  },
+  "priorApproval": "Rascunho para aprovação",
+  "defaultColor": null
+}

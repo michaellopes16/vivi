@@ -1,0 +1,24 @@
+{
+  "key": "wolf-R07",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "casaco",
+  "defaultColor": "#244B43",
+  "files": {
+    "layer": "assets/wolf/R07-layer.png",
+    "mask": "assets/wolf/R07-mask.png",
+    "preview": "assets/wolf/R07-preview.png",
+    "thumb": "assets/wolf/R07-thumb.png"
+  }
+}

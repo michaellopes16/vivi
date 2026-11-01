@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R05",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#789ABD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 972165,
+  "changedPixels": 76411,
+  "fabricPixels": 76312,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R05-layer.png",
+    "mask": "assets/wolf/R05-mask.png",
+    "preview": "assets/wolf/R05-preview.png",
+    "thumb": "assets/wolf/R05-thumb.png"
+  }
+}

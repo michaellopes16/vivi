@@ -1,0 +1,29 @@
+{
+  "key": "bear-R14",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 905415,
+  "changedPixels": 143161,
+  "fabricPixels": 102675,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R14-layer.png",
+    "mask": "assets/bear/R14-mask.png",
+    "preview": "assets/bear/R14-preview.png",
+    "thumb": "assets/bear/R14-thumb.png"
+  }
+}

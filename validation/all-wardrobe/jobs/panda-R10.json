@@ -1,0 +1,29 @@
+{
+  "key": "panda-R10",
+  "species": "panda",
+  "name": "Mei",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 922875,
+  "changedPixels": 125701,
+  "fabricPixels": 87283,
+  "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
+  "files": {
+    "layer": "assets/panda/R10-layer.png",
+    "mask": "assets/panda/R10-mask.png",
+    "preview": "assets/panda/R10-preview.png",
+    "thumb": "assets/panda/R10-thumb.png"
+  }
+}

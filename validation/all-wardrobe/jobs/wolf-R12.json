@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R12",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 997626,
+  "changedPixels": 50950,
+  "fabricPixels": 50950,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R12-layer.png",
+    "mask": "assets/wolf/R12-mask.png",
+    "preview": "assets/wolf/R12-preview.png",
+    "thumb": "assets/wolf/R12-thumb.png"
+  }
+}

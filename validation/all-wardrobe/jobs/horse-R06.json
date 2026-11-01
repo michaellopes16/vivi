@@ -1,0 +1,29 @@
+{
+  "key": "horse-R06",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 981313,
+  "changedPixels": 67263,
+  "fabricPixels": 45207,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R06-layer.png",
+    "mask": "assets/horse/R06-mask.png",
+    "preview": "assets/horse/R06-preview.png",
+    "thumb": "assets/horse/R06-thumb.png"
+  }
+}

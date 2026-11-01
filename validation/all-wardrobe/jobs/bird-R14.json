@@ -1,0 +1,29 @@
+{
+  "key": "bird-R14",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 984353,
+  "changedPixels": 64223,
+  "fabricPixels": 38622,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R14-layer.png",
+    "mask": "assets/bird/R14-mask.png",
+    "preview": "assets/bird/R14-preview.png",
+    "thumb": "assets/bird/R14-thumb.png"
+  }
+}

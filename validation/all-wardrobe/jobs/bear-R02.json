@@ -1,0 +1,29 @@
+{
+  "key": "bear-R02",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 943888,
+  "changedPixels": 104688,
+  "fabricPixels": 104579,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R02-layer.png",
+    "mask": "assets/bear/R02-mask.png",
+    "preview": "assets/bear/R02-preview.png",
+    "thumb": "assets/bear/R02-thumb.png"
+  }
+}

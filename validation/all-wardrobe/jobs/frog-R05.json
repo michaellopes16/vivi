@@ -1,0 +1,29 @@
+{
+  "key": "frog-R05",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R05",
+  "outfitName": "Camisa",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#789ABD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 981961,
+  "changedPixels": 66615,
+  "fabricPixels": 66495,
+  "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+  "files": {
+    "layer": "assets/frog/R05-layer.png",
+    "mask": "assets/frog/R05-mask.png",
+    "preview": "assets/frog/R05-preview.png",
+    "thumb": "assets/frog/R05-thumb.png"
+  }
+}

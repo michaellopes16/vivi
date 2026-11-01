@@ -1,0 +1,29 @@
+{
+  "key": "lion-R02",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1000597,
+  "changedPixels": 47979,
+  "fabricPixels": 47908,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R02-layer.png",
+    "mask": "assets/lion/R02-mask.png",
+    "preview": "assets/lion/R02-preview.png",
+    "thumb": "assets/lion/R02-thumb.png"
+  }
+}

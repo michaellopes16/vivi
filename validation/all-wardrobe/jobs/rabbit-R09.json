@@ -1,0 +1,29 @@
+{
+  "key": "rabbit-R09",
+  "species": "rabbit",
+  "name": "Luna",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1006732,
+  "changedPixels": 41844,
+  "fabricPixels": 41717,
+  "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+  "files": {
+    "layer": "assets/rabbit/R09-layer.png",
+    "mask": "assets/rabbit/R09-mask.png",
+    "preview": "assets/rabbit/R09-preview.png",
+    "thumb": "assets/rabbit/R09-thumb.png"
+  }
+}

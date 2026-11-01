@@ -1,0 +1,29 @@
+{
+  "key": "armadillo-R06",
+  "species": "armadillo",
+  "name": "Tito",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1006573,
+  "changedPixels": 42003,
+  "fabricPixels": 20882,
+  "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+  "files": {
+    "layer": "assets/armadillo/R06-layer.png",
+    "mask": "assets/armadillo/R06-mask.png",
+    "preview": "assets/armadillo/R06-preview.png",
+    "thumb": "assets/armadillo/R06-thumb.png"
+  }
+}

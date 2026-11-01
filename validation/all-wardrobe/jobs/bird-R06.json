@@ -1,0 +1,29 @@
+{
+  "key": "bird-R06",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 985260,
+  "changedPixels": 63316,
+  "fabricPixels": 32323,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R06-layer.png",
+    "mask": "assets/bird/R06-mask.png",
+    "preview": "assets/bird/R06-preview.png",
+    "thumb": "assets/bird/R06-thumb.png"
+  }
+}

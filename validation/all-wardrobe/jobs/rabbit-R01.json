@@ -1,0 +1,29 @@
+{
+  "key": "rabbit-R01",
+  "species": "rabbit",
+  "name": "Luna",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1019930,
+  "changedPixels": 28646,
+  "fabricPixels": 28547,
+  "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+  "files": {
+    "layer": "assets/rabbit/R01-layer.png",
+    "mask": "assets/rabbit/R01-mask.png",
+    "preview": "assets/rabbit/R01-preview.png",
+    "thumb": "assets/rabbit/R01-thumb.png"
+  }
+}

@@ -1,0 +1,4153 @@
+{
+  "expected": 224,
+  "ready": 222,
+  "unavailable": [
+    {
+      "key": "capybara-R12",
+      "status": "service-error"
+    },
+    {
+      "key": "rabbit-R04",
+      "status": "service-error"
+    }
+  ],
+  "species": [
+    {
+      "id": "fox",
+      "name": "Vivi",
+      "label": "Raposa",
+      "baseSha256": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
+      "ready": 14
+    },
+    {
+      "id": "capybara",
+      "name": "Caju",
+      "label": "Capivara",
+      "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+      "ready": 13
+    },
+    {
+      "id": "rabbit",
+      "name": "Luna",
+      "label": "Coelho",
+      "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+      "ready": 13
+    },
+    {
+      "id": "cat",
+      "name": "Nino",
+      "label": "Gato",
+      "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+      "ready": 14
+    },
+    {
+      "id": "bear",
+      "name": "Theo",
+      "label": "Urso",
+      "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+      "ready": 14
+    },
+    {
+      "id": "bird",
+      "name": "Pio",
+      "label": "Pássaro",
+      "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+      "ready": 14
+    },
+    {
+      "id": "lion",
+      "name": "Sol",
+      "label": "Leão",
+      "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+      "ready": 14
+    },
+    {
+      "id": "armadillo",
+      "name": "Tito",
+      "label": "Tatu",
+      "baseSha256": "33c60fad1de24b51470539388babb2377ddf75659e3abaef29280d41e56cd976",
+      "ready": 14
+    },
+    {
+      "id": "dragon",
+      "name": "Íris",
+      "label": "Dragão",
+      "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+      "ready": 14
+    },
+    {
+      "id": "horse",
+      "name": "Gael",
+      "label": "Cavalo",
+      "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+      "ready": 14
+    },
+    {
+      "id": "panda",
+      "name": "Mei",
+      "label": "Panda",
+      "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
+      "ready": 14
+    },
+    {
+      "id": "owl",
+      "name": "Olívia",
+      "label": "Coruja",
+      "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
+      "ready": 14
+    },
+    {
+      "id": "frog",
+      "name": "Zeca",
+      "label": "Sapo",
+      "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+      "ready": 14
+    },
+    {
+      "id": "wolf",
+      "name": "Lupo",
+      "label": "Lobo",
+      "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+      "ready": 14
+    },
+    {
+      "id": "raccoon",
+      "name": "Ravi",
+      "label": "Guaxinim",
+      "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+      "ready": 14
+    },
+    {
+      "id": "otter",
+      "name": "Otto",
+      "label": "Lontra",
+      "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+      "ready": 14
+    }
+  ],
+  "status": "draft-review-not-production",
+  "items": [
+    {
+      "key": "fox-R01",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Desenho aprovado; acabamento em revisão",
+      "files": {
+        "layer": "assets/fox/R01-layer.png",
+        "mask": "assets/fox/R01-mask.png",
+        "preview": "assets/fox/R01-preview.png",
+        "thumb": "assets/fox/R01-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R02",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Desenho aprovado; acabamento em revisão",
+      "files": {
+        "layer": "assets/fox/R02-layer.png",
+        "mask": "assets/fox/R02-mask.png",
+        "preview": "assets/fox/R02-preview.png",
+        "thumb": "assets/fox/R02-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R03",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Desenho aprovado; acabamento em revisão",
+      "files": {
+        "layer": "assets/fox/R03-layer.png",
+        "mask": "assets/fox/R03-mask.png",
+        "preview": "assets/fox/R03-preview.png",
+        "thumb": "assets/fox/R03-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R04",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Desenho aprovado; acabamento em revisão",
+      "files": {
+        "layer": "assets/fox/R04-layer.png",
+        "mask": "assets/fox/R04-mask.png",
+        "preview": "assets/fox/R04-preview.png",
+        "thumb": "assets/fox/R04-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R05",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R05-layer.png",
+        "mask": "assets/fox/R05-mask.png",
+        "preview": "assets/fox/R05-preview.png",
+        "thumb": "assets/fox/R05-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R06",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R06-layer.png",
+        "mask": "assets/fox/R06-mask.png",
+        "preview": "assets/fox/R06-preview.png",
+        "thumb": "assets/fox/R06-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R07",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Desenho aprovado; acabamento em revisão",
+      "files": {
+        "layer": "assets/fox/R07-layer.png",
+        "mask": "assets/fox/R07-mask.png",
+        "preview": "assets/fox/R07-preview.png",
+        "thumb": "assets/fox/R07-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R08",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R08-layer.png",
+        "mask": "assets/fox/R08-mask.png",
+        "preview": "assets/fox/R08-preview.png",
+        "thumb": "assets/fox/R08-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R09",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R09-layer.png",
+        "mask": "assets/fox/R09-mask.png",
+        "preview": "assets/fox/R09-preview.png",
+        "thumb": "assets/fox/R09-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R10",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R10-layer.png",
+        "mask": "assets/fox/R10-mask.png",
+        "preview": "assets/fox/R10-preview.png",
+        "thumb": "assets/fox/R10-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R11",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R11-layer.png",
+        "mask": "assets/fox/R11-mask.png",
+        "preview": "assets/fox/R11-preview.png",
+        "thumb": "assets/fox/R11-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R12",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R12-layer.png",
+        "mask": "assets/fox/R12-mask.png",
+        "preview": "assets/fox/R12-preview.png",
+        "thumb": "assets/fox/R12-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R13",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R13-layer.png",
+        "mask": "assets/fox/R13-mask.png",
+        "preview": "assets/fox/R13-preview.png",
+        "thumb": "assets/fox/R13-thumb.png"
+      }
+    },
+    {
+      "key": "fox-R14",
+      "species": "fox",
+      "name": "Vivi",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "",
+      "priorApproval": "Rascunho para aprovação",
+      "files": {
+        "layer": "assets/fox/R14-layer.png",
+        "mask": "assets/fox/R14-mask.png",
+        "preview": "assets/fox/R14-preview.png",
+        "thumb": "assets/fox/R14-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R01",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R01-layer.png",
+        "mask": "assets/capybara/R01-mask.png",
+        "preview": "assets/capybara/R01-preview.png",
+        "thumb": "assets/capybara/R01-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R02",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R02-layer.png",
+        "mask": "assets/capybara/R02-mask.png",
+        "preview": "assets/capybara/R02-preview.png",
+        "thumb": "assets/capybara/R02-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R03",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R03-layer.png",
+        "mask": "assets/capybara/R03-mask.png",
+        "preview": "assets/capybara/R03-preview.png",
+        "thumb": "assets/capybara/R03-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R04",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R04-layer.png",
+        "mask": "assets/capybara/R04-mask.png",
+        "preview": "assets/capybara/R04-preview.png",
+        "thumb": "assets/capybara/R04-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R05",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R05-layer.png",
+        "mask": "assets/capybara/R05-mask.png",
+        "preview": "assets/capybara/R05-preview.png",
+        "thumb": "assets/capybara/R05-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R06",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R06-layer.png",
+        "mask": "assets/capybara/R06-mask.png",
+        "preview": "assets/capybara/R06-preview.png",
+        "thumb": "assets/capybara/R06-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R07",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R07-layer.png",
+        "mask": "assets/capybara/R07-mask.png",
+        "preview": "assets/capybara/R07-preview.png",
+        "thumb": "assets/capybara/R07-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R08",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R08-layer.png",
+        "mask": "assets/capybara/R08-mask.png",
+        "preview": "assets/capybara/R08-preview.png",
+        "thumb": "assets/capybara/R08-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R09",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R09-layer.png",
+        "mask": "assets/capybara/R09-mask.png",
+        "preview": "assets/capybara/R09-preview.png",
+        "thumb": "assets/capybara/R09-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R10",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R10-layer.png",
+        "mask": "assets/capybara/R10-mask.png",
+        "preview": "assets/capybara/R10-preview.png",
+        "thumb": "assets/capybara/R10-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R11",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R11-layer.png",
+        "mask": "assets/capybara/R11-mask.png",
+        "preview": "assets/capybara/R11-preview.png",
+        "thumb": "assets/capybara/R11-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R12",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": false,
+      "status": "service-error",
+      "reason": "O serviço de imagens recusou ou falhou nesta geração; arquivo não disponível.",
+      "variant": "",
+      "priorApproval": "",
+      "files": null
+    },
+    {
+      "key": "capybara-R13",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R13-layer.png",
+        "mask": "assets/capybara/R13-mask.png",
+        "preview": "assets/capybara/R13-preview.png",
+        "thumb": "assets/capybara/R13-thumb.png"
+      }
+    },
+    {
+      "key": "capybara-R14",
+      "species": "capybara",
+      "name": "Caju",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/capybara/R14-layer.png",
+        "mask": "assets/capybara/R14-mask.png",
+        "preview": "assets/capybara/R14-preview.png",
+        "thumb": "assets/capybara/R14-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R01",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R01-layer.png",
+        "mask": "assets/rabbit/R01-mask.png",
+        "preview": "assets/rabbit/R01-preview.png",
+        "thumb": "assets/rabbit/R01-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R02",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R02-layer.png",
+        "mask": "assets/rabbit/R02-mask.png",
+        "preview": "assets/rabbit/R02-preview.png",
+        "thumb": "assets/rabbit/R02-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R03",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R03-layer.png",
+        "mask": "assets/rabbit/R03-mask.png",
+        "preview": "assets/rabbit/R03-preview.png",
+        "thumb": "assets/rabbit/R03-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R04",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": false,
+      "status": "service-error",
+      "reason": "O serviço de imagens recusou ou falhou nesta geração; arquivo não disponível.",
+      "variant": "",
+      "priorApproval": "",
+      "files": null
+    },
+    {
+      "key": "rabbit-R05",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R05-layer.png",
+        "mask": "assets/rabbit/R05-mask.png",
+        "preview": "assets/rabbit/R05-preview.png",
+        "thumb": "assets/rabbit/R05-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R06",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R06-layer.png",
+        "mask": "assets/rabbit/R06-mask.png",
+        "preview": "assets/rabbit/R06-preview.png",
+        "thumb": "assets/rabbit/R06-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R07",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R07-layer.png",
+        "mask": "assets/rabbit/R07-mask.png",
+        "preview": "assets/rabbit/R07-preview.png",
+        "thumb": "assets/rabbit/R07-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R08",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R08-layer.png",
+        "mask": "assets/rabbit/R08-mask.png",
+        "preview": "assets/rabbit/R08-preview.png",
+        "thumb": "assets/rabbit/R08-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R09",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R09-layer.png",
+        "mask": "assets/rabbit/R09-mask.png",
+        "preview": "assets/rabbit/R09-preview.png",
+        "thumb": "assets/rabbit/R09-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R10",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R10-layer.png",
+        "mask": "assets/rabbit/R10-mask.png",
+        "preview": "assets/rabbit/R10-preview.png",
+        "thumb": "assets/rabbit/R10-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R11",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R11-layer.png",
+        "mask": "assets/rabbit/R11-mask.png",
+        "preview": "assets/rabbit/R11-preview.png",
+        "thumb": "assets/rabbit/R11-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R12",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R12-layer.png",
+        "mask": "assets/rabbit/R12-mask.png",
+        "preview": "assets/rabbit/R12-preview.png",
+        "thumb": "assets/rabbit/R12-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R13",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R13-layer.png",
+        "mask": "assets/rabbit/R13-mask.png",
+        "preview": "assets/rabbit/R13-preview.png",
+        "thumb": "assets/rabbit/R13-thumb.png"
+      }
+    },
+    {
+      "key": "rabbit-R14",
+      "species": "rabbit",
+      "name": "Luna",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/rabbit/R14-layer.png",
+        "mask": "assets/rabbit/R14-mask.png",
+        "preview": "assets/rabbit/R14-preview.png",
+        "thumb": "assets/rabbit/R14-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R01",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R01-layer.png",
+        "mask": "assets/cat/R01-mask.png",
+        "preview": "assets/cat/R01-preview.png",
+        "thumb": "assets/cat/R01-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R02",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R02-layer.png",
+        "mask": "assets/cat/R02-mask.png",
+        "preview": "assets/cat/R02-preview.png",
+        "thumb": "assets/cat/R02-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R03",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R03-layer.png",
+        "mask": "assets/cat/R03-mask.png",
+        "preview": "assets/cat/R03-preview.png",
+        "thumb": "assets/cat/R03-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R04",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R04-layer.png",
+        "mask": "assets/cat/R04-mask.png",
+        "preview": "assets/cat/R04-preview.png",
+        "thumb": "assets/cat/R04-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R05",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R05-layer.png",
+        "mask": "assets/cat/R05-mask.png",
+        "preview": "assets/cat/R05-preview.png",
+        "thumb": "assets/cat/R05-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R06",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R06-layer.png",
+        "mask": "assets/cat/R06-mask.png",
+        "preview": "assets/cat/R06-preview.png",
+        "thumb": "assets/cat/R06-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R07",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R07-layer.png",
+        "mask": "assets/cat/R07-mask.png",
+        "preview": "assets/cat/R07-preview.png",
+        "thumb": "assets/cat/R07-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R08",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R08-layer.png",
+        "mask": "assets/cat/R08-mask.png",
+        "preview": "assets/cat/R08-preview.png",
+        "thumb": "assets/cat/R08-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R09",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R09-layer.png",
+        "mask": "assets/cat/R09-mask.png",
+        "preview": "assets/cat/R09-preview.png",
+        "thumb": "assets/cat/R09-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R10",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R10-layer.png",
+        "mask": "assets/cat/R10-mask.png",
+        "preview": "assets/cat/R10-preview.png",
+        "thumb": "assets/cat/R10-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R11",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R11-layer.png",
+        "mask": "assets/cat/R11-mask.png",
+        "preview": "assets/cat/R11-preview.png",
+        "thumb": "assets/cat/R11-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R12",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R12-layer.png",
+        "mask": "assets/cat/R12-mask.png",
+        "preview": "assets/cat/R12-preview.png",
+        "thumb": "assets/cat/R12-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R13",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R13-layer.png",
+        "mask": "assets/cat/R13-mask.png",
+        "preview": "assets/cat/R13-preview.png",
+        "thumb": "assets/cat/R13-thumb.png"
+      }
+    },
+    {
+      "key": "cat-R14",
+      "species": "cat",
+      "name": "Nino",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/cat/R14-layer.png",
+        "mask": "assets/cat/R14-mask.png",
+        "preview": "assets/cat/R14-preview.png",
+        "thumb": "assets/cat/R14-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R01",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R01-layer.png",
+        "mask": "assets/bear/R01-mask.png",
+        "preview": "assets/bear/R01-preview.png",
+        "thumb": "assets/bear/R01-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R02",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R02-layer.png",
+        "mask": "assets/bear/R02-mask.png",
+        "preview": "assets/bear/R02-preview.png",
+        "thumb": "assets/bear/R02-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R03",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R03-layer.png",
+        "mask": "assets/bear/R03-mask.png",
+        "preview": "assets/bear/R03-preview.png",
+        "thumb": "assets/bear/R03-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R04",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R04-layer.png",
+        "mask": "assets/bear/R04-mask.png",
+        "preview": "assets/bear/R04-preview.png",
+        "thumb": "assets/bear/R04-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R05",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R05-layer.png",
+        "mask": "assets/bear/R05-mask.png",
+        "preview": "assets/bear/R05-preview.png",
+        "thumb": "assets/bear/R05-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R06",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R06-layer.png",
+        "mask": "assets/bear/R06-mask.png",
+        "preview": "assets/bear/R06-preview.png",
+        "thumb": "assets/bear/R06-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R07",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R07-layer.png",
+        "mask": "assets/bear/R07-mask.png",
+        "preview": "assets/bear/R07-preview.png",
+        "thumb": "assets/bear/R07-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R08",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R08-layer.png",
+        "mask": "assets/bear/R08-mask.png",
+        "preview": "assets/bear/R08-preview.png",
+        "thumb": "assets/bear/R08-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R09",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R09-layer.png",
+        "mask": "assets/bear/R09-mask.png",
+        "preview": "assets/bear/R09-preview.png",
+        "thumb": "assets/bear/R09-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R10",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R10-layer.png",
+        "mask": "assets/bear/R10-mask.png",
+        "preview": "assets/bear/R10-preview.png",
+        "thumb": "assets/bear/R10-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R11",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R11-layer.png",
+        "mask": "assets/bear/R11-mask.png",
+        "preview": "assets/bear/R11-preview.png",
+        "thumb": "assets/bear/R11-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R12",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R12-layer.png",
+        "mask": "assets/bear/R12-mask.png",
+        "preview": "assets/bear/R12-preview.png",
+        "thumb": "assets/bear/R12-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R13",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R13-layer.png",
+        "mask": "assets/bear/R13-mask.png",
+        "preview": "assets/bear/R13-preview.png",
+        "thumb": "assets/bear/R13-thumb.png"
+      }
+    },
+    {
+      "key": "bear-R14",
+      "species": "bear",
+      "name": "Theo",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bear/R14-layer.png",
+        "mask": "assets/bear/R14-mask.png",
+        "preview": "assets/bear/R14-preview.png",
+        "thumb": "assets/bear/R14-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R01",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R01-layer.png",
+        "mask": "assets/bird/R01-mask.png",
+        "preview": "assets/bird/R01-preview.png",
+        "thumb": "assets/bird/R01-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R02",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R02-layer.png",
+        "mask": "assets/bird/R02-mask.png",
+        "preview": "assets/bird/R02-preview.png",
+        "thumb": "assets/bird/R02-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R03",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R03-layer.png",
+        "mask": "assets/bird/R03-mask.png",
+        "preview": "assets/bird/R03-preview.png",
+        "thumb": "assets/bird/R03-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R04",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R04-layer.png",
+        "mask": "assets/bird/R04-mask.png",
+        "preview": "assets/bird/R04-preview.png",
+        "thumb": "assets/bird/R04-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R05",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R05-layer.png",
+        "mask": "assets/bird/R05-mask.png",
+        "preview": "assets/bird/R05-preview.png",
+        "thumb": "assets/bird/R05-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R06",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R06-layer.png",
+        "mask": "assets/bird/R06-mask.png",
+        "preview": "assets/bird/R06-preview.png",
+        "thumb": "assets/bird/R06-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R07",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R07-layer.png",
+        "mask": "assets/bird/R07-mask.png",
+        "preview": "assets/bird/R07-preview.png",
+        "thumb": "assets/bird/R07-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R08",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R08-layer.png",
+        "mask": "assets/bird/R08-mask.png",
+        "preview": "assets/bird/R08-preview.png",
+        "thumb": "assets/bird/R08-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R09",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R09-layer.png",
+        "mask": "assets/bird/R09-mask.png",
+        "preview": "assets/bird/R09-preview.png",
+        "thumb": "assets/bird/R09-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R10",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R10-layer.png",
+        "mask": "assets/bird/R10-mask.png",
+        "preview": "assets/bird/R10-preview.png",
+        "thumb": "assets/bird/R10-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R11",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R11-layer.png",
+        "mask": "assets/bird/R11-mask.png",
+        "preview": "assets/bird/R11-preview.png",
+        "thumb": "assets/bird/R11-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R12",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R12-layer.png",
+        "mask": "assets/bird/R12-mask.png",
+        "preview": "assets/bird/R12-preview.png",
+        "thumb": "assets/bird/R12-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R13",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R13-layer.png",
+        "mask": "assets/bird/R13-mask.png",
+        "preview": "assets/bird/R13-preview.png",
+        "thumb": "assets/bird/R13-thumb.png"
+      }
+    },
+    {
+      "key": "bird-R14",
+      "species": "bird",
+      "name": "Pio",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/bird/R14-layer.png",
+        "mask": "assets/bird/R14-mask.png",
+        "preview": "assets/bird/R14-preview.png",
+        "thumb": "assets/bird/R14-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R01",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R01-layer.png",
+        "mask": "assets/lion/R01-mask.png",
+        "preview": "assets/lion/R01-preview.png",
+        "thumb": "assets/lion/R01-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R02",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R02-layer.png",
+        "mask": "assets/lion/R02-mask.png",
+        "preview": "assets/lion/R02-preview.png",
+        "thumb": "assets/lion/R02-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R03",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R03-layer.png",
+        "mask": "assets/lion/R03-mask.png",
+        "preview": "assets/lion/R03-preview.png",
+        "thumb": "assets/lion/R03-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R04",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R04-layer.png",
+        "mask": "assets/lion/R04-mask.png",
+        "preview": "assets/lion/R04-preview.png",
+        "thumb": "assets/lion/R04-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R05",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R05-layer.png",
+        "mask": "assets/lion/R05-mask.png",
+        "preview": "assets/lion/R05-preview.png",
+        "thumb": "assets/lion/R05-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R06",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R06-layer.png",
+        "mask": "assets/lion/R06-mask.png",
+        "preview": "assets/lion/R06-preview.png",
+        "thumb": "assets/lion/R06-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R07",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R07-layer.png",
+        "mask": "assets/lion/R07-mask.png",
+        "preview": "assets/lion/R07-preview.png",
+        "thumb": "assets/lion/R07-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R08",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R08-layer.png",
+        "mask": "assets/lion/R08-mask.png",
+        "preview": "assets/lion/R08-preview.png",
+        "thumb": "assets/lion/R08-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R09",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R09-layer.png",
+        "mask": "assets/lion/R09-mask.png",
+        "preview": "assets/lion/R09-preview.png",
+        "thumb": "assets/lion/R09-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R10",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R10-layer.png",
+        "mask": "assets/lion/R10-mask.png",
+        "preview": "assets/lion/R10-preview.png",
+        "thumb": "assets/lion/R10-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R11",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R11-layer.png",
+        "mask": "assets/lion/R11-mask.png",
+        "preview": "assets/lion/R11-preview.png",
+        "thumb": "assets/lion/R11-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R12",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R12-layer.png",
+        "mask": "assets/lion/R12-mask.png",
+        "preview": "assets/lion/R12-preview.png",
+        "thumb": "assets/lion/R12-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R13",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R13-layer.png",
+        "mask": "assets/lion/R13-mask.png",
+        "preview": "assets/lion/R13-preview.png",
+        "thumb": "assets/lion/R13-thumb.png"
+      }
+    },
+    {
+      "key": "lion-R14",
+      "species": "lion",
+      "name": "Sol",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/lion/R14-layer.png",
+        "mask": "assets/lion/R14-mask.png",
+        "preview": "assets/lion/R14-preview.png",
+        "thumb": "assets/lion/R14-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R01",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R01-layer.png",
+        "mask": "assets/armadillo/R01-mask.png",
+        "preview": "assets/armadillo/R01-preview.png",
+        "thumb": "assets/armadillo/R01-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R02",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R02-layer.png",
+        "mask": "assets/armadillo/R02-mask.png",
+        "preview": "assets/armadillo/R02-preview.png",
+        "thumb": "assets/armadillo/R02-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R03",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R03-layer.png",
+        "mask": "assets/armadillo/R03-mask.png",
+        "preview": "assets/armadillo/R03-preview.png",
+        "thumb": "assets/armadillo/R03-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R04",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R04-layer.png",
+        "mask": "assets/armadillo/R04-mask.png",
+        "preview": "assets/armadillo/R04-preview.png",
+        "thumb": "assets/armadillo/R04-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R05",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R05-layer.png",
+        "mask": "assets/armadillo/R05-mask.png",
+        "preview": "assets/armadillo/R05-preview.png",
+        "thumb": "assets/armadillo/R05-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R06",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R06-layer.png",
+        "mask": "assets/armadillo/R06-mask.png",
+        "preview": "assets/armadillo/R06-preview.png",
+        "thumb": "assets/armadillo/R06-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R07",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R07-layer.png",
+        "mask": "assets/armadillo/R07-mask.png",
+        "preview": "assets/armadillo/R07-preview.png",
+        "thumb": "assets/armadillo/R07-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R08",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R08-layer.png",
+        "mask": "assets/armadillo/R08-mask.png",
+        "preview": "assets/armadillo/R08-preview.png",
+        "thumb": "assets/armadillo/R08-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R09",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R09-layer.png",
+        "mask": "assets/armadillo/R09-mask.png",
+        "preview": "assets/armadillo/R09-preview.png",
+        "thumb": "assets/armadillo/R09-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R10",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R10-layer.png",
+        "mask": "assets/armadillo/R10-mask.png",
+        "preview": "assets/armadillo/R10-preview.png",
+        "thumb": "assets/armadillo/R10-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R11",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R11-layer.png",
+        "mask": "assets/armadillo/R11-mask.png",
+        "preview": "assets/armadillo/R11-preview.png",
+        "thumb": "assets/armadillo/R11-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R12",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R12-layer.png",
+        "mask": "assets/armadillo/R12-mask.png",
+        "preview": "assets/armadillo/R12-preview.png",
+        "thumb": "assets/armadillo/R12-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R13",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R13-layer.png",
+        "mask": "assets/armadillo/R13-mask.png",
+        "preview": "assets/armadillo/R13-preview.png",
+        "thumb": "assets/armadillo/R13-thumb.png"
+      }
+    },
+    {
+      "key": "armadillo-R14",
+      "species": "armadillo",
+      "name": "Tito",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/armadillo/R14-layer.png",
+        "mask": "assets/armadillo/R14-mask.png",
+        "preview": "assets/armadillo/R14-preview.png",
+        "thumb": "assets/armadillo/R14-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R01",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R01-layer.png",
+        "mask": "assets/dragon/R01-mask.png",
+        "preview": "assets/dragon/R01-preview.png",
+        "thumb": "assets/dragon/R01-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R02",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R02-layer.png",
+        "mask": "assets/dragon/R02-mask.png",
+        "preview": "assets/dragon/R02-preview.png",
+        "thumb": "assets/dragon/R02-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R03",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R03-layer.png",
+        "mask": "assets/dragon/R03-mask.png",
+        "preview": "assets/dragon/R03-preview.png",
+        "thumb": "assets/dragon/R03-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R04",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R04-layer.png",
+        "mask": "assets/dragon/R04-mask.png",
+        "preview": "assets/dragon/R04-preview.png",
+        "thumb": "assets/dragon/R04-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R05",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R05-layer.png",
+        "mask": "assets/dragon/R05-mask.png",
+        "preview": "assets/dragon/R05-preview.png",
+        "thumb": "assets/dragon/R05-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R06",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R06-layer.png",
+        "mask": "assets/dragon/R06-mask.png",
+        "preview": "assets/dragon/R06-preview.png",
+        "thumb": "assets/dragon/R06-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R07",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R07-layer.png",
+        "mask": "assets/dragon/R07-mask.png",
+        "preview": "assets/dragon/R07-preview.png",
+        "thumb": "assets/dragon/R07-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R08",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R08-layer.png",
+        "mask": "assets/dragon/R08-mask.png",
+        "preview": "assets/dragon/R08-preview.png",
+        "thumb": "assets/dragon/R08-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R09",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R09-layer.png",
+        "mask": "assets/dragon/R09-mask.png",
+        "preview": "assets/dragon/R09-preview.png",
+        "thumb": "assets/dragon/R09-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R10",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R10-layer.png",
+        "mask": "assets/dragon/R10-mask.png",
+        "preview": "assets/dragon/R10-preview.png",
+        "thumb": "assets/dragon/R10-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R11",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R11-layer.png",
+        "mask": "assets/dragon/R11-mask.png",
+        "preview": "assets/dragon/R11-preview.png",
+        "thumb": "assets/dragon/R11-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R12",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R12-layer.png",
+        "mask": "assets/dragon/R12-mask.png",
+        "preview": "assets/dragon/R12-preview.png",
+        "thumb": "assets/dragon/R12-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R13",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R13-layer.png",
+        "mask": "assets/dragon/R13-mask.png",
+        "preview": "assets/dragon/R13-preview.png",
+        "thumb": "assets/dragon/R13-thumb.png"
+      }
+    },
+    {
+      "key": "dragon-R14",
+      "species": "dragon",
+      "name": "Íris",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/dragon/R14-layer.png",
+        "mask": "assets/dragon/R14-mask.png",
+        "preview": "assets/dragon/R14-preview.png",
+        "thumb": "assets/dragon/R14-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R01",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R01-layer.png",
+        "mask": "assets/horse/R01-mask.png",
+        "preview": "assets/horse/R01-preview.png",
+        "thumb": "assets/horse/R01-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R02",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R02-layer.png",
+        "mask": "assets/horse/R02-mask.png",
+        "preview": "assets/horse/R02-preview.png",
+        "thumb": "assets/horse/R02-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R03",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R03-layer.png",
+        "mask": "assets/horse/R03-mask.png",
+        "preview": "assets/horse/R03-preview.png",
+        "thumb": "assets/horse/R03-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R04",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R04-layer.png",
+        "mask": "assets/horse/R04-mask.png",
+        "preview": "assets/horse/R04-preview.png",
+        "thumb": "assets/horse/R04-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R05",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R05-layer.png",
+        "mask": "assets/horse/R05-mask.png",
+        "preview": "assets/horse/R05-preview.png",
+        "thumb": "assets/horse/R05-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R06",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R06-layer.png",
+        "mask": "assets/horse/R06-mask.png",
+        "preview": "assets/horse/R06-preview.png",
+        "thumb": "assets/horse/R06-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R07",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R07-layer.png",
+        "mask": "assets/horse/R07-mask.png",
+        "preview": "assets/horse/R07-preview.png",
+        "thumb": "assets/horse/R07-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R08",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R08-layer.png",
+        "mask": "assets/horse/R08-mask.png",
+        "preview": "assets/horse/R08-preview.png",
+        "thumb": "assets/horse/R08-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R09",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R09-layer.png",
+        "mask": "assets/horse/R09-mask.png",
+        "preview": "assets/horse/R09-preview.png",
+        "thumb": "assets/horse/R09-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R10",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R10-layer.png",
+        "mask": "assets/horse/R10-mask.png",
+        "preview": "assets/horse/R10-preview.png",
+        "thumb": "assets/horse/R10-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R11",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R11-layer.png",
+        "mask": "assets/horse/R11-mask.png",
+        "preview": "assets/horse/R11-preview.png",
+        "thumb": "assets/horse/R11-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R12",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R12-layer.png",
+        "mask": "assets/horse/R12-mask.png",
+        "preview": "assets/horse/R12-preview.png",
+        "thumb": "assets/horse/R12-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R13",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R13-layer.png",
+        "mask": "assets/horse/R13-mask.png",
+        "preview": "assets/horse/R13-preview.png",
+        "thumb": "assets/horse/R13-thumb.png"
+      }
+    },
+    {
+      "key": "horse-R14",
+      "species": "horse",
+      "name": "Gael",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/horse/R14-layer.png",
+        "mask": "assets/horse/R14-mask.png",
+        "preview": "assets/horse/R14-preview.png",
+        "thumb": "assets/horse/R14-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R01",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R01-layer.png",
+        "mask": "assets/panda/R01-mask.png",
+        "preview": "assets/panda/R01-preview.png",
+        "thumb": "assets/panda/R01-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R02",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R02-layer.png",
+        "mask": "assets/panda/R02-mask.png",
+        "preview": "assets/panda/R02-preview.png",
+        "thumb": "assets/panda/R02-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R03",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R03-layer.png",
+        "mask": "assets/panda/R03-mask.png",
+        "preview": "assets/panda/R03-preview.png",
+        "thumb": "assets/panda/R03-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R04",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R04-layer.png",
+        "mask": "assets/panda/R04-mask.png",
+        "preview": "assets/panda/R04-preview.png",
+        "thumb": "assets/panda/R04-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R05",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R05-layer.png",
+        "mask": "assets/panda/R05-mask.png",
+        "preview": "assets/panda/R05-preview.png",
+        "thumb": "assets/panda/R05-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R06",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R06-layer.png",
+        "mask": "assets/panda/R06-mask.png",
+        "preview": "assets/panda/R06-preview.png",
+        "thumb": "assets/panda/R06-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R07",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R07-layer.png",
+        "mask": "assets/panda/R07-mask.png",
+        "preview": "assets/panda/R07-preview.png",
+        "thumb": "assets/panda/R07-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R08",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R08-layer.png",
+        "mask": "assets/panda/R08-mask.png",
+        "preview": "assets/panda/R08-preview.png",
+        "thumb": "assets/panda/R08-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R09",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R09-layer.png",
+        "mask": "assets/panda/R09-mask.png",
+        "preview": "assets/panda/R09-preview.png",
+        "thumb": "assets/panda/R09-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R10",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R10-layer.png",
+        "mask": "assets/panda/R10-mask.png",
+        "preview": "assets/panda/R10-preview.png",
+        "thumb": "assets/panda/R10-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R11",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R11-layer.png",
+        "mask": "assets/panda/R11-mask.png",
+        "preview": "assets/panda/R11-preview.png",
+        "thumb": "assets/panda/R11-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R12",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R12-layer.png",
+        "mask": "assets/panda/R12-mask.png",
+        "preview": "assets/panda/R12-preview.png",
+        "thumb": "assets/panda/R12-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R13",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R13-layer.png",
+        "mask": "assets/panda/R13-mask.png",
+        "preview": "assets/panda/R13-preview.png",
+        "thumb": "assets/panda/R13-thumb.png"
+      }
+    },
+    {
+      "key": "panda-R14",
+      "species": "panda",
+      "name": "Mei",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/panda/R14-layer.png",
+        "mask": "assets/panda/R14-mask.png",
+        "preview": "assets/panda/R14-preview.png",
+        "thumb": "assets/panda/R14-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R01",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R01-layer.png",
+        "mask": "assets/owl/R01-mask.png",
+        "preview": "assets/owl/R01-preview.png",
+        "thumb": "assets/owl/R01-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R02",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R02-layer.png",
+        "mask": "assets/owl/R02-mask.png",
+        "preview": "assets/owl/R02-preview.png",
+        "thumb": "assets/owl/R02-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R03",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R03-layer.png",
+        "mask": "assets/owl/R03-mask.png",
+        "preview": "assets/owl/R03-preview.png",
+        "thumb": "assets/owl/R03-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R04",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R04-layer.png",
+        "mask": "assets/owl/R04-mask.png",
+        "preview": "assets/owl/R04-preview.png",
+        "thumb": "assets/owl/R04-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R05",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R05-layer.png",
+        "mask": "assets/owl/R05-mask.png",
+        "preview": "assets/owl/R05-preview.png",
+        "thumb": "assets/owl/R05-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R06",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R06-layer.png",
+        "mask": "assets/owl/R06-mask.png",
+        "preview": "assets/owl/R06-preview.png",
+        "thumb": "assets/owl/R06-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R07",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R07-layer.png",
+        "mask": "assets/owl/R07-mask.png",
+        "preview": "assets/owl/R07-preview.png",
+        "thumb": "assets/owl/R07-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R08",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R08-layer.png",
+        "mask": "assets/owl/R08-mask.png",
+        "preview": "assets/owl/R08-preview.png",
+        "thumb": "assets/owl/R08-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R09",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R09-layer.png",
+        "mask": "assets/owl/R09-mask.png",
+        "preview": "assets/owl/R09-preview.png",
+        "thumb": "assets/owl/R09-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R10",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R10-layer.png",
+        "mask": "assets/owl/R10-mask.png",
+        "preview": "assets/owl/R10-preview.png",
+        "thumb": "assets/owl/R10-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R11",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R11-layer.png",
+        "mask": "assets/owl/R11-mask.png",
+        "preview": "assets/owl/R11-preview.png",
+        "thumb": "assets/owl/R11-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R12",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R12-layer.png",
+        "mask": "assets/owl/R12-mask.png",
+        "preview": "assets/owl/R12-preview.png",
+        "thumb": "assets/owl/R12-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R13",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R13-layer.png",
+        "mask": "assets/owl/R13-mask.png",
+        "preview": "assets/owl/R13-preview.png",
+        "thumb": "assets/owl/R13-thumb.png"
+      }
+    },
+    {
+      "key": "owl-R14",
+      "species": "owl",
+      "name": "Olívia",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-sem-mangas-para-anatomia",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/owl/R14-layer.png",
+        "mask": "assets/owl/R14-mask.png",
+        "preview": "assets/owl/R14-preview.png",
+        "thumb": "assets/owl/R14-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R01",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R01-layer.png",
+        "mask": "assets/frog/R01-mask.png",
+        "preview": "assets/frog/R01-preview.png",
+        "thumb": "assets/frog/R01-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R02",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R02-layer.png",
+        "mask": "assets/frog/R02-mask.png",
+        "preview": "assets/frog/R02-preview.png",
+        "thumb": "assets/frog/R02-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R03",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R03-layer.png",
+        "mask": "assets/frog/R03-mask.png",
+        "preview": "assets/frog/R03-preview.png",
+        "thumb": "assets/frog/R03-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R04",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R04-layer.png",
+        "mask": "assets/frog/R04-mask.png",
+        "preview": "assets/frog/R04-preview.png",
+        "thumb": "assets/frog/R04-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R05",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R05-layer.png",
+        "mask": "assets/frog/R05-mask.png",
+        "preview": "assets/frog/R05-preview.png",
+        "thumb": "assets/frog/R05-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R06",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R06-layer.png",
+        "mask": "assets/frog/R06-mask.png",
+        "preview": "assets/frog/R06-preview.png",
+        "thumb": "assets/frog/R06-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R07",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R07-layer.png",
+        "mask": "assets/frog/R07-mask.png",
+        "preview": "assets/frog/R07-preview.png",
+        "thumb": "assets/frog/R07-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R08",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R08-layer.png",
+        "mask": "assets/frog/R08-mask.png",
+        "preview": "assets/frog/R08-preview.png",
+        "thumb": "assets/frog/R08-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R09",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R09-layer.png",
+        "mask": "assets/frog/R09-mask.png",
+        "preview": "assets/frog/R09-preview.png",
+        "thumb": "assets/frog/R09-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R10",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R10-layer.png",
+        "mask": "assets/frog/R10-mask.png",
+        "preview": "assets/frog/R10-preview.png",
+        "thumb": "assets/frog/R10-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R11",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R11-layer.png",
+        "mask": "assets/frog/R11-mask.png",
+        "preview": "assets/frog/R11-preview.png",
+        "thumb": "assets/frog/R11-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R12",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R12-layer.png",
+        "mask": "assets/frog/R12-mask.png",
+        "preview": "assets/frog/R12-preview.png",
+        "thumb": "assets/frog/R12-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R13",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R13-layer.png",
+        "mask": "assets/frog/R13-mask.png",
+        "preview": "assets/frog/R13-preview.png",
+        "thumb": "assets/frog/R13-thumb.png"
+      }
+    },
+    {
+      "key": "frog-R14",
+      "species": "frog",
+      "name": "Zeca",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/frog/R14-layer.png",
+        "mask": "assets/frog/R14-mask.png",
+        "preview": "assets/frog/R14-preview.png",
+        "thumb": "assets/frog/R14-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R01",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R01-layer.png",
+        "mask": "assets/wolf/R01-mask.png",
+        "preview": "assets/wolf/R01-preview.png",
+        "thumb": "assets/wolf/R01-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R02",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R02-layer.png",
+        "mask": "assets/wolf/R02-mask.png",
+        "preview": "assets/wolf/R02-preview.png",
+        "thumb": "assets/wolf/R02-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R03",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R03-layer.png",
+        "mask": "assets/wolf/R03-mask.png",
+        "preview": "assets/wolf/R03-preview.png",
+        "thumb": "assets/wolf/R03-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R04",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R04-layer.png",
+        "mask": "assets/wolf/R04-mask.png",
+        "preview": "assets/wolf/R04-preview.png",
+        "thumb": "assets/wolf/R04-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R05",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R05-layer.png",
+        "mask": "assets/wolf/R05-mask.png",
+        "preview": "assets/wolf/R05-preview.png",
+        "thumb": "assets/wolf/R05-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R06",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R06-layer.png",
+        "mask": "assets/wolf/R06-mask.png",
+        "preview": "assets/wolf/R06-preview.png",
+        "thumb": "assets/wolf/R06-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R07",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R07-layer.png",
+        "mask": "assets/wolf/R07-mask.png",
+        "preview": "assets/wolf/R07-preview.png",
+        "thumb": "assets/wolf/R07-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R08",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R08-layer.png",
+        "mask": "assets/wolf/R08-mask.png",
+        "preview": "assets/wolf/R08-preview.png",
+        "thumb": "assets/wolf/R08-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R09",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R09-layer.png",
+        "mask": "assets/wolf/R09-mask.png",
+        "preview": "assets/wolf/R09-preview.png",
+        "thumb": "assets/wolf/R09-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R10",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R10-layer.png",
+        "mask": "assets/wolf/R10-mask.png",
+        "preview": "assets/wolf/R10-preview.png",
+        "thumb": "assets/wolf/R10-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R11",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R11-layer.png",
+        "mask": "assets/wolf/R11-mask.png",
+        "preview": "assets/wolf/R11-preview.png",
+        "thumb": "assets/wolf/R11-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R12",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R12-layer.png",
+        "mask": "assets/wolf/R12-mask.png",
+        "preview": "assets/wolf/R12-preview.png",
+        "thumb": "assets/wolf/R12-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R13",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R13-layer.png",
+        "mask": "assets/wolf/R13-mask.png",
+        "preview": "assets/wolf/R13-preview.png",
+        "thumb": "assets/wolf/R13-thumb.png"
+      }
+    },
+    {
+      "key": "wolf-R14",
+      "species": "wolf",
+      "name": "Lupo",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/wolf/R14-layer.png",
+        "mask": "assets/wolf/R14-mask.png",
+        "preview": "assets/wolf/R14-preview.png",
+        "thumb": "assets/wolf/R14-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R01",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R01-layer.png",
+        "mask": "assets/raccoon/R01-mask.png",
+        "preview": "assets/raccoon/R01-preview.png",
+        "thumb": "assets/raccoon/R01-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R02",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R02-layer.png",
+        "mask": "assets/raccoon/R02-mask.png",
+        "preview": "assets/raccoon/R02-preview.png",
+        "thumb": "assets/raccoon/R02-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R03",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R03-layer.png",
+        "mask": "assets/raccoon/R03-mask.png",
+        "preview": "assets/raccoon/R03-preview.png",
+        "thumb": "assets/raccoon/R03-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R04",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R04-layer.png",
+        "mask": "assets/raccoon/R04-mask.png",
+        "preview": "assets/raccoon/R04-preview.png",
+        "thumb": "assets/raccoon/R04-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R05",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R05-layer.png",
+        "mask": "assets/raccoon/R05-mask.png",
+        "preview": "assets/raccoon/R05-preview.png",
+        "thumb": "assets/raccoon/R05-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R06",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R06-layer.png",
+        "mask": "assets/raccoon/R06-mask.png",
+        "preview": "assets/raccoon/R06-preview.png",
+        "thumb": "assets/raccoon/R06-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R07",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R07-layer.png",
+        "mask": "assets/raccoon/R07-mask.png",
+        "preview": "assets/raccoon/R07-preview.png",
+        "thumb": "assets/raccoon/R07-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R08",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R08-layer.png",
+        "mask": "assets/raccoon/R08-mask.png",
+        "preview": "assets/raccoon/R08-preview.png",
+        "thumb": "assets/raccoon/R08-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R09",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R09-layer.png",
+        "mask": "assets/raccoon/R09-mask.png",
+        "preview": "assets/raccoon/R09-preview.png",
+        "thumb": "assets/raccoon/R09-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R10",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R10-layer.png",
+        "mask": "assets/raccoon/R10-mask.png",
+        "preview": "assets/raccoon/R10-preview.png",
+        "thumb": "assets/raccoon/R10-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R11",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R11-layer.png",
+        "mask": "assets/raccoon/R11-mask.png",
+        "preview": "assets/raccoon/R11-preview.png",
+        "thumb": "assets/raccoon/R11-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R12",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R12-layer.png",
+        "mask": "assets/raccoon/R12-mask.png",
+        "preview": "assets/raccoon/R12-preview.png",
+        "thumb": "assets/raccoon/R12-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R13",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R13-layer.png",
+        "mask": "assets/raccoon/R13-mask.png",
+        "preview": "assets/raccoon/R13-preview.png",
+        "thumb": "assets/raccoon/R13-thumb.png"
+      }
+    },
+    {
+      "key": "raccoon-R14",
+      "species": "raccoon",
+      "name": "Ravi",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/raccoon/R14-layer.png",
+        "mask": "assets/raccoon/R14-mask.png",
+        "preview": "assets/raccoon/R14-preview.png",
+        "thumb": "assets/raccoon/R14-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R01",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R01",
+      "outfitName": "Camiseta",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R01-layer.png",
+        "mask": "assets/otter/R01-mask.png",
+        "preview": "assets/otter/R01-preview.png",
+        "thumb": "assets/otter/R01-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R02",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R02",
+      "outfitName": "Gola V",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R02-layer.png",
+        "mask": "assets/otter/R02-mask.png",
+        "preview": "assets/otter/R02-preview.png",
+        "thumb": "assets/otter/R02-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R03",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R03",
+      "outfitName": "Listrada",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R03-layer.png",
+        "mask": "assets/otter/R03-mask.png",
+        "preview": "assets/otter/R03-preview.png",
+        "thumb": "assets/otter/R03-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R04",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R04",
+      "outfitName": "Polo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R04-layer.png",
+        "mask": "assets/otter/R04-mask.png",
+        "preview": "assets/otter/R04-preview.png",
+        "thumb": "assets/otter/R04-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R05",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R05",
+      "outfitName": "Camisa",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R05-layer.png",
+        "mask": "assets/otter/R05-mask.png",
+        "preview": "assets/otter/R05-preview.png",
+        "thumb": "assets/otter/R05-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R06",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R06",
+      "outfitName": "Jaqueta jeans",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R06-layer.png",
+        "mask": "assets/otter/R06-mask.png",
+        "preview": "assets/otter/R06-preview.png",
+        "thumb": "assets/otter/R06-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R07",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R07",
+      "outfitName": "Casaco casual",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "casaco",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R07-layer.png",
+        "mask": "assets/otter/R07-mask.png",
+        "preview": "assets/otter/R07-preview.png",
+        "thumb": "assets/otter/R07-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R08",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R08",
+      "outfitName": "Moletom com capuz",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R08-layer.png",
+        "mask": "assets/otter/R08-mask.png",
+        "preview": "assets/otter/R08-preview.png",
+        "thumb": "assets/otter/R08-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R09",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R09",
+      "outfitName": "Moletom amplo",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R09-layer.png",
+        "mask": "assets/otter/R09-mask.png",
+        "preview": "assets/otter/R09-preview.png",
+        "thumb": "assets/otter/R09-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R10",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R10",
+      "outfitName": "Cardigã",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R10-layer.png",
+        "mask": "assets/otter/R10-mask.png",
+        "preview": "assets/otter/R10-preview.png",
+        "thumb": "assets/otter/R10-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R11",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R11",
+      "outfitName": "Blazer",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R11-layer.png",
+        "mask": "assets/otter/R11-mask.png",
+        "preview": "assets/otter/R11-preview.png",
+        "thumb": "assets/otter/R11-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R12",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R12",
+      "outfitName": "Regata",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R12-layer.png",
+        "mask": "assets/otter/R12-mask.png",
+        "preview": "assets/otter/R12-preview.png",
+        "thumb": "assets/otter/R12-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R13",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R13",
+      "outfitName": "Terno social",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R13-layer.png",
+        "mask": "assets/otter/R13-mask.png",
+        "preview": "assets/otter/R13-preview.png",
+        "thumb": "assets/otter/R13-thumb.png"
+      }
+    },
+    {
+      "key": "otter-R14",
+      "species": "otter",
+      "name": "Otto",
+      "outfit": "R14",
+      "outfitName": "Jaqueta de couro",
+      "ready": true,
+      "status": "draft-awaiting-approval",
+      "reason": null,
+      "variant": "corte-com-mangas-quando-aplicavel",
+      "priorApproval": "",
+      "files": {
+        "layer": "assets/otter/R14-layer.png",
+        "mask": "assets/otter/R14-mask.png",
+        "preview": "assets/otter/R14-preview.png",
+        "thumb": "assets/otter/R14-thumb.png"
+      }
+    }
+  ]
+}

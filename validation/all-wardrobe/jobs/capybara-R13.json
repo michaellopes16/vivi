@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R13",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 925003,
+  "changedPixels": 123573,
+  "fabricPixels": 105059,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R13-layer.png",
+    "mask": "assets/capybara/R13-mask.png",
+    "preview": "assets/capybara/R13-preview.png",
+    "thumb": "assets/capybara/R13-thumb.png"
+  }
+}

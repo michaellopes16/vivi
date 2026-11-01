@@ -1,0 +1,29 @@
+{
+  "key": "otter-R14",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 958930,
+  "changedPixels": 89646,
+  "fabricPixels": 58288,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R14-layer.png",
+    "mask": "assets/otter/R14-mask.png",
+    "preview": "assets/otter/R14-preview.png",
+    "thumb": "assets/otter/R14-thumb.png"
+  }
+}

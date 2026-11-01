@@ -1,0 +1,29 @@
+{
+  "key": "owl-R10",
+  "species": "owl",
+  "name": "Olívia",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 980370,
+  "changedPixels": 68206,
+  "fabricPixels": 38179,
+  "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
+  "files": {
+    "layer": "assets/owl/R10-layer.png",
+    "mask": "assets/owl/R10-mask.png",
+    "preview": "assets/owl/R10-preview.png",
+    "thumb": "assets/owl/R10-thumb.png"
+  }
+}

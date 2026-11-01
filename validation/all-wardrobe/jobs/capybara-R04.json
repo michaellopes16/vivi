@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R04",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R04",
+  "outfitName": "Polo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 953211,
+  "changedPixels": 95365,
+  "fabricPixels": 94875,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R04-layer.png",
+    "mask": "assets/capybara/R04-mask.png",
+    "preview": "assets/capybara/R04-preview.png",
+    "thumb": "assets/capybara/R04-thumb.png"
+  }
+}

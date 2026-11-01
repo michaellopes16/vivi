@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R03",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R03",
+  "outfitName": "Listrada",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 962848,
+  "changedPixels": 85728,
+  "fabricPixels": 42136,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R03-layer.png",
+    "mask": "assets/wolf/R03-mask.png",
+    "preview": "assets/wolf/R03-preview.png",
+    "thumb": "assets/wolf/R03-thumb.png"
+  }
+}

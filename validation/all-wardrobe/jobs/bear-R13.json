@@ -1,0 +1,29 @@
+{
+  "key": "bear-R13",
+  "species": "bear",
+  "name": "Theo",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 906670,
+  "changedPixels": 141906,
+  "fabricPixels": 122202,
+  "baseSha256": "05380c879dc5511571afa4db1a0854bcd0c9da57cf27b5e4839b103111239808",
+  "files": {
+    "layer": "assets/bear/R13-layer.png",
+    "mask": "assets/bear/R13-mask.png",
+    "preview": "assets/bear/R13-preview.png",
+    "thumb": "assets/bear/R13-thumb.png"
+  }
+}

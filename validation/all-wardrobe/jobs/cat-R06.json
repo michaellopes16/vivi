@@ -1,0 +1,29 @@
+{
+  "key": "cat-R06",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 982942,
+  "changedPixels": 65634,
+  "fabricPixels": 44926,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R06-layer.png",
+    "mask": "assets/cat/R06-mask.png",
+    "preview": "assets/cat/R06-preview.png",
+    "thumb": "assets/cat/R06-thumb.png"
+  }
+}

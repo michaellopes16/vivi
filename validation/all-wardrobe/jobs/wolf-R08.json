@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R08",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 960244,
+  "changedPixels": 88332,
+  "fabricPixels": 58093,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R08-layer.png",
+    "mask": "assets/wolf/R08-mask.png",
+    "preview": "assets/wolf/R08-preview.png",
+    "thumb": "assets/wolf/R08-thumb.png"
+  }
+}

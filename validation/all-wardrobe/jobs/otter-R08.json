@@ -1,0 +1,29 @@
+{
+  "key": "otter-R08",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 952856,
+  "changedPixels": 95720,
+  "fabricPixels": 62810,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R08-layer.png",
+    "mask": "assets/otter/R08-mask.png",
+    "preview": "assets/otter/R08-preview.png",
+    "thumb": "assets/otter/R08-thumb.png"
+  }
+}

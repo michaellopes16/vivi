@@ -1,0 +1,29 @@
+{
+  "key": "owl-R12",
+  "species": "owl",
+  "name": "Olívia",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 991496,
+  "changedPixels": 57080,
+  "fabricPixels": 57080,
+  "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
+  "files": {
+    "layer": "assets/owl/R12-layer.png",
+    "mask": "assets/owl/R12-mask.png",
+    "preview": "assets/owl/R12-preview.png",
+    "thumb": "assets/owl/R12-thumb.png"
+  }
+}

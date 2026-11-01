@@ -1,0 +1,29 @@
+{
+  "key": "wolf-R14",
+  "species": "wolf",
+  "name": "Lupo",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 969431,
+  "changedPixels": 79145,
+  "fabricPixels": 54023,
+  "baseSha256": "37de3ff707d49cf5f99ed9221bdfb0879bb98f9520da6f49c64846333bd701e2",
+  "files": {
+    "layer": "assets/wolf/R14-layer.png",
+    "mask": "assets/wolf/R14-mask.png",
+    "preview": "assets/wolf/R14-preview.png",
+    "thumb": "assets/wolf/R14-thumb.png"
+  }
+}

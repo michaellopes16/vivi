@@ -1,0 +1,29 @@
+{
+  "key": "panda-R11",
+  "species": "panda",
+  "name": "Mei",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 935524,
+  "changedPixels": 113052,
+  "fabricPixels": 76914,
+  "baseSha256": "2751439156bcac673be1728ce9b28579fa3e5f9237ff2c2b53acea9df43e8ec4",
+  "files": {
+    "layer": "assets/panda/R11-layer.png",
+    "mask": "assets/panda/R11-mask.png",
+    "preview": "assets/panda/R11-preview.png",
+    "thumb": "assets/panda/R11-thumb.png"
+  }
+}

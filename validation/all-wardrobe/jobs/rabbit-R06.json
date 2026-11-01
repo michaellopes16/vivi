@@ -1,0 +1,29 @@
+{
+  "key": "rabbit-R06",
+  "species": "rabbit",
+  "name": "Luna",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1008966,
+  "changedPixels": 39610,
+  "fabricPixels": 26676,
+  "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+  "files": {
+    "layer": "assets/rabbit/R06-layer.png",
+    "mask": "assets/rabbit/R06-mask.png",
+    "preview": "assets/rabbit/R06-preview.png",
+    "thumb": "assets/rabbit/R06-thumb.png"
+  }
+}

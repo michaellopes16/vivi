@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R08",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 996735,
+  "changedPixels": 51841,
+  "fabricPixels": 28409,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R08-layer.png",
+    "mask": "assets/dragon/R08-mask.png",
+    "preview": "assets/dragon/R08-preview.png",
+    "thumb": "assets/dragon/R08-thumb.png"
+  }
+}

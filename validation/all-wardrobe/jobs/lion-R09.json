@@ -1,0 +1,29 @@
+{
+  "key": "lion-R09",
+  "species": "lion",
+  "name": "Sol",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 981446,
+  "changedPixels": 67130,
+  "fabricPixels": 67009,
+  "baseSha256": "12d43c66faf01b94be2e8ffc5aabc2022f03c876b6393a87f857438aaa6bf077",
+  "files": {
+    "layer": "assets/lion/R09-layer.png",
+    "mask": "assets/lion/R09-mask.png",
+    "preview": "assets/lion/R09-preview.png",
+    "thumb": "assets/lion/R09-thumb.png"
+  }
+}

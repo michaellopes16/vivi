@@ -1,0 +1,29 @@
+{
+  "key": "rabbit-R02",
+  "species": "rabbit",
+  "name": "Luna",
+  "outfit": "R02",
+  "outfitName": "Gola V",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C7734F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1020465,
+  "changedPixels": 28111,
+  "fabricPixels": 28003,
+  "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+  "files": {
+    "layer": "assets/rabbit/R02-layer.png",
+    "mask": "assets/rabbit/R02-mask.png",
+    "preview": "assets/rabbit/R02-preview.png",
+    "thumb": "assets/rabbit/R02-thumb.png"
+  }
+}

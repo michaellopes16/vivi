@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R01",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R01",
+  "outfitName": "Camiseta",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#8FA68D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 958306,
+  "changedPixels": 90270,
+  "fabricPixels": 90196,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R01-layer.png",
+    "mask": "assets/capybara/R01-mask.png",
+    "preview": "assets/capybara/R01-preview.png",
+    "thumb": "assets/capybara/R01-thumb.png"
+  }
+}

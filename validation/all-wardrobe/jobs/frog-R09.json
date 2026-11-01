@@ -1,0 +1,29 @@
+{
+  "key": "frog-R09",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 959833,
+  "changedPixels": 88743,
+  "fabricPixels": 88605,
+  "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+  "files": {
+    "layer": "assets/frog/R09-layer.png",
+    "mask": "assets/frog/R09-mask.png",
+    "preview": "assets/frog/R09-preview.png",
+    "thumb": "assets/frog/R09-thumb.png"
+  }
+}

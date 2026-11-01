@@ -1,0 +1,29 @@
+{
+  "key": "rabbit-R13",
+  "species": "rabbit",
+  "name": "Luna",
+  "outfit": "R13",
+  "outfitName": "Terno social",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#293E5C",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1009062,
+  "changedPixels": 39514,
+  "fabricPixels": 32831,
+  "baseSha256": "c572e3a8ae1193553a4f6b48e2e258a63d2a9ce7f525460eb20885216d11df5e",
+  "files": {
+    "layer": "assets/rabbit/R13-layer.png",
+    "mask": "assets/rabbit/R13-mask.png",
+    "preview": "assets/rabbit/R13-preview.png",
+    "thumb": "assets/rabbit/R13-thumb.png"
+  }
+}

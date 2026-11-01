@@ -1,0 +1,29 @@
+{
+  "key": "capybara-R11",
+  "species": "capybara",
+  "name": "Caju",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 938518,
+  "changedPixels": 110058,
+  "fabricPixels": 76051,
+  "baseSha256": "e58847f0ab75ed0772958bb8149213c1eed77e38cef48bcb570a6cc7afc164e8",
+  "files": {
+    "layer": "assets/capybara/R11-layer.png",
+    "mask": "assets/capybara/R11-mask.png",
+    "preview": "assets/capybara/R11-preview.png",
+    "thumb": "assets/capybara/R11-thumb.png"
+  }
+}

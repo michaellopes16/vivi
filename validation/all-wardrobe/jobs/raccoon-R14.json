@@ -1,0 +1,29 @@
+{
+  "key": "raccoon-R14",
+  "species": "raccoon",
+  "name": "Ravi",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 965934,
+  "changedPixels": 82642,
+  "fabricPixels": 54463,
+  "baseSha256": "891a7becb4bfefbd19b68ef1706eae5c81236c1bd1ddc2148f7a933c45c80b3c",
+  "files": {
+    "layer": "assets/raccoon/R14-layer.png",
+    "mask": "assets/raccoon/R14-mask.png",
+    "preview": "assets/raccoon/R14-preview.png",
+    "thumb": "assets/raccoon/R14-thumb.png"
+  }
+}

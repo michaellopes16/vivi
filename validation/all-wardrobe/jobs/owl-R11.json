@@ -1,0 +1,29 @@
+{
+  "key": "owl-R11",
+  "species": "owl",
+  "name": "Olívia",
+  "outfit": "R11",
+  "outfitName": "Blazer",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#397D7D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 986689,
+  "changedPixels": 61887,
+  "fabricPixels": 30977,
+  "baseSha256": "a32643c67029600e349854834380ad2dc37cb7535140cb89ce404e7c44644138",
+  "files": {
+    "layer": "assets/owl/R11-layer.png",
+    "mask": "assets/owl/R11-mask.png",
+    "preview": "assets/owl/R11-preview.png",
+    "thumb": "assets/owl/R11-thumb.png"
+  }
+}

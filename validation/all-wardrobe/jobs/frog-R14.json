@@ -1,0 +1,29 @@
+{
+  "key": "frog-R14",
+  "species": "frog",
+  "name": "Zeca",
+  "outfit": "R14",
+  "outfitName": "Jaqueta de couro",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#343C3F",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 965275,
+  "changedPixels": 83301,
+  "fabricPixels": 50924,
+  "baseSha256": "2a7bac80c7d193732220c0feeaf11078530dede5986292e0c49e27b6e6650eda",
+  "files": {
+    "layer": "assets/frog/R14-layer.png",
+    "mask": "assets/frog/R14-mask.png",
+    "preview": "assets/frog/R14-preview.png",
+    "thumb": "assets/frog/R14-thumb.png"
+  }
+}

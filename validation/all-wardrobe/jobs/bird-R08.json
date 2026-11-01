@@ -1,0 +1,29 @@
+{
+  "key": "bird-R08",
+  "species": "bird",
+  "name": "Pio",
+  "outfit": "R08",
+  "outfitName": "Moletom com capuz",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#244B43",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 982198,
+  "changedPixels": 66378,
+  "fabricPixels": 34003,
+  "baseSha256": "e7a13455e27b32a6d192914e6ec2cafb186dbde6d49ea4f6167718f8dc2fe5ad",
+  "files": {
+    "layer": "assets/bird/R08-layer.png",
+    "mask": "assets/bird/R08-mask.png",
+    "preview": "assets/bird/R08-preview.png",
+    "thumb": "assets/bird/R08-thumb.png"
+  }
+}

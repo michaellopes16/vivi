@@ -1,0 +1,29 @@
+{
+  "key": "otter-R06",
+  "species": "otter",
+  "name": "Otto",
+  "outfit": "R06",
+  "outfitName": "Jaqueta jeans",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 957955,
+  "changedPixels": 90621,
+  "fabricPixels": 57619,
+  "baseSha256": "0078295ecedf85c967ba6740b482d319386b0a025258f1cc7068fa44fb25d2e2",
+  "files": {
+    "layer": "assets/otter/R06-layer.png",
+    "mask": "assets/otter/R06-mask.png",
+    "preview": "assets/otter/R06-preview.png",
+    "thumb": "assets/otter/R06-thumb.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R09",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 994716,
+  "changedPixels": 53860,
+  "fabricPixels": 53858,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R09-layer.png",
+    "mask": "assets/dragon/R09-mask.png",
+    "preview": "assets/dragon/R09-preview.png",
+    "thumb": "assets/dragon/R09-thumb.png"
+  }
+}

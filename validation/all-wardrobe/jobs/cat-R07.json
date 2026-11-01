@@ -1,0 +1,24 @@
+{
+  "key": "cat-R07",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R07",
+  "outfitName": "Casaco casual",
+  "status": "existing-companion-first-fit",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "casaco",
+  "defaultColor": "#244B43",
+  "files": {
+    "layer": "assets/cat/R07-layer.png",
+    "mask": "assets/cat/R07-mask.png",
+    "preview": "assets/cat/R07-preview.png",
+    "thumb": "assets/cat/R07-thumb.png"
+  }
+}

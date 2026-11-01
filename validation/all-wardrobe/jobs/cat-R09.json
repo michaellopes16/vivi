@@ -1,0 +1,29 @@
+{
+  "key": "cat-R09",
+  "species": "cat",
+  "name": "Nino",
+  "outfit": "R09",
+  "outfitName": "Moletom amplo",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#AC91BD",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 982124,
+  "changedPixels": 66452,
+  "fabricPixels": 66275,
+  "baseSha256": "c60ed7885e79e5661f4c869f0d105ff0aa06afb60f652c274ab752b5455265d7",
+  "files": {
+    "layer": "assets/cat/R09-layer.png",
+    "mask": "assets/cat/R09-mask.png",
+    "preview": "assets/cat/R09-preview.png",
+    "thumb": "assets/cat/R09-thumb.png"
+  }
+}

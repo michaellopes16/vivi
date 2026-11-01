@@ -1,0 +1,29 @@
+{
+  "key": "dragon-R10",
+  "species": "dragon",
+  "name": "Íris",
+  "outfit": "R10",
+  "outfitName": "Cardigã",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#C09B54",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-sem-mangas-para-anatomia",
+  "unchangedPixelsOutsideLayer": 1000161,
+  "changedPixels": 48415,
+  "fabricPixels": 29060,
+  "baseSha256": "1eb41cfc3847976516ec24c0ce3d49515e9279bd9833d0485b1aa211b36eb233",
+  "files": {
+    "layer": "assets/dragon/R10-layer.png",
+    "mask": "assets/dragon/R10-mask.png",
+    "preview": "assets/dragon/R10-preview.png",
+    "thumb": "assets/dragon/R10-thumb.png"
+  }
+}

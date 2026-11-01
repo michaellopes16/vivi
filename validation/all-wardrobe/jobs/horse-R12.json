@@ -1,0 +1,29 @@
+{
+  "key": "horse-R12",
+  "species": "horse",
+  "name": "Gael",
+  "outfit": "R12",
+  "outfitName": "Regata",
+  "status": "draft-ready-for-visual-review",
+  "processingRevision": 2,
+  "defaultColor": "#56748D",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "variant": "corte-com-mangas-quando-aplicavel",
+  "unchangedPixelsOutsideLayer": 1008574,
+  "changedPixels": 40002,
+  "fabricPixels": 39992,
+  "baseSha256": "6fa7cef9fbe42dd3d027a81662d3f7eba3217c9897ce7ba14650535304a938a5",
+  "files": {
+    "layer": "assets/horse/R12-layer.png",
+    "mask": "assets/horse/R12-mask.png",
+    "preview": "assets/horse/R12-preview.png",
+    "thumb": "assets/horse/R12-thumb.png"
+  }
+}
