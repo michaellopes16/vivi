@@ -1,0 +1,203 @@
+{
+  "scope": "Vivi antes das outras espécies",
+  "base": "../vivi-fit-v1/vivi-base-1024.png",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "rule": "Nenhuma peça é aprovada automaticamente a partir de uma geração; preservar base original na composição final.",
+  "items": [
+    {
+      "id": "R01",
+      "name": "Camiseta",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R02",
+      "name": "Gola V",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R03",
+      "name": "Listrada",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R04",
+      "name": "Polo",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R05",
+      "name": "Camisa",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R06",
+      "name": "Jaqueta jeans",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R07",
+      "name": "Jaqueta de zíper",
+      "status": "fitted-approved",
+      "species": "fox"
+    },
+    {
+      "id": "R08",
+      "name": "Moletom com capuz",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R09",
+      "name": "Moletom amplo",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R10",
+      "name": "Cardigã",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R11",
+      "name": "Blazer",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R12",
+      "name": "Regata",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R13",
+      "name": "Terno social",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "R14",
+      "name": "Jaqueta de couro",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A01",
+      "name": "Óculos redondos",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A02",
+      "name": "Óculos retangulares",
+      "status": "fitted-approved",
+      "species": "fox"
+    },
+    {
+      "id": "A03",
+      "name": "Óculos ovais",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A04",
+      "name": "Óculos escuros",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A05",
+      "name": "Óculos gatinho",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A06",
+      "name": "Óculos quadrados",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A07",
+      "name": "Boné",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A08",
+      "name": "Gorro",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A09",
+      "name": "Bucket",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A10",
+      "name": "Boina",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A11",
+      "name": "Chapéu de palha",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A12",
+      "name": "Viseira",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A13",
+      "name": "Bandana verde",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A14",
+      "name": "Bandana terracota",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A15",
+      "name": "Cachecol",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A16",
+      "name": "Lenço",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A17",
+      "name": "Gravata",
+      "status": "pending",
+      "species": "fox"
+    },
+    {
+      "id": "A18",
+      "name": "Gravata borboleta",
+      "status": "pending",
+      "species": "fox"
+    }
+  ]
+}

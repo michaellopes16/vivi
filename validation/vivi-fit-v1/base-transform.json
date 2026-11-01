@@ -1,0 +1,16 @@
+{
+  "source": "outputs/viva/assets/avatar/originals/fox.png",
+  "canvas": {
+    "width": 1024,
+    "height": 1024
+  },
+  "transform": {
+    "x": 188,
+    "y": 64,
+    "scale": 3,
+    "width": 648,
+    "height": 897
+  },
+  "status": "proposed-position-awaiting-approval",
+  "immutableSource": true
+}

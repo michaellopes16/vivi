@@ -1,0 +1,95 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "species": "fox",
+  "method": "Observação visual da base real em 1024; marcações iniciais, ainda não aprovadas",
+  "eyes": {
+    "left": [
+      555,
+      359
+    ],
+    "right": [
+      698,
+      357
+    ],
+    "bridge": [
+      632,
+      357
+    ]
+  },
+  "headTop": [
+    580,
+    220
+  ],
+  "ears": {
+    "leftBounds": [
+      385,
+      87,
+      565,
+      319
+    ],
+    "rightBounds": [
+      644,
+      102,
+      777,
+      315
+    ]
+  },
+  "neck": [
+    598,
+    486
+  ],
+  "shoulders": {
+    "left": [
+      511,
+      499
+    ],
+    "right": [
+      662,
+      500
+    ]
+  },
+  "wrists": {
+    "left": [
+      442,
+      702
+    ],
+    "right": [
+      730,
+      695
+    ]
+  },
+  "waist": [
+    601,
+    760
+  ],
+  "torsoPolygon": [
+    [
+      540,
+      477
+    ],
+    [
+      650,
+      482
+    ],
+    [
+      695,
+      665
+    ],
+    [
+      679,
+      771
+    ],
+    [
+      564,
+      787
+    ],
+    [
+      498,
+      644
+    ]
+  ],
+  "status": "proposed-not-production"
+}

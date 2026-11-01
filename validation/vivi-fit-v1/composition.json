@@ -1,0 +1,32 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "layerOrder": [
+    "vivi-base-1024",
+    "shirt-front",
+    "coat-front",
+    "paws-front",
+    "glasses-front"
+  ],
+  "status": "approved-integrated-fox-R07-A02",
+  "unchangedPixelsOutsideLayers": 966660,
+  "sha256": {
+    "vivi-base-1024": "3fe20167175897c14e53979638ec985ce4702e91d034159ac65fe0842eb641c8",
+    "shirt-front": "26fc500b47e8d2e52e0906f3b939eaba04cfc644770553ac8b9718e35f2e13fc",
+    "coat-front": "4a47e92bf756598e9c7e85f49b2796e068364ae46bffbb870039d1b9f2fe66a0",
+    "paws-front": "9521f1e12cd1df5005d78ec45902d27c8ebe040a782bfc6c4597707a2555febb",
+    "glasses-front": "f0907b8be5281a08db49395b9cbd01e6a5c2da8752fa4ebefbeb90dcb28b3cbe"
+  },
+  "approvals": {
+    "coat": true,
+    "basePosition": true,
+    "glasses": true,
+    "combinedLayers": true
+  }
+}
