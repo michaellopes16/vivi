@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict');
+const {adapt}=require('./lib/netlify-adapter.cjs');
+(async()=>{
+  let seen;
+  const handler=adapt(async(req,res)=>{seen=req;res.setHeader('Cache-Control','no-store');res.status(201).json({ok:true})});
+  const raw='https://vivi.example/api/admob-ssv?custom_data=a%2Bb&signature=A%2FB%3D&key_id=1';
+  const response=await handler({httpMethod:'GET',rawUrl:raw,headers:{Authorization:'Bearer example'}});
+  assert.equal(seen.url,raw.slice('https://vivi.example'.length));
+  assert.equal(seen.headers.authorization,'Bearer example');
+  assert.equal(response.statusCode,201);
+  assert.equal(response.headers['Cache-Control'],'no-store');
+  assert.deepEqual(JSON.parse(response.body),{ok:true});
+  await handler({httpMethod:'POST',path:'/api/game',body:Buffer.from('{"action":"sync"}').toString('base64'),isBase64Encoded:true});
+  assert.equal(seen.body.action,'sync');
+  assert.equal((await handler({body:'invalid'})).statusCode,400);
+  assert.equal((await handler({body:'x'.repeat(65537)})).statusCode,413);
+  const api=require('./api/game.js');
+  assert.equal(typeof api._test.settle,'function');
+  assert.equal(typeof require('./netlify/functions/game.cjs').handler,'function');
+  assert.equal(typeof require('./netlify/functions/admob-ssv.cjs').handler,'function');
+  console.log('Netlify: raw signed query, auth, JSON/base64, limits and entrypoints passed.');
+})().catch(error=>{console.error(error);process.exitCode=1});

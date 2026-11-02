@@ -3,6 +3,7 @@ dist/
 .expo/
 .sites-runtime/
 .vercel/
+.netlify/
 *.tar.gz
 .env*
 !.env.example
