@@ -103,10 +103,10 @@ Os vídeos são voluntários: Recompensas, após a comemoração (oferta aparece
 Configuração de produção:
 
 1. Em cada um dos três blocos premiados no AdMob, configure recompensa **10**, item **Diamantes** (exatamente assim).
-2. Configure e verifique SSV nos três blocos: `https://viva-rouge-delta.vercel.app/api/admob-ssv`. O SDK envia `user_id` e `custom_data` com uma sessão aleatória emitida pelo servidor. Não preencher esses valores manualmente.
+2. Configure e verifique SSV nos três blocos: `https://vivi-rotina.netlify.app/api/admob-ssv`. O SDK envia `user_id` e `custom_data` com uma sessão aleatória emitida pelo servidor. Não preencher esses valores manualmente.
 3. Configure mensagens de privacidade no painel AdMob. O app usa UMP antes de inicializar anúncios, pede anúncios não personalizados e oferece Perfil → Privacidade dos anúncios. `delayAppMeasurementInit` está habilitado.
-4. O APK padrão usa **anúncios de teste oficiais e não credita diamantes**. Para ativar depois de validar no aparelho, gere outro build com `EXPO_PUBLIC_ADMOB_LIVE=true` e habilite `ADMOB_REWARDS_ENABLED=true` apenas no servidor Vercel. O binário não muda de modo remotamente.
-5. Complete a revisão/vinculação à Play e os requisitos app-ads.txt/privacidade da sua conta AdMob. A monetização comercial da hospedagem exige um plano permitido pela Vercel.
+4. O APK padrão usa **anúncios de teste oficiais e não credita diamantes**. Para ativar depois de validar no aparelho, gere outro build com `EXPO_PUBLIC_ADMOB_LIVE=true` e habilite `ADMOB_REWARDS_ENABLED=true` apenas no servidor Netlify. O binário não muda de modo remotamente.
+5. Complete a revisão/vinculação à Play e os requisitos app-ads.txt/privacidade da sua conta AdMob. A hospedagem atual usa o plano Free da Netlify, permitido para uso comercial e sujeito às cotas do provedor.
 
 Recompensas reais: 10 diamantes, até 3 por dia por conta, somando as três telas, com virada de São Paulo. Callback SSV verifica ECDSA/SHA256 nas chaves públicas do Google (cache 1h), unidade/valor/item, sessão com validade de 1h, conta ativa, transação inédita e contador transacional. Crédito é feito no estado privado com nova revisão, sem XP ou dia de ofensiva. Repetições não geram crédito. O app aguarda sincronização antes de oferecer vídeo; callback pode chegar após fechar o vídeo. A galeria de pódios é independente de anúncios.
 
@@ -114,7 +114,7 @@ Testes `ad-checks.cjs`: assinatura válida/adulterada, chave desconhecida, parâ
 
 ## Correção 1.5.1 — consentimento e comemoração
 
-O retorno “Publisher misconfiguration / no form(s) configured” indica falta da mensagem de privacidade associada ao App ID no AdMob. Publicar em Privacidade e mensagens → Regulamentos europeus/GDPR → Criar mensagem → selecionar Vivi → política https://viva-rouge-delta.vercel.app/privacidade.html → publicar. Esse formulário é independente do SSV. O app não contorna consentimento: se a atualização falhar, só inicializa anúncios quando UMP ainda informa canRequestAds=true; caso contrário, informa indisponibilidade em português. Testes cobrem as quatro combinações de falha/estado de permissão anterior.
+O retorno “Publisher misconfiguration / no form(s) configured” indica falta da mensagem de privacidade associada ao App ID no AdMob. Publicar em Privacidade e mensagens → Regulamentos europeus/GDPR → Criar mensagem → selecionar Vivi → política https://vivi-rotina.netlify.app/privacidade.html → publicar. Esse formulário é independente do SSV. O app não contorna consentimento: se a atualização falhar, só inicializa anúncios quando UMP ainda informa canRequestAds=true; caso contrário, informa indisponibilidade em português. Testes cobrem as quatro combinações de falha/estado de permissão anterior.
 
 A comemoração respeita insets superior/inferior, tem altura máxima e rolagem interna, com mascote menor para evitar corte em telas baixas. O modo de anúncios permanece de teste, sem diamantes. Exibição de banner/vídeo ainda depende do formulário e da validação em aparelho.
 
@@ -130,4 +130,11 @@ Os sons de notificação estão em assets/sounds e são empacotados pelo plugin 
 
 O servidor escolhe o canal com som apenas para tokens registrados com soundVersion=1; versões antigas continuam recebendo o canal anterior. Fotos e informações da rotina não são enviadas ao serviço de áudio. Testes verificam os quatro WAVs, formato, duração, amplitude e finais sem corte.
 
-Anúncios: o retorno JavascriptEngine persistiu também nos dados móveis. Não há correção de carregamento confirmada. O manifesto não usa sharedUserId nem processo privilegiado e tem INTERNET/ACCESS_NETWORK_STATE. O diagnóstico de teste agora inclui Android/API e provedor/versão WebView, consultados localmente sem upload automático. Motor Hermes do React Native permanece inalterado. Atualizar/verificar WebView/Chrome e conferir o diagnóstico no aparelho são os próximos testes.
+Diagnóstico anterior: o retorno JavascriptEngine persistiu também nos dados móveis, mas depois foi isolado ao DNS privado personalizado do aparelho. O usuário confirmou a exibição do anúncio após mudar esse DNS. O manifesto não usa sharedUserId nem processo privilegiado e tem INTERNET/ACCESS_NETWORK_STATE. O diagnóstico de teste agora inclui Android/API e provedor/versão WebView, consultados localmente sem upload automático. Motor Hermes do React Native permanece inalterado. O teste de anúncio passou no aparelho após o ajuste de DNS; não foi necessário trocar o motor JavaScript do app.
+
+
+## Versão 1.6.1 — migração gratuita
+
+Web e servidor em https://vivi-rotina.netlify.app, com Auth/Firestore/FCM no Firebase existente. O APK usa essa API por padrão, mantendo override EXPO_PUBLIC_GAME_API_URL. Perfil, convites e política apontam para o novo endereço. Contas e dados não foram migrados para outro banco.
+
+Testes reais do endpoint passaram com duas contas temporárias removidas ao final: autenticação, participação idempotente, cutucada/intervalo, pódio e resgate sem crédito duplicado. O endpoint SSV rejeita requisições sem assinatura; abrir a URL no navegador retorna 400 por esse motivo. Os três blocos premiados precisam ser reverificados no painel AdMob com o novo endereço. Anúncios reais permanecem desativados até essa verificação. APKs antigos e links externos precisam ser atualizados antes de remover a Vercel.

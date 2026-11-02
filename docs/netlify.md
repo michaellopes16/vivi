@@ -1,7 +1,9 @@
 # Hospedagem gratuita na Netlify
 
-Migração preparada, ainda não publicada. O endereço atual e os APKs existentes
-continuam usando a Vercel até a validação do novo servidor.
+Web e APIs publicadas em https://vivi-rotina.netlify.app na branch
+`feature/netlify-free-hosting`. Firebase Auth já autoriza esse domínio.
+O APK 1.6.1 usa o novo servidor por padrão; versões antigas continuam apontando
+para a Vercel e precisam ser atualizadas antes de desativar o serviço legado.
 
 ## Estrutura
 
@@ -16,12 +18,17 @@ continuam usando a Vercel até a validação do novo servidor.
 ## Configuração privada no painel
 
 Selecionar o plano **Free**, sem contratar recargas ou complementos pagos.
-Cadastrar apenas no ambiente das funções:
+Cadastrar no painel, sem prefixos públicos de cliente:
 
 - `FIREBASE_SERVER_CREDENTIAL`: credencial JSON da conta de serviço dedicada.
   Nunca colocar em Git, `public`, `dist` ou variável `EXPO_PUBLIC_*`.
 - `ADMOB_REWARDS_ENABLED=false` durante a validação inicial.
 - `CRON_SECRET`: segredo para proteger a rota legada de apuração HTTP.
+
+O plano Free não permite selecionar escopos granulares nem o recurso de
+segredos somente graváveis nesta conta. Usamos variáveis padrão do projeto,
+no contexto production. Elas também chegam ao build; o código cliente não lê
+essas chaves nem usa prefixo EXPO_PUBLIC para elas. Não incluir valores nos logs.
 
 A função agendada não recebe esse segredo por URL: chama a rotina internamente.
 Usar dependências Node 22 e o arquivo de lock do projeto.
@@ -51,3 +58,7 @@ Referências: https://www.netlify.com/pricing/ e
 https://docs.netlify.com/build/functions/scheduled-functions/.
 
 Teste local da adaptação: `node netlify-checks.cjs`, com dependências instaladas.
+Integração real no novo endpoint: autenticação inválida bloqueada, adesão
+idempotente, cutucada com amizade mútua e intervalo, pódio e resgate sem duplicar
+diamantes. Duas contas temporárias foram removidas ao final. Push para um aparelho
+e Google Sign-In interativo ainda exigem validação no cliente.
