@@ -2,7 +2,7 @@
 
 Web e APIs publicadas em https://vivi-rotina.netlify.app na branch
 `feature/netlify-free-hosting`. Firebase Auth já autoriza esse domínio.
-O APK 1.6.1 usa o novo servidor por padrão; versões antigas continuam apontando
+Os APKs 1.6.1 (teste) e 1.6.2 (anúncios reais) usam o novo servidor por padrão; versões antigas continuam apontando
 para a Vercel e precisam ser atualizadas antes de desativar o serviço legado.
 
 ## Estrutura
@@ -62,3 +62,5 @@ Integração real no novo endpoint: autenticação inválida bloqueada, adesão
 idempotente, cutucada com amizade mútua e intervalo, pódio e resgate sem duplicar
 diamantes. Duas contas temporárias foram removidas ao final. Push para um aparelho
 e Google Sign-In interativo ainda exigem validação no cliente.
+
+Em 02/11/2026, o usuário confirmou a verificação dos três SSVs no domínio definitivo e a política do consentimento. ADMOB_REWARDS_ENABLED=true somente em production; outros contextos permanecem false. O APK 1.6.1 usa TestIds e não credita diamantes; 1.6.2 usa as unidades reais. O servidor só confirma crédito após callback assinado, nunca pelo evento local do SDK.

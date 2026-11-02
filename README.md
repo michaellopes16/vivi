@@ -1,6 +1,6 @@
 # Vivi — um dia de cada vez
 
-React Native + Expo para hábitos e ofensivas. Web em Vercel; Firebase Authentication e Firestore Standard em São Paulo para contas e dados privados.
+React Native + Expo para hábitos e ofensivas. Web e servidor na Netlify Free; Firebase Authentication e Firestore Standard em São Paulo para contas e dados privados.
 
 ## Executar
 
@@ -84,7 +84,7 @@ O editor inclui os 16 personagens originais, cores, sete expressões, roupas, ac
 
 Desafios oficiais são opcionais, com seis temas em rotação toda segunda-feira, à meia-noite de São Paulo. Cada dia de rotina completa vale 100 XP; bloqueios não somam XP. Só contam dias completos a partir da adesão. Para o pódio oficial é necessário atingir a meta mínima da edição. Empates são resolvidos pelo UID em ordem alfabética. Liga semanal: 100/60/30 diamantes. Desafio oficial: 180/110/60. Desafios de usuários: 100/60/30. Pódios recebem uma insígnia identificada por edição e posição, além de incrementar os contadores do perfil. Créditos são resgatados na galeria após sincronização; transações impedem recebimento duplicado. Atividades são autodeclaradas: isto não constitui um sistema antitrapaça.
 
-O endpoint Vercel `api/game.js` verifica o token Firebase e usa Firebase Admin. Configure `FIREBASE_SERVER_CREDENTIAL` e `CRON_SECRET` como variáveis criptografadas do servidor, nunca `EXPO_PUBLIC_*`. A conta de serviço necessita Datastore User e Firebase Cloud Messaging Admin; habilite a API FCM. O cron diário de 06:10 UTC apura edições encerradas; abrir a galeria também solicita apuração. Novos temas não dependem de manutenção manual. Regras Firestore bloqueiam escrita direta em competições, prêmios e tokens. Exclusão de conta remove os registros privados de prêmios, push e participações.
+O handler `api/game.js`, publicado pela função Netlify `game`, verifica o token Firebase e usa Firebase Admin. Configure `FIREBASE_SERVER_CREDENTIAL` e `CRON_SECRET` como variáveis criptografadas do servidor, nunca `EXPO_PUBLIC_*`. A conta de serviço necessita Datastore User e Firebase Cloud Messaging Admin; habilite a API FCM. O cron diário de 06:10 UTC apura edições encerradas; abrir a galeria também solicita apuração. Novos temas não dependem de manutenção manual. Regras Firestore bloqueiam escrita direta em competições, prêmios e tokens. Exclusão de conta remove os registros privados de prêmios, push e participações.
 
 Android: compile e reinstale o APK para receber os novos receivers, ícone de notificação e ações. Ative as notificações no perfil e permita a autorização do Android 13+. A notificação fixa mostra a próxima atividade, permite +1/Concluir e fica disponível após a conclusão até fechar. Checks feitos com o app fechado ficam em uma fila local e são reconciliados ao abrir, sem duplicação. Android 14+ permite ao usuário dispensar inclusive algumas notificações contínuas. Restrições de bateria e encerramento forçado podem atrasar lembretes. Cutucadas exigem seguidores mútuos, permissão do destinatário e intervalo de seis horas; o envio FCM usa tokens privados e exibe a animação no app.
 
@@ -138,3 +138,11 @@ Diagnóstico anterior: o retorno JavascriptEngine persistiu também nos dados m�
 Web e servidor em https://vivi-rotina.netlify.app, com Auth/Firestore/FCM no Firebase existente. O APK usa essa API por padrão, mantendo override EXPO_PUBLIC_GAME_API_URL. Perfil, convites e política apontam para o novo endereço. Contas e dados não foram migrados para outro banco.
 
 Testes reais do endpoint passaram com duas contas temporárias removidas ao final: autenticação, participação idempotente, cutucada/intervalo, pódio e resgate sem crédito duplicado. O endpoint SSV rejeita requisições sem assinatura; abrir a URL no navegador retorna 400 por esse motivo. Os três blocos premiados precisam ser reverificados no painel AdMob com o novo endereço. Anúncios reais permanecem desativados até essa verificação. APKs antigos e links externos precisam ser atualizados antes de remover a Vercel.
+
+APK de teste 1.6.1: Android arm64, versionCode 16, anúncios oficiais de teste. Empacotamento Gradle `:app:packageRelease -x :app:lintVitalRelease` com as dependências em cache. O relatório final de lint não foi executado nesta geração devido à limitação de escrita já identificada no Windows; não equivale à validação completa exigida para a loja. Assinatura e versão do APK devem ser verificadas antes da instalação.
+
+## Versão 1.6.2 — AdMob no novo servidor
+
+Usuário confirmou os três SSVs e a política no domínio definitivo em 02/11/2026. Produção habilita sessões de anúncios reais; previews e desenvolvimento permanecem desativados. Perfil EAS production define EXPO_PUBLIC_ADMOB_LIVE=true e a API Netlify; preview usa anúncios de teste. Limite: 3 vídeos recompensados por dia/conta, 10 diamantes cada, somente após assinatura Google e transação idempotente. Banner fica no final do ranking.
+
+APK arm64 1.6.2 (versionCode 17) compilado com as unidades reais; o arquivo local 1.6.1 permanece para testes oficiais sem créditos. A instalação e a entrega de push dependem do aparelho conectado. Verificar assinatura e manifesto após a geração; esta geração também omite o relatório final lintVitalRelease, conforme a limitação de Windows descrita acima.
