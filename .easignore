@@ -16,3 +16,6 @@ service-account*.json
 credentials.json
 *.tar.gz
 # Public google-services.json is intentionally included in EAS uploads.
+
+.netlify/
+validation/

@@ -1,6 +1,6 @@
 # Material para a Google Play — 03/11/2026
 
-Conta Play: pessoal, michaellb17@gmail.com. Público principal informado: adultos de 20 a 45 anos; selecionar a opção adulta exibida no Play Console (18 anos ou mais). Não adicionar grupos infantis sem adaptar o produto às regras aplicáveis. A classificação IARC é independente do público-alvo. Data de criação da conta ainda não confirmada.
+Conta Play: pessoal, michaellb17@gmail.com. Público principal informado: adultos de 20 a 45 anos; selecionar a opção adulta exibida no Play Console (18 anos ou mais). Não adicionar grupos infantis sem adaptar o produto às regras aplicáveis. A classificação IARC é independente do público-alvo. O responsável confirmou que a conta já existia antes de 13/11/2023; o requisito específico de 12 testadores por 14 dias para contas pessoais novas não se aplica. Conferir eventuais pendências próprias no Play Console.
 
 ## Dados da ficha
 
@@ -19,8 +19,9 @@ desafios e recompensas. Não usar pranchas de aprovação como screenshots.
 
 ## Acesso dos avaliadores
 
-Criar uma conta dedicada por e-mail/senha, sem acesso administrativo, com
-rotina simples para avaliação. Guardar a senha fora do Git e informá-la
+Conta dedicada criada e login validado: michaellb17+vivi-review@gmail.com,
+sem acesso administrativo e sem dados de outros usuários. A introdução inicial
+continua disponível para avaliação. Senha guardada fora do Git; informá-la
 somente em App content → App access no Play Console.
 
 Instruções propostas: entrar por e-mail/senha na primeira tela; concluir a
@@ -92,3 +93,13 @@ sincronizar offline/online e exclusão da conta. Usar anúncios de teste nos
 testes automatizados. Não automatizar visualizações de anúncios reais.
 
 Fonte: https://support.google.com/googleplay/android-developer/answer/14151465
+
+## Validação técnica desta preparação
+
+As 15 bibliotecas arm64 compiladas passaram na inspeção ELF de alinhamento mínimo 16 KB. Certificados de upload SHA-1 e SHA-256 cadastrados no Firebase. Login da conta de avaliação testado pela API. A chave e a senha estão fora do repositório.
+
+O lintVitalAnalyzeRelease executou, mas lintVitalReportRelease falhou na consulta de escrita do Java no Windows. A pasta foi liberada explicitamente e a gravação direta foi testada; Java ainda retorna canWrite=false. O AAB candidato omite somente a emissão final desse relatório. Não declarar lint completo aprovado. Antes de produção, executar o fluxo completo em ambiente que permita a escrita, validar o AAB instalado pela Play e obter capturas reais. O bundle desta preparação é arm64-v8a; não cobre aparelhos somente 32 bits nem emuladores x86.
+
+## AAB candidato gerado
+
+Arquivo: vivi-1.6.2-candidato.aab. Pacote com.viva.rotina, versionName 1.6.2, versionCode 17, minSdk 24 e targetSdk 36; ABI arm64-v8a. SHA-256 do arquivo: 746F0605BA2157FC1038FF82025465B1E31B151EF9DCD002768F89839E962FE5. bundletool validate passou; config declara PAGE_ALIGNMENT_16K; jarsigner verificou a assinatura. A emissão do relatório lintVitalReportRelease foi omitida pela restrição documentada; a análise executou. Não houve submissão ao Play Console nem instalação dessa assinatura pela loja.
