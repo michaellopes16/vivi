@@ -1,6 +1,6 @@
 # Publicar o Vivi na Google Play
 
-Guia preparado em 31/10/2026. A publicação web na Vercel não gera o aplicativo Android: para a loja, gere um **Android App Bundle assinado (`.aab`)**. O perfil `preview` gera um `.apk` apenas para instalar e testar. Este guia não afirma que um AAB já foi compilado ou aprovado pela Google Play.
+Guia revisado em 03/11/2026. A publicação web na Netlify não gera o aplicativo Android: para a loja, gere um **Android App Bundle assinado (`.aab`)**. O perfil `preview` gera um `.apk` apenas para instalar e testar. Este guia não afirma que um AAB já foi compilado ou aprovado pela Google Play.
 
 ## 1. Arquivos do projeto
 
@@ -147,7 +147,7 @@ O arquivo `.easignore` inclui o `google-services.json` no upload nativo, embora 
 
 ## Responsável, política e exclusão
 
-Responsável: Michael Lopes Bastos. Suporte público: onerdnordestino@gmail.com. Política web: https://viva-rouge-delta.vercel.app/privacidade.html. Exclusão de conta: https://viva-rouge-delta.vercel.app/excluir-conta.html. O fluxo autenticado está no Perfil; exige confirmação de acesso e bloqueia recriação por outro dispositivo. Declare esses comportamentos na ficha e valide novamente o formulário Segurança dos dados antes de enviar.
+Responsável: Michael Lopes Bastos. Suporte público: onerdnordestino@gmail.com. Política web: https://vivi-rotina.netlify.app/privacidade.html. Exclusão de conta: https://vivi-rotina.netlify.app/excluir-conta.html. O fluxo autenticado está no Perfil; exige confirmação de acesso e bloqueia recriação por outro dispositivo. Declare esses comportamentos na ficha e valide novamente o formulário Segurança dos dados antes de enviar.
 
 ## Validação específica do APK
 
@@ -157,7 +157,7 @@ Teste no Android: quatro humores no launcher, apenas um ícone visível, próxim
 
 ## Atualização nativa 1.4.0
 
-`versionCode` 10. Reinstale o APK para disponibilizar o receiver corrigido, a ação +1/Concluir e o ícone monocromático de notificações. Ative as notificações no perfil; o Android 13+ precisa autorizar `POST_NOTIFICATIONS`. Configure `google-services.json` para o pacote `com.viva.rotina`; notificações de amigos usam FCM direto pelo servidor Vercel. As credenciais administrativas nunca entram no APK. Entrega push e ações com o app fechado precisam de verificação física antes da loja. O Android pode permitir dispensa de notificações contínuas e atrasar alarmes sob restrição de bateria.
+`versionCode` 10. Reinstale o APK para disponibilizar o receiver corrigido, a ação +1/Concluir e o ícone monocromático de notificações. Ative as notificações no perfil; o Android 13+ precisa autorizar `POST_NOTIFICATIONS`. Configure `google-services.json` para o pacote `com.viva.rotina`; notificações de amigos usam FCM direto pelo servidor Netlify. As credenciais administrativas nunca entram no APK. Entrega push e ações com o app fechado precisam de verificação física antes da loja. O Android pode permitir dispensa de notificações contínuas e atrasar alarmes sob restrição de bateria.
 
 A versão web 1.4.0 está publicada. Isso não publica o APK na Google Play nem valida assinatura de produção. Continue usando AAB assinado e execute os testes fechados exigidos pela sua conta Play.
 
@@ -171,13 +171,13 @@ APK de teste 1.4.1 gerado em 01/11/2026, pacote com.viva.rotina, versionCode 11,
 
 ## Anúncios Android (1.5.0, versionCode 12)
 
-Novo SDK nativo requer reinstalar o APK. O modo padrão usa blocos oficiais de teste e não credita diamantes. Os quatro IDs reais estão preparados, mas sua utilização requer gerar outro build com EXPO_PUBLIC_ADMOB_LIVE=true, após verificar SSV, mensagens de consentimento e o fluxo em aparelho. No servidor, habilitar ADMOB_REWARDS_ENABLED=true somente após configurar os três blocos premiados com quantidade 10 e item Diamantes. Callback: https://viva-rouge-delta.vercel.app/api/admob-ssv . No teste de verificação do painel, deixar custom_data vazio: assinatura válida é confirmada sem crédito, enquanto o app real envia sessão autenticada.
+Novo SDK nativo requer reinstalar o APK. O modo padrão usa blocos oficiais de teste e não credita diamantes. Os quatro IDs reais estão preparados, mas sua utilização requer gerar outro build com EXPO_PUBLIC_ADMOB_LIVE=true, após verificar SSV, mensagens de consentimento e o fluxo em aparelho. No servidor, habilitar ADMOB_REWARDS_ENABLED=true somente após configurar os três blocos premiados com quantidade 10 e item Diamantes. Callback: https://vivi-rotina.netlify.app/api/admob-ssv . No teste de verificação do painel, deixar custom_data vazio: assinatura válida é confirmada sem crédito, enquanto o app real envia sessão autenticada.
 
 Atualizar a declaração “Contém anúncios” e a seção Segurança dos dados da Google Play conforme os dados tratados pelo SDK AdMob. Configure app-ads.txt no site de desenvolvedor informado na ficha da loja, com a linha fornecida pelo AdMob. A privacidade foi atualizada e há controle UMP no perfil. iOS requer App ID próprio antes de qualquer build; não reutilizar o Android. A web não utiliza o SDK Android.
 
 O empacotamento de teste mantém a limitação do relatório final de lint documentada acima; testes em aparelho e aprovação da Play/AdMob não foram substituídos por compilação.
 
-Arquivo app-ads.txt preparado em https://viva-rouge-delta.vercel.app/app-ads.txt com o publisher ID informado. Use https://viva-rouge-delta.vercel.app como site do desenvolvedor na ficha da loja (ou publique a mesma linha no domínio escolhido). O Google precisa rastrear e reconhecer o vínculo; apenas hospedar o arquivo não significa verificação concluída.
+Arquivo app-ads.txt preparado em https://vivi-rotina.netlify.app/app-ads.txt com o publisher ID informado. Use https://vivi-rotina.netlify.app como site do desenvolvedor na ficha da loja (ou publique a mesma linha no domínio escolhido). O Google precisa rastrear e reconhecer o vínculo; apenas hospedar o arquivo não significa verificação concluída.
 
 ## APK de diagnóstico 1.5.2
 
@@ -188,3 +188,9 @@ Pacote Android gerado com sucesso, versionCode 14, mantendo anúncios de teste. 
 Os quatro WAVs iniciais foram empacotados em res/raw por expo-notifications. Reinstalar o APK para habilitar sons e canais novos. Mantenha o volume de notificações audível e os canais permitidos no Android para testar; o lembrete fixo continua silencioso. Na versão atual, ative lembretes no perfil para ouvir a confirmação Passinho, programe uma atividade para ouvir Boa hora e receba uma cutucada de uma conta amiga para ouvir Cutucada. Complete uma rotina para ouvir Chama acesa. Silencioso, vibrar, Não Perturbe e as escolhas dos canais prevalecem.
 
 Diagnóstico de anúncios: o aparelho reportou internal-error / Unable to obtain a JavascriptEngine mesmo em outra conexão. O próximo diagnóstico adiciona a versão do Android e o provedor/versão WebView, sem envio automático. A entrega de anúncios permanece em validação e o modo de teste não concede diamantes. O manifesto não usa sharedUserId nem processo privilegiado. Não foi feita troca de Hermes ou atualização sem evidência de bibliotecas para tentar mascarar o erro.
+
+## Preparação da primeira submissão — 03/11/2026
+
+Textos de ficha e roteiro em docs/google-play. O APK 1.6.2 local usa assinatura de desenvolvimento e não deve ser enviado à loja. Gerar AAB com chave de upload dedicada, concluir lint e validar compatibilidade antes do envio. Nunca enviar a keystore debug. AAB final ainda não gerado. Definição de público etário e tipo de conta Play pendentes. Não preencher formulários declarando ausência de coleta/compartilhamento: há Firebase e AdMob.
+
+Conta de desenvolvedor confirmada: pessoal (michaellb17@gmail.com). Público principal: adultos de 20 a 45 anos; usar a faixa adulta oferecida pelo formulário. Não confundir com a classificação indicativa IARC. A data de abertura da conta define a exigência de teste fechado.
