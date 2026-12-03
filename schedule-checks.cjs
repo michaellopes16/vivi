@@ -1,0 +1,13 @@
+require('./test-asset-loader.cjs');
+const assert=require('node:assert/strict'),m=require('./lib/model.cjs');
+const task=(id,days)=>({id,name:id,icon:'🏋️',goal:1,count:0,time:'10:00',...(days?{weekdays:days}:{})});
+const base=()=>({...m.createInitial({},new Date('2026-11-02T15:00Z')),tasks:[task('gym',[1,3,5]),task('water')],freezes:2});
+let s=base();assert.equal(m.tasksForDate(s.tasks,'2026-11-02').length,2);assert.equal(m.tasksForDate(s.tasks,'2026-11-03').length,1);
+s=m.rollover(s,'2026-11-03');assert.equal(m.checkTask(s,'gym'),s);s=m.checkTask(s,'water');assert.equal(s.history[s.date],'done');assert.equal(s.tasks[0].count,0);
+const restored=m.normalizeState(base(),{},new Date('2026-11-02T15:00Z'));assert.deepEqual(restored.tasks[0].weekdays,[1,3,5]);assert.deepEqual(restored.tasks[1].weekdays,[0,1,2,3,4,5,6]);assert.throws(()=>m.normalizeWeekdays([]));assert.deepEqual(m.normalizeWeekdays([5,1,1,3,99]),[1,3,5]);
+s={...base(),tasks:[task('gym',[1,3,5])],history:{'2026-11-02':'done'}};s=m.rollover(s,'2026-11-04');assert.equal(s.history['2026-11-03'],undefined);assert.equal(s.freezes,2);assert.equal(m.streak(s.history),1);s=m.rollover(s,'2026-11-05');assert.equal(s.history['2026-11-04'],'frozen');assert.equal(s.freezes,1);
+s={...base(),date:'2026-11-03',tasks:[task('gym',[1,3,5])]};assert.equal(m.checkTask(s,'gym'),s);assert.equal(m.weeklyXP(s),0);const n=m.updateTaskDays(s,'gym',[2]);assert.equal(n.history[n.date],undefined);
+s={...base(),tasks:[{...task('water'),count:1},task('gym',[1,3,5])]};s=m.updateTaskDays(s,'gym',[3,5]);assert.equal(s.history[s.date],'done');assert.equal(s.crystals,30);assert.equal(m.updateTaskDays(s,'gym',[1]),s);
+const {applyNotificationEvents}=require('./lib/notification-actions.cjs');s={...base(),date:'2026-11-03'};s=applyNotificationEvents(s,[{uid:'u',taskId:'gym',date:s.date,targetCount:1}], 'u',new Date('2026-11-03T15:00Z'));assert.equal(s.tasks[0].count,0);s=applyNotificationEvents(s,[{uid:'u',taskId:'water',date:s.date,targetCount:1}], 'u',new Date('2026-11-03T15:00Z'));assert.equal(s.crystals,30);assert.equal(s.history[s.date],'done');
+assert.equal(m.dateKey(new Date('2026-11-04T02:59Z'),'America/Sao_Paulo'),'2026-11-03');
+console.log('Agenda: migração, dias úteis/descanso, fuso, bloqueios, edição e checks de notificação passaram.');

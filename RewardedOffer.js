@@ -1,11 +1,12 @@
 import React,{useState,useEffect} from 'react';
 import {View,Text,Pressable} from 'react-native';
 import {useTheme} from './theme';
-import {supportsAds,adTestMode,watchRewarded} from './ads';
+import {supportsAds,adTestMode,watchRewarded,preloadRewarded} from './ads';
 import {gameRequest} from './cloud/game-service';
 export default function RewardedOffer({placement='rewards',canClaim=false,onMessage,compact=false}){
  const p=useTheme(),[busy,setBusy]=useState(false),[note,setNote]=useState(''),[diagnostic,setDiagnostic]=useState(''),[details,setDetails]=useState(false),[availability,setAvailability]=useState(null);
  useEffect(()=>{if(!supportsAds||adTestMode||!canClaim)return;let live=true;const load=()=>gameRequest('adStatus').then(status=>{if(live)setAvailability(status)}).catch(()=>{if(live)setAvailability(null)});load();const timer=setInterval(load,60000);return()=>{live=false;clearInterval(timer)}},[canClaim]);
+ useEffect(()=>{if(supportsAds&&canClaim&&(adTestMode||availability?.enabled&&availability.remaining>0))preloadRewarded(placement).catch(()=>{});},[placement,canClaim,availability?.enabled,availability?.remaining]);
  if(!supportsAds)return null;
  const available=adTestMode||availability?.enabled&&availability.remaining>0;
  async function watch(){if(busy||!canClaim||!available)return;setBusy(true);setNote('');setDiagnostic('');setDetails(false);try{

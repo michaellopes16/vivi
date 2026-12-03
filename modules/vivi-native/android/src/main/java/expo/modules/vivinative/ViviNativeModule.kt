@@ -70,10 +70,17 @@ class ViviReceiver : BroadcastReceiver() {
       val raw=prefs.getString("snapshot",null) ?: return
       try {val state=JSONObject(raw);val date=intent.getStringExtra("date");val taskId=intent.getStringExtra("taskId")
         val zone=TimeZone.getTimeZone(state.getJSONObject("preferences").optString("timezone","America/Sao_Paulo"));val format=SimpleDateFormat("yyyy-MM-dd",Locale.US);format.timeZone=zone
-        if(date!=state.optString("date")||date!=format.format(Date())||state.optBoolean("done"))return
+        if(date!=format.format(Date()))return
+        if(date!=state.optString("date")){
+          val oldTasks=state.getJSONArray("tasks")
+          for(i in 0 until oldTasks.length())oldTasks.getJSONObject(i).put("count",0)
+          state.put("date",date);state.put("done",false)
+        }
+        if(state.optBoolean("done"))return
         val tasks=state.getJSONArray("tasks");val events=JSONArray(prefs.getString("pendingEvents","[]"))
-        for(i in 0 until tasks.length()){val task=tasks.getJSONObject(i);if(task.optString("id")==taskId&&task.optInt("count")<task.optInt("goal")){val count=task.optInt("count")+1;task.put("count",count);events.put(JSONObject().put("id",UUID.randomUUID().toString()).put("uid",state.optString("uid")).put("date",date).put("taskId",taskId).put("targetCount",count))}}
-        state.put("done",(0 until tasks.length()).all {tasks.getJSONObject(it).optInt("count")>=tasks.getJSONObject(it).optInt("goal")})
+        for(i in 0 until tasks.length()){val task=tasks.getJSONObject(i);if(ViviReminder.scheduled(task,Calendar.getInstance(zone).get(Calendar.DAY_OF_WEEK)-1)&&task.optString("id")==taskId&&task.optInt("count")<task.optInt("goal")){val count=task.optInt("count")+1;task.put("count",count);events.put(JSONObject().put("id",UUID.randomUUID().toString()).put("uid",state.optString("uid")).put("date",date).put("taskId",taskId).put("targetCount",count))}}
+        val dueTasks=(0 until tasks.length()).map {tasks.getJSONObject(it)}.filter {ViviReminder.scheduled(it,Calendar.getInstance(zone).get(Calendar.DAY_OF_WEEK)-1)}
+        state.put("done",dueTasks.isNotEmpty()&&dueTasks.all {it.optInt("count")>=it.optInt("goal")})
         prefs.edit().putString("snapshot",state.toString()).putString("pendingEvents",events.toString()).apply();ViviReminder.refresh(context)
       }catch(_:Exception){}
     } else ViviReminder.refresh(context)
@@ -83,6 +90,10 @@ class ViviBootReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context,intent: Intent) { ViviReminder.refresh(context) }
 }
 object ViviReminder {
+  fun scheduled(task: JSONObject, day: Int): Boolean {
+    val days=task.optJSONArray("weekdays") ?: return true
+    return (0 until days.length()).any {days.optInt(it,-1)==day}
+  }
   @Volatile var activityPresent = true
   fun alarm(context: Context): PendingIntent = PendingIntent.getBroadcast(context,7300,Intent(context,ViviReceiver::class.java).setAction("vivi.refresh"),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
   fun changeIcon(context: Context,mood: String) {
@@ -107,7 +118,7 @@ object ViviReminder {
       val today=format.format(now.time);val sameDay=today==state.getString("date")
       val done=sameDay&&state.optBoolean("done")
       val tasks=state.getJSONArray("tasks")
-      val pending=(0 until tasks.length()).map {tasks.getJSONObject(it)}.filter {!done&&(!sameDay||it.optInt("count")<it.optInt("goal"))}.sortedBy {it.getString("time")}
+      val pending=(0 until tasks.length()).map {tasks.getJSONObject(it)}.filter {scheduled(it,now.get(Calendar.DAY_OF_WEEK)-1)&&!done&&(!sameDay||it.optInt("count")<it.optInt("goal"))}.sortedBy {it.getString("time")}
       val next=pending.firstOrNull();val minutes=now.get(Calendar.HOUR_OF_DAY)*60+now.get(Calendar.MINUTE)
       val due=next?.getString("time")?.split(":")?.let {it[0].toInt()*60+it[1].toInt()} ?: 1440
       val mood=if(done) "Satisfied" else if(next!=null&&minutes-due>=120) "Angry" else if(next!=null&&minutes-due>=30) "Worried" else "Happy"
@@ -131,7 +142,7 @@ object ViviReminder {
         if(icon!=0)b.setLargeIcon(BitmapFactory.decodeResource(context.resources,icon))
         return b
       }
-      if(canNotify&&options.optBoolean("persistentReminder")&&tasks.length()>0&&prefs.getString("dismissed",null)!=key) {
+      if(canNotify&&options.optBoolean("persistentReminder")&&(next!=null||done)&&prefs.getString("dismissed",null)!=key) {
         val close=PendingIntent.getBroadcast(context,7303,Intent(context,ViviReceiver::class.java).setAction("vivi.close").putExtra("key",key),PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val title=if(next!=null)"Vivi • próxima atividade" else "Vivi • rotina concluída!"
         val detail=if(next!=null)next.getString("time")+" · "+next.getString("name")+" · "+(if(sameDay)next.optInt("count") else 0)+"/"+next.optInt("goal") else "Tudo feito por hoje. Até amanhã!"
