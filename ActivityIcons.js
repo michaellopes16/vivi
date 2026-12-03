@@ -14,6 +14,6 @@ export default function IconChoices({value,onChange}){
   <ScrollView nestedScrollEnabled style={{maxHeight:260}} contentContainerStyle={{gap:12,paddingBottom:4}}>
    {groups.map(group=><View key={group.id} style={{gap:7}}><Text style={{color:p.muted,fontSize:12,fontWeight:'700'}}>{group.label}</Text><View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>{group.icons.map(([icon,label])=><Pressable key={icon} accessibilityRole='button' accessibilityLabel={`Ícone ${label}`} accessibilityState={{selected:value===icon}} onPress={()=>onChange(icon)} style={{width:49,height:49,borderRadius:13,backgroundColor:value===icon?p.orangeSoft:p.cardAlt,borderWidth:2,borderColor:value===icon?p.orange:p.border,alignItems:'center',justifyContent:'center'}}><Text style={{fontSize:24}}>{icon}</Text>{value===icon&&<Text style={{position:'absolute',right:1,top:-3,fontSize:12,fontWeight:'900',color:p.orange}}>✓</Text>}</Pressable>)}</View></View>)}
    {!groups.length&&<Text accessibilityLiveRegion='polite' style={{color:p.muted,paddingVertical:12}}>Nenhum ícone encontrado. Tente outra palavra ou categoria.</Text>}
-  </View>
+  </ScrollView>
  </View>;
 }
